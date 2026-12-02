@@ -1,0 +1,83 @@
+{
+  "kernel": {
+    "available": true,
+    "kernel": "@guvectorize CPU candidate revenue minus unit disposal expense",
+    "core_signature": "(a),(a),(),()->(a)",
+    "dtype_signature": "float64 prices, float64 expected demand, float64 inventory, float64 disposal cost -> float64 reward",
+    "fallback": "numpy_candidate_rewards",
+    "import_error": null
+  },
+  "numba_available": true,
+  "random_seed": 42,
+  "repeats": 7,
+  "warmup_calls": 20,
+  "compile_time_measured_separately": true,
+  "numba_kernel_definition_compile_seconds": 0.10785400005988777,
+  "numba_first_call_seconds": 3.3899908885359764e-05,
+  "workloads": [
+    {
+      "batch_rows": 1,
+      "markdown_actions": 7,
+      "candidate_evaluations": 7,
+      "array_shape": [
+        1,
+        7
+      ],
+      "input_memory_bytes": 128,
+      "scalar_python_median_seconds": 4.699919372797012e-06,
+      "numpy_median_seconds": 2.2399937734007835e-05,
+      "numba_warm_median_seconds": 2.299901098012924e-06,
+      "numba_speedup_vs_scalar": 2.043531079165823,
+      "numpy_speedup_vs_scalar": 0.20981841238163543,
+      "numba_speedup_vs_numpy": 9.739522170479853,
+      "scalar_numpy_max_abs_error": 0.0,
+      "numba_numpy_max_abs_error": 0.0,
+      "numba_kernel_definition_compile_seconds": 0.10785400005988777,
+      "numba_first_call_seconds": 3.3899908885359764e-05,
+      "benchmark_input_note": "Seeded controlled positive log-shock variations around the actual Phase 4 White bread candidate price/demand vectors; not store outcomes."
+    },
+    {
+      "batch_rows": 256,
+      "markdown_actions": 7,
+      "candidate_evaluations": 1792,
+      "array_shape": [
+        256,
+        7
+      ],
+      "input_memory_bytes": 32768,
+      "scalar_python_median_seconds": 0.0008865999989211559,
+      "numpy_median_seconds": 3.3400021493434906e-05,
+      "numba_warm_median_seconds": 5.200039595365524e-06,
+      "numba_speedup_vs_scalar": 170.49870153129757,
+      "numpy_speedup_vs_scalar": 26.54489306527619,
+      "numba_speedup_vs_numpy": 6.423032148294081,
+      "scalar_numpy_max_abs_error": 0.0,
+      "numba_numpy_max_abs_error": 0.0,
+      "numba_kernel_definition_compile_seconds": null,
+      "numba_first_call_seconds": null,
+      "benchmark_input_note": "Seeded controlled positive log-shock variations around the actual Phase 4 White bread candidate price/demand vectors; not store outcomes."
+    },
+    {
+      "batch_rows": 4096,
+      "markdown_actions": 7,
+      "candidate_evaluations": 28672,
+      "array_shape": [
+        4096,
+        7
+      ],
+      "input_memory_bytes": 524288,
+      "scalar_python_median_seconds": 0.014480900019407272,
+      "numpy_median_seconds": 0.00017230003140866756,
+      "numba_warm_median_seconds": 4.5900000259280205e-05,
+      "numba_speedup_vs_scalar": 315.4880160698796,
+      "numpy_speedup_vs_scalar": 84.04467428715053,
+      "numba_speedup_vs_numpy": 3.75381329924571,
+      "scalar_numpy_max_abs_error": 0.0,
+      "numba_numpy_max_abs_error": 0.0,
+      "numba_kernel_definition_compile_seconds": null,
+      "numba_first_call_seconds": null,
+      "benchmark_input_note": "Seeded controlled positive log-shock variations around the actual Phase 4 White bread candidate price/demand vectors; not store outcomes."
+    }
+  ],
+  "interpretation": "Kernel definition/compilation and first dispatch are timed separately. Numba compilation is excluded from warm timings; no speedup is assumed in advance."
+}

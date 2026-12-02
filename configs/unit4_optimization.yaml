@@ -1,0 +1,13 @@
+# Receding one-day horizon for Unit IV; inherits frozen Unit III actions.
+currency: INR
+allowed_markdowns: [0.00, 0.10, 0.20, 0.25, 0.30, 0.40, 0.50]
+opening_hour: 8
+closing_hour: 22
+max_planning_days: 1
+max_multi_lot_states: 100000
+minimum_selling_price_inr: null
+spoilage_probability_per_open_day: 0.025
+waste_penalty_per_unit_inr: 0.0
+terminal_inventory_value_fraction_of_unit_cost: 0.25
+demand_sensitivity_low_multiplier: 0.80
+demand_sensitivity_high_multiplier: 1.20

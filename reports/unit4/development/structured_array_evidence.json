@@ -1,0 +1,66 @@
+{
+  "shape": [
+    8
+  ],
+  "dtype": [
+    [
+      "lot_id",
+      "|S20"
+    ],
+    [
+      "store_id",
+      "|S4"
+    ],
+    [
+      "sku_id",
+      "|S6"
+    ],
+    [
+      "received_at_utc_ns",
+      "<i8"
+    ],
+    [
+      "expiry_at_utc_ns",
+      "<i8"
+    ],
+    [
+      "physical_qty",
+      "<i4"
+    ],
+    [
+      "saleable_qty",
+      "<i4"
+    ],
+    [
+      "quarantined_qty",
+      "<i4"
+    ],
+    [
+      "unit_cost_inr",
+      "<f8"
+    ],
+    [
+      "temperature_exposure_degree_hours",
+      "<f8"
+    ]
+  ],
+  "named_fields": [
+    "lot_id",
+    "store_id",
+    "sku_id",
+    "received_at_utc_ns",
+    "expiry_at_utc_ns",
+    "physical_qty",
+    "saleable_qty",
+    "quarantined_qty",
+    "unit_cost_inr",
+    "temperature_exposure_degree_hours"
+  ],
+  "saleable_rows": 7,
+  "sorted_by": "expiry_at_utc_ns",
+  "first_sorted_lot_id": "S001_FRU001_20260401",
+  "memory_bytes": 592,
+  "memory_mib": 0.0005645751953125,
+  "fieldwise_physical_qty_sum": 43,
+  "pandas_roundtrip_rows": 8
+}

@@ -1,0 +1,4 @@
+store_id,store_name,store_size,sales_rows,units_sold,revenue_inr,avg_markdown_fraction,physical_waste_units,receipt_units,final_snapshot_physical_qty,mean_temp_exposure_degree_hours,max_temp_exposure_degree_hours
+S001,Navanagar Small Market 1,small,15952,24803,866723.1,0.07627256770310933,398,25299,377,0.24459152645449014,15.469999999999997
+S002,Navanagar Medium Market 2,medium,18617,31939,1107897.75,0.07946769082021808,174,32220,483,0.2832570850202429,12.959999999999999
+S003,Navanagar Large Market 3,large,20857,38785,1344258.9,0.07887999232871458,655,39644,631,0.15740103958416632,12.160000000000004

@@ -1,0 +1,45 @@
+{
+  "phase1_phase2_manifest_verification": {
+    "verified_rows": {
+      "reports/dataset_manifest.csv": 9,
+      "reports/synthetic_dataset_manifest.csv": 16
+    },
+    "failures": [],
+    "all_verified": true
+  },
+  "unit1_phase2_source_checksums_match": true,
+  "unit1_source_checksum_count": 5,
+  "unit2_model_artifacts_unchanged": true,
+  "unit2_model_artifact_count": 26,
+  "unit2_model_artifact_sha256": {
+    "outputs/models/unit2/lot_sales/lot_ols/model_metadata.json": "5bece18f1f97766c0bc5c9e3e514e64333c7d55aa4d890ec1d54a906f74cd0f5",
+    "outputs/models/unit2/lot_sales/lot_ols/patsy_design_schema.json": "8a8185190ce64d7baaf7c629fd103cb242a1535f4e9d9c51e13edf1ea2b1cce4",
+    "outputs/models/unit2/lot_sales/lot_ols/patsy_training_reference.parquet": "386bd5c73367c4866f7b8aef1c903cecf0cb750e239b6681625a916dde3861ed",
+    "outputs/models/unit2/lot_sales/lot_ols/statsmodels_result.pickle": "e8c980fc78c205b0163cdbec58c27b09181b500cb47e5887d06f248320cea9bb",
+    "outputs/models/unit2/model_registry.json": "b2f4dfaf188e92c8119e836ad9fb06b4493eeb04b4668ed36d4cfdf367505eec",
+    "outputs/models/unit2/real_demand/real_hist_gradient.joblib": "189b02f768383c5609b4db560640dc859c4d5f54816ced89b35afd8823ff9772",
+    "outputs/models/unit2/real_demand/real_hist_gradient.metadata.json": "d9de72f4d76a143b95d1e262e7c926c0a7da316599494bedc45470615a43af73",
+    "outputs/models/unit2/real_demand/real_ols/model_metadata.json": "ba2bca6f68b928c3fb87799bf3a22cbb07f0b7b659653a242ee7fe9b148f863b",
+    "outputs/models/unit2/real_demand/real_ols/patsy_design_schema.json": "257e2f2e2b94ba293390e39c9a231483a982c55bd33499456e2f4c4b230ee897",
+    "outputs/models/unit2/real_demand/real_ols/patsy_training_reference.parquet": "6d2efbf834c830b3009605d0adf3114bb252588609b77743fb8d0a88c6da6fa0",
+    "outputs/models/unit2/real_demand/real_ols/statsmodels_result.pickle": "295adb620298ba188717c7c0545fdf846e6721cf39197672b85a4f21816d3169",
+    "outputs/models/unit2/real_demand/real_ridge.joblib": "10d7cc16c33afc1b9635f0a7ae612efe7db5ae488c68c2476c7a4784d9531eb6",
+    "outputs/models/unit2/real_demand/real_ridge.metadata.json": "2db804bb5fc86c08ff41a85c31c62f83a39d4c819d9ef28aa7b3b9cbb3f317ea",
+    "outputs/models/unit2/synthetic_demand/best_model.json": "963eb641033af174a9c6e19a192d49aecdeca55461fd8811e17cfc694b54fa8f",
+    "outputs/models/unit2/synthetic_demand/synthetic_hist_gradient.joblib": "c992d7072a7273c769b112f612163cc86f8e3ff91f1b75ef44955911cbe70453",
+    "outputs/models/unit2/synthetic_demand/synthetic_hist_gradient.metadata.json": "ff64deb9a0f3376a99488b0efc5cb52fc8fe49a21c9c563fddd48d90ec9f6ca6",
+    "outputs/models/unit2/synthetic_demand/synthetic_ols/model_metadata.json": "54a77fe70c1e41c37d8f2556d4c4c51d880396dbab8fbdd0db56d7f3e891cbf1",
+    "outputs/models/unit2/synthetic_demand/synthetic_ols/patsy_design_schema.json": "358c44305aad460af47cee32a965c151c5eff6262d96513594a2087d813e6b8f",
+    "outputs/models/unit2/synthetic_demand/synthetic_ols/patsy_training_reference.parquet": "66220a2afc6fde58a6d0557301e02c1554bfc7ffc98d0b4e25028672a925641d",
+    "outputs/models/unit2/synthetic_demand/synthetic_ols/statsmodels_result.pickle": "5d6479af34c73d73dd23c623dafc2aa14fddcd85501794b3eba047bf530654eb",
+    "outputs/models/unit2/synthetic_demand/synthetic_poisson_glm/model_metadata.json": "bcc92f81c969f0c2a0cdec27f5a3460589b6b05aebf1ff738cc9d6281eb54e5a",
+    "outputs/models/unit2/synthetic_demand/synthetic_poisson_glm/patsy_design_schema.json": "358c44305aad460af47cee32a965c151c5eff6262d96513594a2087d813e6b8f",
+    "outputs/models/unit2/synthetic_demand/synthetic_poisson_glm/patsy_training_reference.parquet": "66220a2afc6fde58a6d0557301e02c1554bfc7ffc98d0b4e25028672a925641d",
+    "outputs/models/unit2/synthetic_demand/synthetic_poisson_glm/statsmodels_result.pickle": "ab9cb4c9e8263bdab5458001da122edd1670e7cc994f9aa40d7c01a026b30030",
+    "outputs/models/unit2/synthetic_demand/synthetic_ridge.joblib": "a35fec89f0f920d30b7b620d7be8631b3a392bbb3c62dfb87a4cd855abf25582",
+    "outputs/models/unit2/synthetic_demand/synthetic_ridge.metadata.json": "c50b0f4021238031ce769e1b4b3604e981425cc201b3be74356eb3382e41aae7"
+  },
+  "model_hashes_before_and_after_match": true,
+  "all_verified": true,
+  "failures": []
+}

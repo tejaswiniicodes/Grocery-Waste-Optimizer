@@ -1,0 +1,286 @@
+{
+  "structured_array": {
+    "shape": [
+      8
+    ],
+    "dtype": [
+      [
+        "lot_id",
+        "|S20"
+      ],
+      [
+        "store_id",
+        "|S4"
+      ],
+      [
+        "sku_id",
+        "|S6"
+      ],
+      [
+        "received_at_utc_ns",
+        "<i8"
+      ],
+      [
+        "expiry_at_utc_ns",
+        "<i8"
+      ],
+      [
+        "physical_qty",
+        "<i4"
+      ],
+      [
+        "saleable_qty",
+        "<i4"
+      ],
+      [
+        "quarantined_qty",
+        "<i4"
+      ],
+      [
+        "unit_cost_inr",
+        "<f8"
+      ],
+      [
+        "temperature_exposure_degree_hours",
+        "<f8"
+      ]
+    ],
+    "named_fields": [
+      "lot_id",
+      "store_id",
+      "sku_id",
+      "received_at_utc_ns",
+      "expiry_at_utc_ns",
+      "physical_qty",
+      "saleable_qty",
+      "quarantined_qty",
+      "unit_cost_inr",
+      "temperature_exposure_degree_hours"
+    ],
+    "saleable_rows": 7,
+    "sorted_by": "expiry_at_utc_ns",
+    "first_sorted_lot_id": "S001_FRU001_20260401",
+    "memory_bytes": 592,
+    "memory_mib": 0.0005645751953125,
+    "fieldwise_physical_qty_sum": 43,
+    "pandas_roundtrip_rows": 8
+  },
+  "memmap": {
+    "format": "numpy.memmap",
+    "path": "inventory_lots.dat",
+    "shape": [
+      8
+    ],
+    "dtype": [
+      [
+        "lot_id",
+        "|S20"
+      ],
+      [
+        "store_id",
+        "|S4"
+      ],
+      [
+        "sku_id",
+        "|S6"
+      ],
+      [
+        "received_at_utc_ns",
+        "<i8"
+      ],
+      [
+        "expiry_at_utc_ns",
+        "<i8"
+      ],
+      [
+        "physical_qty",
+        "<i4"
+      ],
+      [
+        "saleable_qty",
+        "<i4"
+      ],
+      [
+        "quarantined_qty",
+        "<i4"
+      ],
+      [
+        "unit_cost_inr",
+        "<f8"
+      ],
+      [
+        "temperature_exposure_degree_hours",
+        "<f8"
+      ]
+    ],
+    "order": "C",
+    "mode_reopened": "read-only",
+    "row_chunk_size": 8,
+    "sample_indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7
+    ],
+    "random_row_validation_ok": true,
+    "first_row_validation_ok": true,
+    "file_size_bytes": 592,
+    "source_nbytes": 592,
+    "provenance": "Unit IV bounded synthetic simulation lots; synthetic-only records"
+  },
+  "hdf5": {
+    "status": "written_and_verified",
+    "path": "C:\\Users\\HP LAPTOP\\Desktop\\Honors_Project_3rd_Sem\\Grocery-Waste-Optimizer\\outputs\\storage\\unit4\\development\\grocery_simulation.h5",
+    "file_size_bytes": 131692,
+    "schema_version": "unit4-v1",
+    "groups": [
+      "inventory/lots",
+      "inventory/daily",
+      "sensors/readings",
+      "simulation/{scenario}/seed_{seed}/{baseline,optimized}",
+      "products/master",
+      "stores/master",
+      "metadata/provenance_json"
+    ],
+    "checks": [
+      {
+        "dataset": "lots",
+        "roundtrip_ok": true,
+        "shape": [
+          8
+        ],
+        "dtype": "[('scenario', 'S6'), ('seed', '<i8'), ('policy', 'S9'), ('store_id', 'S4'), ('sku_id', 'S6'), ('lot_id', 'S20'), ('received_at', '<i8'), ('expiry_at', '<i8'), ('initial_qty', '<i8'), ('physical_qty', '<i8'), ('saleable_qty', '<i8'), ('quarantined_qty', '<i8'), ('unit_cost_inr', '<f8'), ('disposal_cost_per_unit_inr', '<f8'), ('batch_shelf_life_days', '<i8'), ('temperature_exposure_degree_hours', '<f8'), ('sold_units', '<i8'), ('wasted_units', '<i8'), ('conservation_difference', '<i8')]",
+        "chunks": null,
+        "compression": null,
+        "sample_read_rows": 3
+      },
+      {
+        "dataset": "daily",
+        "roundtrip_ok": true,
+        "shape": [
+          8
+        ],
+        "dtype": "[('scenario', 'S6'), ('scenario_label', 'S27'), ('seed', '<i8'), ('policy', 'S9'), ('store_id', 'S4'), ('sku_id', 'S6'), ('category', 'S10'), ('date', 'S10'), ('received_units', '<i8'), ('latent_demand_units', '<i8'), ('sold_units', '<i8'), ('lost_demand_units', '<i8'), ('revenue_inr', '<f8'), ('acquisition_cost_inr', '<f8'), ('cogs_sold_inr', '<f8'), ('wasted_acquisition_cost_inr', '<f8'), ('disposal_expense_inr', '<f8'), ('closing_inventory_value_inr', '<f8'), ('net_contribution_inr', '<f8'), ('closing_physical_units', '<i8'), ('closing_saleable_units', '<i8'), ('closing_quarantined_units', '<i8'), ('stockout_hours', '<i8'), ('expired_units', '<i8'), ('temperature_related_waste_units', '<i8'), ('other_spoilage_units', '<i8'), ('quarantine_disposal_units', '<i8'), ('physical_waste_units', '<i8'), ('average_remaining_shelf_life_hours', '<f8'), ('markdown_fraction', '<f8'), ('selling_price_inr', '<f8'), ('decision_status', 'S29')]",
+        "chunks": null,
+        "compression": null,
+        "sample_read_rows": 3
+      },
+      {
+        "dataset": "sensor readings",
+        "roundtrip_ok": true,
+        "shape": [
+          96
+        ],
+        "dtype": "[('event_id', 'S16'), ('event_ts', '<i8'), ('store_id', 'S4'), ('storage_zone', 'S16'), ('temp_c', '<f8'), ('sensor_id', 'S8'), ('humidity_pct', '<f8'), ('event_type', 'S6'), ('origin', 'S9')]",
+        "chunks": null,
+        "compression": null,
+        "sample_read_rows": 3
+      }
+    ]
+  },
+  "benchmarks": {
+    "logical_data": "Numeric inventory/sales daily summary fields; identical column values for each available format",
+    "rows": 8,
+    "columns": [
+      "seed",
+      "received_units",
+      "latent_demand_units",
+      "sold_units",
+      "lost_demand_units",
+      "revenue_inr",
+      "acquisition_cost_inr",
+      "cogs_sold_inr",
+      "wasted_acquisition_cost_inr",
+      "disposal_expense_inr",
+      "closing_inventory_value_inr",
+      "net_contribution_inr",
+      "closing_physical_units",
+      "closing_saleable_units",
+      "closing_quarantined_units",
+      "stockout_hours",
+      "expired_units",
+      "temperature_related_waste_units",
+      "other_spoilage_units",
+      "quarantine_disposal_units",
+      "physical_waste_units",
+      "average_remaining_shelf_life_hours",
+      "markdown_fraction",
+      "selling_price_inr"
+    ],
+    "repeats": 5,
+    "partial_rows": 8,
+    "compression": {
+      "CSV": "none",
+      "Parquet": "snappy",
+      "HDF5": "gzip level 1",
+      "memmap": "none"
+    },
+    "results": [
+      {
+        "format": "CSV",
+        "status": "ok",
+        "shape": [
+          8,
+          24
+        ],
+        "file_size_bytes": 1183,
+        "write_median_seconds": 0.001714400015771389,
+        "full_read_median_seconds": 0.0015598000027239323,
+        "partial_read_median_seconds": 0.0019337001722306013,
+        "partial_rows_or_values": 8,
+        "integrity_ok": true,
+        "memory_measurement": "not measured: platform-independent peak RSS was not available"
+      },
+      {
+        "format": "Parquet (snappy)",
+        "status": "ok",
+        "shape": [
+          8,
+          24
+        ],
+        "file_size_bytes": 16607,
+        "write_median_seconds": 0.005555599927902222,
+        "full_read_median_seconds": 0.004038900136947632,
+        "partial_read_median_seconds": 0.002303800079971552,
+        "partial_rows_or_values": 8,
+        "integrity_ok": true,
+        "memory_measurement": "not measured: platform-independent peak RSS was not available"
+      },
+      {
+        "format": "NumPy memmap (uncompressed)",
+        "status": "ok",
+        "shape": [
+          8,
+          24
+        ],
+        "file_size_bytes": 1536,
+        "write_median_seconds": 0.0017488999292254448,
+        "full_read_median_seconds": 0.0011926000006496906,
+        "partial_read_median_seconds": 0.0006897998973727226,
+        "partial_rows_or_values": 8,
+        "integrity_ok": true,
+        "memory_measurement": "not measured: platform-independent peak RSS was not available"
+      },
+      {
+        "format": "HDF5 (gzip level 1)",
+        "status": "ok",
+        "shape": [
+          8,
+          24
+        ],
+        "file_size_bytes": 9713,
+        "write_median_seconds": 0.0017999999690800905,
+        "full_read_median_seconds": 0.0014501998666673899,
+        "partial_read_median_seconds": 0.0009572000708431005,
+        "partial_rows_or_values": 8,
+        "integrity_ok": true,
+        "memory_measurement": "not measured: platform-independent peak RSS was not available"
+      }
+    ]
+  },
+  "storage_complete": true
+}

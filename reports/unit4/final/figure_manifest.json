@@ -1,0 +1,20 @@
+{
+  "count": 14,
+  "figures": [
+    "C:\\Users\\HP LAPTOP\\Desktop\\Honors_Project_3rd_Sem\\Grocery-Waste-Optimizer\\outputs\\figures\\unit4\\01_total_waste.png",
+    "C:\\Users\\HP LAPTOP\\Desktop\\Honors_Project_3rd_Sem\\Grocery-Waste-Optimizer\\outputs\\figures\\unit4\\02_waste_breakdown.png",
+    "C:\\Users\\HP LAPTOP\\Desktop\\Honors_Project_3rd_Sem\\Grocery-Waste-Optimizer\\outputs\\figures\\unit4\\03_revenue.png",
+    "C:\\Users\\HP LAPTOP\\Desktop\\Honors_Project_3rd_Sem\\Grocery-Waste-Optimizer\\outputs\\figures\\unit4\\04_net_contribution.png",
+    "C:\\Users\\HP LAPTOP\\Desktop\\Honors_Project_3rd_Sem\\Grocery-Waste-Optimizer\\outputs\\figures\\unit4\\05_inventory_trajectory.png",
+    "C:\\Users\\HP LAPTOP\\Desktop\\Honors_Project_3rd_Sem\\Grocery-Waste-Optimizer\\outputs\\figures\\unit4\\06_shelf_life_distribution.png",
+    "C:\\Users\\HP LAPTOP\\Desktop\\Honors_Project_3rd_Sem\\Grocery-Waste-Optimizer\\outputs\\figures\\unit4\\07_shelf_life_vs_margin.png",
+    "C:\\Users\\HP LAPTOP\\Desktop\\Honors_Project_3rd_Sem\\Grocery-Waste-Optimizer\\outputs\\figures\\unit4\\08_markdown_distribution.png",
+    "C:\\Users\\HP LAPTOP\\Desktop\\Honors_Project_3rd_Sem\\Grocery-Waste-Optimizer\\outputs\\figures\\unit4\\09_stockout_frequency.png",
+    "C:\\Users\\HP LAPTOP\\Desktop\\Honors_Project_3rd_Sem\\Grocery-Waste-Optimizer\\outputs\\figures\\unit4\\10_waste_reduction.png",
+    "C:\\Users\\HP LAPTOP\\Desktop\\Honors_Project_3rd_Sem\\Grocery-Waste-Optimizer\\outputs\\figures\\unit4\\11_profit_difference.png",
+    "C:\\Users\\HP LAPTOP\\Desktop\\Honors_Project_3rd_Sem\\Grocery-Waste-Optimizer\\outputs\\figures\\unit4\\12_simulation_runtime.png",
+    "C:\\Users\\HP LAPTOP\\Desktop\\Honors_Project_3rd_Sem\\Grocery-Waste-Optimizer\\outputs\\figures\\unit4\\13_storage_comparison.png",
+    "C:\\Users\\HP LAPTOP\\Desktop\\Honors_Project_3rd_Sem\\Grocery-Waste-Optimizer\\outputs\\figures\\unit4\\14_serial_parallel_performance.png"
+  ],
+  "scope": "synthetic paired final evaluation and controlled numeric benchmark"
+}

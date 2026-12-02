@@ -1,0 +1,8 @@
+markdown_fraction,candidate_selling_price_inr,predicted_remaining_open_hours_demand,training_support_rows,supported,outside_overall_training_markdown_range,unknown_category,unknown_store,unknown_sku,outside_numeric_ranges,support_warning
+0.0,42.0,7.722852654098481,1132,True,False,False,False,False,[],
+0.1,37.800000000000004,8.59988826046406,1513,True,False,False,False,False,[],
+0.2,33.6,9.955503830091832,1529,True,False,False,False,False,[],
+0.25,31.5,9.946379289395203,306,True,False,False,False,False,[],
+0.3,29.4,10.655367648206708,78,True,False,False,False,False,[],
+0.4,25.2,13.246892956510672,58,True,False,False,False,False,[],
+0.5,21.0,16.5168051328334,48,True,False,False,False,False,[],

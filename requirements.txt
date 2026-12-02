@@ -1,0 +1,34 @@
+# Phase 1 dependencies tested with the bundled Python 3.12 runtime.
+numpy==2.2.6
+pandas==2.3.0
+pyarrow==20.0.0
+datasets==3.6.0
+huggingface_hub==0.33.4
+kagglehub==0.3.12
+kaggle==1.7.4.5
+requests==2.32.4
+tqdm==4.67.1
+PyYAML==6.0.2
+openpyxl==3.1.5
+# Reader for the USDA source's legacy .xls workbook.
+xlrd==2.0.2
+pytest==8.4.1
+# Phase 4 Unit II statistical modelling and ML.
+scipy==1.18.1
+patsy==1.0.3
+statsmodels==0.15.0
+scikit-learn==1.9.1
+joblib==1.6.0
+matplotlib==3.11.2
+# Unit III CPU generalized ufunc kernel; compatible with Python 3.12/NumPy 2.2.
+numba==0.68.1
+llvmlite==0.50.0
+# Unit IV HDF5 hierarchy and chunked array storage.
+h5py==3.16.0
+# Unit V local Spark, multi-head CPU neural network and wheel build.
+pyspark==4.3.0
+# Install CPU-only PyTorch with the command below before this file on Windows:
+# python -m pip install torch --index-url https://download.pytorch.org/whl/cpu
+torch==2.15.0+cpu
+build>=1.2
+wheel>=0.45

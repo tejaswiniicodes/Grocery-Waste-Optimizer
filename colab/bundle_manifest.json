@@ -1,0 +1,90 @@
+{
+  "schema_version": 1,
+  "project": "Project 24 Unit V",
+  "dataset": {
+    "path": "data/processed/unit5/joint_daily_dataset.parquet",
+    "sha256": "6e32bd01d3ed93427fef8d4b33eecb03b0d216e325071e80c990a535a5ac3dcc",
+    "rows": 7830,
+    "partition_rows": {
+      "train": 5580,
+      "validation": 1080,
+      "test": 1170
+    },
+    "grain": "store/SKU/08:00 decision per local day"
+  },
+  "source_modules": [
+    "src/grocery_optimizer/__init__.py",
+    "src/grocery_optimizer/deep_learning/__init__.py",
+    "src/grocery_optimizer/deep_learning/dataset.py",
+    "src/grocery_optimizer/deep_learning/model.py",
+    "src/grocery_optimizer/deep_learning/training.py",
+    "src/grocery_optimizer/deep_learning/evaluation.py",
+    "src/grocery_audit/__init__.py",
+    "src/grocery_audit/audit.py",
+    "tests/test_unit5.py"
+  ],
+  "files": {
+    "src/grocery_optimizer/__init__.py": {
+      "bytes": 195,
+      "sha256": "c976745ede05b9ae397e6649604876a108ff6685245150e81bbd54e4f9035043"
+    },
+    "src/grocery_optimizer/deep_learning/__init__.py": {
+      "bytes": 77,
+      "sha256": "d779c960b8c7b4bb606a9e403672880c09090961daa5cbdff1a2cd6a2a800655"
+    },
+    "src/grocery_optimizer/deep_learning/dataset.py": {
+      "bytes": 13403,
+      "sha256": "e61f98e0e5d030090a4c13b8ade7d9f66a60d982e06312979017cea46d3855d3"
+    },
+    "src/grocery_optimizer/deep_learning/model.py": {
+      "bytes": 1073,
+      "sha256": "5fbfbd698ac62d65f4275b2cef103b899e06e54d408aa703de9110dfd63c8e5a"
+    },
+    "src/grocery_optimizer/deep_learning/training.py": {
+      "bytes": 10006,
+      "sha256": "720303fd72e83f083b3ee7bd88c1d6817319b12739d0126fd2567c6e5ec6dd46"
+    },
+    "src/grocery_optimizer/deep_learning/evaluation.py": {
+      "bytes": 16204,
+      "sha256": "76afa216ce311dc0d428f26e75a1fe0cff6450a02498891eefd9916fc8868b6f"
+    },
+    "src/grocery_audit/__init__.py": {
+      "bytes": 431,
+      "sha256": "7e58b19232bf14d4a91afe0ab32a253afeb9655a9d829568f30d3d30cab52bc7"
+    },
+    "src/grocery_audit/audit.py": {
+      "bytes": 7464,
+      "sha256": "de1ee74e5c445dbd451104f780e79335c70724ab58776d31431501c858fc4dd8"
+    },
+    "tests/test_unit5.py": {
+      "bytes": 11558,
+      "sha256": "649bf4401dddde16a47e82374d0d2d3a3729729e69e6dece7bc086773ad014e4"
+    },
+    "data/processed/unit5/joint_daily_dataset.parquet": {
+      "bytes": 202140,
+      "sha256": "6e32bd01d3ed93427fef8d4b33eecb03b0d216e325071e80c990a535a5ac3dcc"
+    },
+    "data/processed/unit5/joint_dataset_audit.json": {
+      "bytes": 2041,
+      "sha256": "056725c5af54964290d27cc2071db82ea16d5da79495482a7565636e3de33310"
+    },
+    "colab/requirements-colab.txt": {
+      "bytes": 121,
+      "sha256": "16bd15899643b026c104681f7f523729e5bbeb3eec9baac7f302c1c2b9de1a68"
+    },
+    "colab/unit5_training_config.json": {
+      "bytes": 675,
+      "sha256": "c35c3f8dee481de18ed263581f8fa1a186d5b577311dfd9143b529fa179ad483"
+    },
+    "colab/README.md": {
+      "bytes": 1627,
+      "sha256": "d823d9d34d2ce22a529b99f4f9e34f1c838763e565709f9e261e97ed08b81148"
+    },
+    "colab/unit5_training.ipynb": {
+      "bytes": 22764,
+      "sha256": "57e455ea9bd390cb9b8c253f27b14e5ba8d87ef79364f2eb2870796ffb162f4e"
+    }
+  },
+  "training_config": "colab/unit5_training_config.json",
+  "dataset_audit": "data/processed/unit5/joint_dataset_audit.json"
+}

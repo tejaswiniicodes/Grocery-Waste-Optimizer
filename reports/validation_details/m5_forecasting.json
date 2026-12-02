@@ -1,0 +1,15 @@
+{
+  "dataset_id": "m5_forecasting",
+  "checks": [
+    {
+      "dataset_id": "m5_forecasting",
+      "dataset_name": "M5 Forecasting - Accuracy",
+      "local_file_path": "",
+      "check": "file_exists",
+      "result": "blocked_or_unavailable",
+      "count": null,
+      "severity": "high",
+      "details": "No local file is recorded for this dataset"
+    }
+  ]
+}

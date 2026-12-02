@@ -1,0 +1,47 @@
+== Parsed Logical Plan ==
+'Aggregate ['store_id, 'category], ['store_id, 'category, 'sum('qty_sold) AS quantity_sold#477, 'sum('revenue_inr) AS revenue_inr#478]
++- Project [sku_id#3, store_id#2, qty_sold#4, revenue_inr#8, category#20]
+   +- Join Inner, (sku_id#3 = sku_id#19)
+      :- Project [store_id#2, sku_id#3, qty_sold#4, revenue_inr#8]
+      :  +- Filter (qty_sold#4 > 0)
+      :     +- Relation [event_id#0,event_ts#1,store_id#2,sku_id#3,qty_sold#4,price_inr#5,transaction_id#6,markdown_fraction#7,revenue_inr#8,origin#9] csv
+      +- Project [sku_id#19, category#20]
+         +- Relation [sku_id#19,category#20,name#21,unit#22,list_price_inr#23,unit_cost_inr#24,shelf_life_days#25,temp_limit_c#26,storage_zone#27,base_daily_demand#28,price_elasticity#29,disposal_cost_inr#30,shelf_life_source#31,foodkeeper_reference_days#32,origin#33] csv
+
+== Analyzed Logical Plan ==
+store_id: string, category: string, quantity_sold: bigint, revenue_inr: double
+Aggregate [store_id#2, category#20], [store_id#2, category#20, sum(qty_sold#4) AS quantity_sold#477L, sum(revenue_inr#8) AS revenue_inr#478]
++- Project [sku_id#3, store_id#2, qty_sold#4, revenue_inr#8, category#20]
+   +- Join Inner, (sku_id#3 = sku_id#19)
+      :- Project [store_id#2, sku_id#3, qty_sold#4, revenue_inr#8]
+      :  +- Filter (qty_sold#4 > 0)
+      :     +- Relation [event_id#0,event_ts#1,store_id#2,sku_id#3,qty_sold#4,price_inr#5,transaction_id#6,markdown_fraction#7,revenue_inr#8,origin#9] csv
+      +- Project [sku_id#19, category#20]
+         +- Relation [sku_id#19,category#20,name#21,unit#22,list_price_inr#23,unit_cost_inr#24,shelf_life_days#25,temp_limit_c#26,storage_zone#27,base_daily_demand#28,price_elasticity#29,disposal_cost_inr#30,shelf_life_source#31,foodkeeper_reference_days#32,origin#33] csv
+
+== Optimized Logical Plan ==
+Aggregate [store_id#2, category#20], [store_id#2, category#20, sum(qty_sold#4) AS quantity_sold#477L, sum(revenue_inr#8) AS revenue_inr#478]
++- Project [store_id#2, qty_sold#4, revenue_inr#8, category#20]
+   +- Join Inner, (sku_id#3 = sku_id#19)
+      :- Project [store_id#2, sku_id#3, qty_sold#4, revenue_inr#8]
+      :  +- Filter ((isnotnull(qty_sold#4) AND (qty_sold#4 > 0)) AND isnotnull(sku_id#3))
+      :     +- Relation [event_id#0,event_ts#1,store_id#2,sku_id#3,qty_sold#4,price_inr#5,transaction_id#6,markdown_fraction#7,revenue_inr#8,origin#9] csv
+      +- Project [sku_id#19, category#20]
+         +- Filter isnotnull(sku_id#19)
+            +- Relation [sku_id#19,category#20,name#21,unit#22,list_price_inr#23,unit_cost_inr#24,shelf_life_days#25,temp_limit_c#26,storage_zone#27,base_daily_demand#28,price_elasticity#29,disposal_cost_inr#30,shelf_life_source#31,foodkeeper_reference_days#32,origin#33] csv
+
+== Physical Plan ==
+AdaptiveSparkPlan isFinalPlan=false
++- HashAggregate(keys=[store_id#2, category#20], functions=[sum(qty_sold#4), sum(revenue_inr#8)], output=[store_id#2, category#20, quantity_sold#477L, revenue_inr#478])
+   +- Exchange hashpartitioning(store_id#2, category#20, 2), ENSURE_REQUIREMENTS, [plan_id=1163]
+      +- HashAggregate(keys=[store_id#2, category#20], functions=[partial_sum(qty_sold#4), partial_sum(revenue_inr#8)], output=[store_id#2, category#20, sum#488L, sum#489])
+         +- Project [store_id#2, qty_sold#4, revenue_inr#8, category#20]
+            +- BroadcastHashJoin [sku_id#3], [sku_id#19], Inner, BuildRight, false, false
+               :- Filter ((isnotnull(qty_sold#4) AND (qty_sold#4 > 0)) AND isnotnull(sku_id#3))
+               :  +- FileScan csv [store_id#2,sku_id#3,qty_sold#4,revenue_inr#8] Batched: false, DataFilters: [isnotnull(qty_sold#4), (qty_sold#4 > 0), isnotnull(sku_id#3)], Format: CSV, Location: InMemoryFileIndex(1 paths)[file:/C:/Users/HP LAPTOP/Desktop/Honors_Project_3rd_Sem/Grocery-Waste-..., PartitionFilters: [], PushedFilters: [IsNotNull(qty_sold), GreaterThan(qty_sold,0), IsNotNull(sku_id)], ReadSchema: struct<store_id:string,sku_id:string,qty_sold:int,revenue_inr:double>
+               +- BroadcastExchange HashedRelationBroadcastMode(List(input[0, string, false]),false), [plan_id=1158]
+                  +- Filter isnotnull(sku_id#19)
+                     +- FileScan csv [sku_id#19,category#20] Batched: false, DataFilters: [isnotnull(sku_id#19)], Format: CSV, Location: InMemoryFileIndex(1 paths)[file:/C:/Users/HP LAPTOP/Desktop/Honors_Project_3rd_Sem/Grocery-Waste-..., PartitionFilters: [], PushedFilters: [IsNotNull(sku_id)], ReadSchema: struct<sku_id:string,category:string>
+
+
+# Project 24 context: source POS and products are marked synthetic.

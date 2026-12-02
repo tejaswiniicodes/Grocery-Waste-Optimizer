@@ -1,0 +1,225 @@
+{
+  "status": "complete_with_external_cpu_recovery",
+  "stage": "all",
+  "completed_stages": [
+    "dataset",
+    "package",
+    "spark"
+  ],
+  "failures": {
+    "train": "OSError: [WinError 4551] An Application Control policy has blocked this file. Error loading \"C:\\Users\\HP LAPTOP\\Desktop\\Honors_Project_3rd_Sem\\Grocery-Waste-Optimizer\\.venv\\Lib\\site-packages\\torch\\lib\\torch_python.dll\" or one of its dependencies."
+  },
+  "results": {
+    "spark": {
+      "status": "complete",
+      "spark_version": "4.3.0",
+      "master": "local[2]",
+      "java_home": "C:\\Program Files\\Microsoft\\jdk-25.0.5.103-hotspot",
+      "session_timezone": "Asia/Kolkata",
+      "provenance": "Phase 2 synthetic data; timestamps parsed as Asia/Kolkata local instants",
+      "input_rows": {
+        "pos": {
+          "rows": 55426,
+          "null_key_rows": 0,
+          "duplicate_identifier_rows": 0
+        },
+        "sensors": {
+          "rows": 25920,
+          "null_key_rows": 0,
+          "duplicate_identifier_rows": 0
+        },
+        "products": {
+          "rows": 30,
+          "null_key_rows": 0,
+          "duplicate_identifier_rows": 0
+        },
+        "lots": {
+          "rows": 8029,
+          "null_key_rows": 0,
+          "duplicate_identifier_rows": 0
+        },
+        "waste_events": {
+          "rows": 621,
+          "null_key_rows": 0,
+          "duplicate_identifier_rows": 0
+        }
+      },
+      "result_rows": {
+        "daily_store_sku_sales": 8078,
+        "daily_store_revenue": 270,
+        "category_sales": 4,
+        "hourly_sensor_summaries": 25920,
+        "hourly_product_temperature": 194400
+      },
+      "pandas_daily_aggregation_agrees": true,
+      "pandas_reference_rows": 8078,
+      "spark_reference_rows": 8078,
+      "rdd": {
+        "result_keys": 90,
+        "rdd_collect_rows": 90,
+        "rdd_sample": [
+          {
+            "store_id": "S001",
+            "sku_id": "BAK001",
+            "quantity": 744
+          },
+          {
+            "store_id": "S001",
+            "sku_id": "BAK003",
+            "quantity": 612
+          },
+          {
+            "store_id": "S001",
+            "sku_id": "DAI006",
+            "quantity": 948
+          },
+          {
+            "store_id": "S002",
+            "sku_id": "BAK001",
+            "quantity": 934
+          },
+          {
+            "store_id": "S002",
+            "sku_id": "DAI006",
+            "quantity": 1221
+          }
+        ],
+        "total_quantity": 95527,
+        "dataframe_rows": 90,
+        "rdd_dataframe_agree": true
+      },
+      "execution_plan": "reports\\unit5\\spark_execution_plan.txt",
+      "execution_plan_sections": {
+        "Parsed Logical Plan": true,
+        "Analyzed Logical Plan": true,
+        "Optimized Logical Plan": true,
+        "Physical Plan": true
+      },
+      "outputs": "data\\processed\\unit5\\spark",
+      "figure": "outputs\\figures\\unit5\\spark_category_sales.png"
+    },
+    "dataset": {
+      "rows": 7830,
+      "grain": "one store/SKU/08:00 decision per local day",
+      "partition_rows": {
+        "train": 5580,
+        "test": 1170,
+        "validation": 1080
+      },
+      "spoilage_event_positive_counts": {
+        "test": 69,
+        "train": 378,
+        "validation": 67
+      },
+      "spoilage_event_negative_counts": {
+        "test": 1101,
+        "train": 5202,
+        "validation": 1013
+      },
+      "spoilage_exposure_units": {
+        "test": 19148,
+        "train": 90443,
+        "validation": 17506
+      },
+      "spoilage_positive_units": {
+        "test": 77,
+        "train": 395,
+        "validation": 69
+      },
+      "spoilage_zero_exposure_rows": 0,
+      "demand_target_window_hours": 24,
+      "demand_open_hours_per_window": 14,
+      "spoilage_target_window_hours": 24,
+      "demand_label_rows_per_sample": 24,
+      "stock_snapshot_mismatches": 0,
+      "quarantine_snapshot_mismatches": 0,
+      "lot_grain_aggregated_before_demand_join": true,
+      "expiry_and_quarantine_used_as_predictors": false,
+      "expiry_and_quarantine_counts_are_audit_only": true,
+      "feature_names": [
+        "opening_stock_qty",
+        "opening_quarantine_qty",
+        "opening_lot_count",
+        "min_remaining_shelf_life_hours",
+        "max_temperature_exposure_degree_hours",
+        "lag_sales_1h",
+        "lag_sales_24h",
+        "rolling_mean_sales_7d",
+        "markdown_fraction",
+        "lag_footfall_1h",
+        "lag_footfall_24h",
+        "lagged_ambient_temp_c",
+        "lagged_rain_mm",
+        "temp_c",
+        "humidity_pct",
+        "zone_cumulative_exposure_degree_hours",
+        "day_of_week_sin",
+        "day_of_week_cos",
+        "store_id",
+        "sku_id",
+        "category"
+      ],
+      "target_definitions": {
+        "demand_target": "sum of 24 hourly latent-demand labels from 08:00 inclusive to next-day 08:00 exclusive; closed hours are zero",
+        "spoilage_target": "binary event flag derived from positive spoilage units among saleable opening units over the 24-hour Unit I label window",
+        "spoilage_rate_target": "spoilage units divided by saleable opening units; trained as per-unit risk with binomial exposure weighting"
+      }
+    },
+    "package": {
+      "status": "verified",
+      "build_command": "python -m build --wheel",
+      "build_return_code": 0,
+      "wheel_filename": "grocery_waste_optimizer-0.1.0-py3-none-any.whl",
+      "wheel_size_bytes": 185116,
+      "grocery_audit_in_wheel": true,
+      "required_package_files": [
+        "grocery_audit/__init__.py",
+        "grocery_audit/audit.py"
+      ],
+      "missing_package_files": [],
+      "temporary_install_without_dependencies": true,
+      "import_and_audit_check": {
+        "version": "0.1.0",
+        "module": "C:\\Users\\HPLAPT~1\\AppData\\Local\\Temp\\unit5_wheel_verify_dukr21tj\\site\\grocery_audit\\__init__.py",
+        "audit_rows": 2
+      }
+    }
+  },
+  "verification": {
+    "pytest": {
+      "command": "python -m pytest -q",
+      "collected": 92,
+      "passed": 90,
+      "skipped": 2,
+      "failed": 0,
+      "skip_reason": "Windows Application Control blocks torch_python.dll (WinError 4551).",
+      "spark_rdd_dataframe_integration": "passed"
+    },
+    "compileall": {
+      "command": "python -m compileall -q src scripts tests",
+      "status": "passed"
+    },
+    "pip_check": {
+      "command": "python -m pip check",
+      "status": "passed",
+      "output": "No broken requirements found."
+    }
+  },
+  "external_cpu_recovery": {
+    "status": "complete_and_imported",
+    "runtime": "ChatGPT sandbox Linux CPU (not Google Colab)",
+    "torch_version": "2.10.0+cpu",
+    "artifact_manifest": "reports/unit5/local_import_verification.json",
+    "epochs_completed": 8,
+    "best_validation_epoch": 7,
+    "rows": {
+      "train": 5580,
+      "validation": 1080,
+      "test": 1170
+    },
+    "held_out_metrics": "reports/unit5/neural_metrics.json",
+    "model_reload_inference": "passed externally on 1170 test rows",
+    "local_torch_reload": "blocked by Windows Application Control (WinError 4551)"
+  },
+  "local_execution_status": "partial_due_to_windows_application_control"
+}

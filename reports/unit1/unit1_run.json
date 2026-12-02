@@ -1,0 +1,11 @@
+{
+  "status": "complete",
+  "stages": [
+    "validate",
+    "ledger",
+    "features",
+    "demo"
+  ],
+  "outputs": "data/processed/unit1",
+  "reports": "reports/unit1"
+}

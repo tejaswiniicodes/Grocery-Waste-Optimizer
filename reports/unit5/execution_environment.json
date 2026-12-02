@@ -1,0 +1,17 @@
+{
+  "runtime": "ChatGPT sandbox Linux CPU (not Google Colab)",
+  "python": "3.13.5",
+  "device": "cpu",
+  "torch": "2.10.0+cpu",
+  "threads": 2,
+  "dependencies": {
+    "numpy": "2.3.5",
+    "pandas": "2.2.3",
+    "scikit-learn": "1.8.0",
+    "joblib": "1.5.3",
+    "matplotlib": "3.10.8"
+  },
+  "parquet_engine_available": false,
+  "dataset_read": "user-exported CSV; original bundled Parquet checksum independently verified, exact CSV-to-Parquet equality not verified here",
+  "prediction_output": "CSV; original evaluator unchanged except runtime output serialization adapter"
+}

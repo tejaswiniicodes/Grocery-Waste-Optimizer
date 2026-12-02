@@ -1,0 +1,572 @@
+{
+  "demonstration_A_actual_phase4_bread": {
+    "origin": "actual Phase 4 White bread validation context plus Unit I lot snapshots",
+    "recommendation": {
+      "store_id": "S001",
+      "sku_id": "BAK001",
+      "product_name": "White bread loaf",
+      "decision_timestamp": "2026-03-05T08:00:00+05:30",
+      "available_eligible_inventory_units": 10,
+      "remaining_shelf_life_hours": 69.0,
+      "current_markdown_fraction": 0.2,
+      "current_selling_price_inr": 33.6,
+      "recommended_markdown_fraction": 0.0,
+      "recommended_selling_price_inr": 42.0,
+      "projected_fulfilled_sales_units": 9.923819132395696,
+      "projected_waste_within_horizon_units": 0.0761808676043049,
+      "projected_revenue_inr": 416.77324189328203,
+      "incremental_decision_value_inr": 416.6940137909735,
+      "projected_net_profit_inr": 156.29401379097357,
+      "forecast_support_warnings": [
+        "This category × expiry-urgency × markdown combination had no training rows."
+      ],
+      "recommendation_status": "recommendation_available_for_human_review"
+    },
+    "candidate_evaluations": [
+      {
+        "markdown_fraction": 0.0,
+        "selling_price_inr": 42.0,
+        "expected_demand_units_low_sensitivity": 5.902334391322829,
+        "expected_demand_units_central": 7.377917989153536,
+        "expected_demand_units_high_sensitivity": 8.853501586984242,
+        "expected_fulfilled_sales_units": 7.105046115939706,
+        "expected_revenue_inr": 298.4119368694676,
+        "expected_disposal_expense_inr": 0.07526880098556765,
+        "projected_spoilage_units": 0.07237384710150735,
+        "projected_expiry_units": 0.0,
+        "projected_waste_units": 0.07237384710150735,
+        "immediate_incremental_value_inr": 298.336668068482,
+        "projected_inventory_after_interval_units": 2.8225800369587866,
+        "training_support_rows_min": 1132,
+        "supported": true,
+        "support_warnings": [],
+        "forecast_horizon": "hourly forecasts summed once for this open selling interval",
+        "forecast_context": "decision-time lag_sales_24h/rolling mean/weather/footfall frozen; clock, remaining shelf life, stock, and within-interval lag_sales_1h recursively projected"
+      },
+      {
+        "markdown_fraction": 0.1,
+        "selling_price_inr": 37.800000000000004,
+        "expected_demand_units_low_sensitivity": 6.499980942558754,
+        "expected_demand_units_central": 8.124976178198441,
+        "expected_demand_units_high_sensitivity": 9.749971413838129,
+        "expected_fulfilled_sales_units": 7.662723236100354,
+        "expected_revenue_inr": 289.6509383245934,
+        "expected_disposal_expense_inr": 0.060769195861390804,
+        "projected_spoilage_units": 0.05843191909749116,
+        "projected_expiry_units": 0.0,
+        "projected_waste_units": 0.05843191909749116,
+        "immediate_incremental_value_inr": 289.59016912873204,
+        "projected_inventory_after_interval_units": 2.2788448448021548,
+        "training_support_rows_min": 1513,
+        "supported": true,
+        "support_warnings": [],
+        "forecast_horizon": "hourly forecasts summed once for this open selling interval",
+        "forecast_context": "decision-time lag_sales_24h/rolling mean/weather/footfall frozen; clock, remaining shelf life, stock, and within-interval lag_sales_1h recursively projected"
+      },
+      {
+        "markdown_fraction": 0.2,
+        "selling_price_inr": 33.6,
+        "expected_demand_units_low_sensitivity": 7.494833114296558,
+        "expected_demand_units_central": 9.368541392870696,
+        "expected_demand_units_high_sensitivity": 11.242249671444835,
+        "expected_fulfilled_sales_units": 8.434338596761364,
+        "expected_revenue_inr": 283.39377685118177,
+        "expected_disposal_expense_inr": 0.040707196484204546,
+        "projected_spoilage_units": 0.039141535080965906,
+        "projected_expiry_units": 0.0,
+        "projected_waste_units": 0.039141535080965906,
+        "immediate_incremental_value_inr": 283.35306965469755,
+        "projected_inventory_after_interval_units": 1.5265198681576702,
+        "training_support_rows_min": 1529,
+        "supported": true,
+        "support_warnings": [],
+        "forecast_horizon": "hourly forecasts summed once for this open selling interval",
+        "forecast_context": "decision-time lag_sales_24h/rolling mean/weather/footfall frozen; clock, remaining shelf life, stock, and within-interval lag_sales_1h recursively projected"
+      },
+      {
+        "markdown_fraction": 0.25,
+        "selling_price_inr": 31.5,
+        "expected_demand_units_low_sensitivity": 7.488011107463432,
+        "expected_demand_units_central": 9.36001388432929,
+        "expected_demand_units_high_sensitivity": 11.232016661195146,
+        "expected_fulfilled_sales_units": 8.429737767218347,
+        "expected_revenue_inr": 265.5367396673779,
+        "expected_disposal_expense_inr": 0.040826818052323,
+        "projected_spoilage_units": 0.03925655581954136,
+        "projected_expiry_units": 0.0,
+        "projected_waste_units": 0.03925655581954136,
+        "immediate_incremental_value_inr": 265.4959128493256,
+        "projected_inventory_after_interval_units": 1.5310056769621128,
+        "training_support_rows_min": 306,
+        "supported": true,
+        "support_warnings": [],
+        "forecast_horizon": "hourly forecasts summed once for this open selling interval",
+        "forecast_context": "decision-time lag_sales_24h/rolling mean/weather/footfall frozen; clock, remaining shelf life, stock, and within-interval lag_sales_1h recursively projected"
+      },
+      {
+        "markdown_fraction": 0.3,
+        "selling_price_inr": 29.4,
+        "expected_demand_units_low_sensitivity": 8.014759208617773,
+        "expected_demand_units_central": 10.018449010772216,
+        "expected_demand_units_high_sensitivity": 12.022138812926658,
+        "expected_fulfilled_sales_units": 8.75732671456461,
+        "expected_revenue_inr": 257.4654054081995,
+        "expected_disposal_expense_inr": 0.03230950542132015,
+        "projected_spoilage_units": 0.03106683213588476,
+        "projected_expiry_units": 0.0,
+        "projected_waste_units": 0.03106683213588476,
+        "immediate_incremental_value_inr": 257.4330959027782,
+        "projected_inventory_after_interval_units": 1.2116064532995052,
+        "training_support_rows_min": 78,
+        "supported": true,
+        "support_warnings": [],
+        "forecast_horizon": "hourly forecasts summed once for this open selling interval",
+        "forecast_context": "decision-time lag_sales_24h/rolling mean/weather/footfall frozen; clock, remaining shelf life, stock, and within-interval lag_sales_1h recursively projected"
+      },
+      {
+        "markdown_fraction": 0.4,
+        "selling_price_inr": 25.2,
+        "expected_demand_units_low_sensitivity": 9.60899041198872,
+        "expected_demand_units_central": 12.0112380149859,
+        "expected_demand_units_high_sensitivity": 14.413485617983078,
+        "expected_fulfilled_sales_units": 9.439130259662212,
+        "expected_revenue_inr": 237.86608254348772,
+        "expected_disposal_expense_inr": 0.014582613248782466,
+        "projected_spoilage_units": 0.014021743508444678,
+        "projected_expiry_units": 0.0,
+        "projected_waste_units": 0.014021743508444678,
+        "immediate_incremental_value_inr": 237.85149993023893,
+        "projected_inventory_after_interval_units": 0.5468479968293424,
+        "training_support_rows_min": 58,
+        "supported": true,
+        "support_warnings": [],
+        "forecast_horizon": "hourly forecasts summed once for this open selling interval",
+        "forecast_context": "decision-time lag_sales_24h/rolling mean/weather/footfall frozen; clock, remaining shelf life, stock, and within-interval lag_sales_1h recursively projected"
+      },
+      {
+        "markdown_fraction": 0.5,
+        "selling_price_inr": 21.0,
+        "expected_demand_units_low_sensitivity": 12.166798436909176,
+        "expected_demand_units_central": 15.208498046136468,
+        "expected_demand_units_high_sensitivity": 18.25019765536376,
+        "expected_fulfilled_sales_units": 9.877040030868322,
+        "expected_revenue_inr": 207.41784064823474,
+        "expected_disposal_expense_inr": 0.003196959197423647,
+        "projected_spoilage_units": 0.003073999228291968,
+        "projected_expiry_units": 0.0,
+        "projected_waste_units": 0.003073999228291968,
+        "immediate_incremental_value_inr": 207.41464368903732,
+        "projected_inventory_after_interval_units": 0.11988596990338676,
+        "training_support_rows_min": 48,
+        "supported": true,
+        "support_warnings": [],
+        "forecast_horizon": "hourly forecasts summed once for this open selling interval",
+        "forecast_context": "decision-time lag_sales_24h/rolling mean/weather/footfall frozen; clock, remaining shelf life, stock, and within-interval lag_sales_1h recursively projected"
+      }
+    ],
+    "previous_phase4_20_percent_remaining_day_demand": 9.956,
+    "unit3_20_percent_recursively_projected_current_day_demand": 9.368541392870696,
+    "difference_note": "Unit II holds stock and decision-time lag context fixed across each remaining-hour sum. Unit III recursively feeds expected within-day fulfilled sales and projected inventory into later hourly feature rows; this changes the total without refitting the frozen model."
+  },
+  "demonstration_B_expiry_urgency": {
+    "origin": "controlled deterministic fixture; not an original scenario record",
+    "initial_inventory_units": 4,
+    "list_price_inr": 50.0,
+    "shelf_life": "expires after the second decision interval",
+    "expected_demand_by_period_and_markdown": [
+      [
+        0.5,
+        0.8,
+        1.2,
+        1.6,
+        2.0,
+        2.8,
+        3.8
+      ],
+      [
+        0.2,
+        0.4,
+        0.7,
+        1.0,
+        1.5,
+        2.6,
+        4.2
+      ]
+    ],
+    "waiting_policy_value_inr": 113.6,
+    "waiting_first_markdown": 0.0,
+    "immediate_markdown_policy_value_inr": 130.0,
+    "immediate_first_markdown": 0.3,
+    "unconstrained_dp_value_inr": 130.0,
+    "unconstrained_recommended_first_markdown": 0.3,
+    "value_difference_immediate_minus_wait_inr": 16.400000000000006
+  },
+  "demonstration_C_shared_sku_multi_lot_fefo": {
+    "origin": "controlled FEFO fixture; one shared SKU forecast budget, not a Phase 2 data modification",
+    "starting_units": 7,
+    "lots": [
+      {
+        "lot_id": "L_URGENT",
+        "saleable_units": 2,
+        "expiry_at": "2026-03-06T05:00:00+05:30"
+      },
+      {
+        "lot_id": "L_MIDDLE",
+        "saleable_units": 3,
+        "expiry_at": "2026-03-06T05:00:00+05:30"
+      },
+      {
+        "lot_id": "L_FRESH",
+        "saleable_units": 2,
+        "expiry_at": "2026-03-08T05:00:00+05:30"
+      }
+    ],
+    "status": "optimized",
+    "recommended_markdown_fraction": 0.1,
+    "first_period_expected_sku_demand": 3.105,
+    "first_period_expected_fulfilled_sales": 3.0839998350483886,
+    "first_period_fefo_sales_by_lot": {
+      "L_URGENT": 1.771170832754943,
+      "L_MIDDLE": 1.1788744578133736,
+      "L_FRESH": 0.1339545444800718
+    },
+    "projected_total_sales_units": 4.831356451355113,
+    "projected_expiry_units": 2.168643548644888,
+    "projected_spoilage_units": 0.0,
+    "terminal_inventory_units": 0.0,
+    "shared_sku_demand_budget_check": true,
+    "inventory_conservation_check": true,
+    "dp_value_table": [
+      {
+        "period": 0,
+        "values": {
+          "2|3|2": 223.97917984386876
+        },
+        "actions": {
+          "2|3|2": 1
+        }
+      },
+      {
+        "period": 1,
+        "values": {
+          "0|0|2": 93.38272568494622,
+          "0|0|1": 48.859090635335555,
+          "0|0|0": 0.0
+        },
+        "actions": {
+          "0|0|2": 0,
+          "0|0|1": 0,
+          "0|0|0": -1
+        }
+      },
+      {
+        "period": 2,
+        "values": {
+          "0|0|2": 67.96507546265653,
+          "0|0|1": 41.56975670069909,
+          "0|0|0": 0.0
+        },
+        "actions": {
+          "0|0|2": 0,
+          "0|0|1": 0,
+          "0|0|0": -1
+        }
+      },
+      {
+        "period": 3,
+        "values": {
+          "0|0|0": 0.0
+        },
+        "actions": {
+          "0|0|0": -1
+        }
+      }
+    ],
+    "dp_action_table": [
+      {
+        "2|3|2": 1
+      },
+      {
+        "0|0|2": 0,
+        "0|0|1": 0,
+        "0|0|0": -1
+      },
+      {
+        "0|0|2": 0,
+        "0|0|1": 0,
+        "0|0|0": -1
+      },
+      {
+        "0|0|0": -1
+      }
+    ]
+  },
+  "demonstration_D_ineligible_inventory": {
+    "expired": "no_sale_expired_inventory",
+    "quarantined": "no_sale_quarantined_inventory",
+    "zero_inventory": "no_sale_zero_inventory",
+    "missing_critical_eligibility": "review_required"
+  },
+  "demonstration_E_forecast_support": {
+    "actual_context_candidate_support": [
+      {
+        "markdown_fraction": 0.0,
+        "supported": true,
+        "training_support_rows_min": 1132,
+        "warnings": []
+      },
+      {
+        "markdown_fraction": 0.1,
+        "supported": true,
+        "training_support_rows_min": 1513,
+        "warnings": []
+      },
+      {
+        "markdown_fraction": 0.2,
+        "supported": true,
+        "training_support_rows_min": 1529,
+        "warnings": []
+      },
+      {
+        "markdown_fraction": 0.25,
+        "supported": true,
+        "training_support_rows_min": 306,
+        "warnings": []
+      },
+      {
+        "markdown_fraction": 0.3,
+        "supported": true,
+        "training_support_rows_min": 78,
+        "warnings": []
+      },
+      {
+        "markdown_fraction": 0.4,
+        "supported": true,
+        "training_support_rows_min": 58,
+        "warnings": []
+      },
+      {
+        "markdown_fraction": 0.5,
+        "supported": true,
+        "training_support_rows_min": 48,
+        "warnings": []
+      }
+    ],
+    "unknown_sku_fixture": {
+      "recommendation_status": "review_required_unsupported_forecast",
+      "recommended_markdown_fraction": null,
+      "human_review_required": true,
+      "warning_count": 1,
+      "warnings": [
+        "This SKU identifier was not observed in synthetic training data."
+      ],
+      "supported_candidate_count": 0,
+      "unsupported_action_rows": 7
+    },
+    "policy": "unsupported actions are excluded; no supported path returns manual review; no aggressive fallback is selected"
+  },
+  "demonstration_F_memory_performance": {
+    "memory_shape": [
+      1,
+      11,
+      7
+    ],
+    "memory_strides_c": [
+      616,
+      56,
+      8
+    ],
+    "memory_strides_f": [
+      8,
+      8,
+      88
+    ],
+    "view_checks": {
+      "basic_slice": {
+        "shape": [
+          1,
+          11,
+          4
+        ],
+        "shares_memory": true,
+        "strides_bytes": [
+          616,
+          56,
+          16
+        ]
+      },
+      "transpose": {
+        "shape": [
+          7,
+          11,
+          1
+        ],
+        "shares_memory": true,
+        "strides_bytes": [
+          8,
+          56,
+          616
+        ]
+      },
+      "explicit_copy": {
+        "shape": [
+          1,
+          11,
+          7
+        ],
+        "shares_memory": false,
+        "strides_bytes": [
+          616,
+          56,
+          8
+        ]
+      },
+      "c_order_reshape": {
+        "shape": [
+          77
+        ],
+        "shares_memory": true,
+        "strides_bytes": [
+          8
+        ]
+      },
+      "f_array_reshape_f_order": {
+        "shape": [
+          77
+        ],
+        "shares_memory": true,
+        "strides_bytes": [
+          8
+        ]
+      },
+      "f_array_reshape_c_order": {
+        "shape": [
+          77
+        ],
+        "shares_memory": false,
+        "strides_bytes": [
+          8
+        ]
+      }
+    },
+    "benchmark_workloads": [
+      {
+        "batch_rows": 1,
+        "markdown_actions": 7,
+        "candidate_evaluations": 7,
+        "array_shape": [
+          1,
+          7
+        ],
+        "input_memory_bytes": 128,
+        "scalar_python_median_seconds": 4.699919372797012e-06,
+        "numpy_median_seconds": 2.2399937734007835e-05,
+        "numba_warm_median_seconds": 2.299901098012924e-06,
+        "numba_speedup_vs_scalar": 2.043531079165823,
+        "numpy_speedup_vs_scalar": 0.20981841238163543,
+        "numba_speedup_vs_numpy": 9.739522170479853,
+        "scalar_numpy_max_abs_error": 0.0,
+        "numba_numpy_max_abs_error": 0.0,
+        "numba_kernel_definition_compile_seconds": 0.10785400005988777,
+        "numba_first_call_seconds": 3.3899908885359764e-05,
+        "benchmark_input_note": "Seeded controlled positive log-shock variations around the actual Phase 4 White bread candidate price/demand vectors; not store outcomes."
+      },
+      {
+        "batch_rows": 256,
+        "markdown_actions": 7,
+        "candidate_evaluations": 1792,
+        "array_shape": [
+          256,
+          7
+        ],
+        "input_memory_bytes": 32768,
+        "scalar_python_median_seconds": 0.0008865999989211559,
+        "numpy_median_seconds": 3.3400021493434906e-05,
+        "numba_warm_median_seconds": 5.200039595365524e-06,
+        "numba_speedup_vs_scalar": 170.49870153129757,
+        "numpy_speedup_vs_scalar": 26.54489306527619,
+        "numba_speedup_vs_numpy": 6.423032148294081,
+        "scalar_numpy_max_abs_error": 0.0,
+        "numba_numpy_max_abs_error": 0.0,
+        "numba_kernel_definition_compile_seconds": null,
+        "numba_first_call_seconds": null,
+        "benchmark_input_note": "Seeded controlled positive log-shock variations around the actual Phase 4 White bread candidate price/demand vectors; not store outcomes."
+      },
+      {
+        "batch_rows": 4096,
+        "markdown_actions": 7,
+        "candidate_evaluations": 28672,
+        "array_shape": [
+          4096,
+          7
+        ],
+        "input_memory_bytes": 524288,
+        "scalar_python_median_seconds": 0.014480900019407272,
+        "numpy_median_seconds": 0.00017230003140866756,
+        "numba_warm_median_seconds": 4.5900000259280205e-05,
+        "numba_speedup_vs_scalar": 315.4880160698796,
+        "numpy_speedup_vs_scalar": 84.04467428715053,
+        "numba_speedup_vs_numpy": 3.75381329924571,
+        "scalar_numpy_max_abs_error": 0.0,
+        "numba_numpy_max_abs_error": 0.0,
+        "numba_kernel_definition_compile_seconds": null,
+        "numba_first_call_seconds": null,
+        "benchmark_input_note": "Seeded controlled positive log-shock variations around the actual Phase 4 White bread candidate price/demand vectors; not store outcomes."
+      }
+    ],
+    "compile_first_call_seconds": null
+  },
+  "dp_validation": {
+    "exact_small_case": {
+      "state_inventory_units": [
+        0,
+        1,
+        2
+      ],
+      "periods": 2,
+      "actions": [
+        0.0,
+        0.5
+      ],
+      "dp_value_inr": 20.0,
+      "exhaustive_best_path_indices": [
+        0,
+        0
+      ],
+      "exhaustive_best_value_inr": 20.0,
+      "absolute_difference": 0.0,
+      "passed": true
+    },
+    "poisson_fulfillment_check": {
+      "expected_demand_mean": 2.0,
+      "available_units": 1,
+      "correct_expected_fulfilled_sales": 0.8646647167633873,
+      "incorrect_min_mean_stock_shortcut": 1.0,
+      "difference": 0.1353352832366127,
+      "passed": true
+    },
+    "array_evidence": {
+      "reward_tensor_shape": [
+        2,
+        3,
+        2
+      ],
+      "shape_contract": "(periods, inventory_states, markdown_actions)",
+      "dtype": "float64",
+      "nbytes": 96,
+      "vectorized_ufuncs": [
+        "np.minimum",
+        "np.maximum",
+        "np.multiply",
+        "np.subtract"
+      ],
+      "reductions": [
+        "np.sum",
+        "np.max",
+        "np.argmax"
+      ]
+    },
+    "fractional_reference_demand_assumption": "floor/ceil two-point outcomes preserve each fractional model mean; not a calibrated count distribution"
+  },
+  "controlled_fixture_note": "Urgency, FEFO and ineligible examples are deterministic test/demo fixtures. They do not alter or re-simulate the Phase 2 source data."
+}

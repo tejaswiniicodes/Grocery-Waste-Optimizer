@@ -1,0 +1,17 @@
+{
+  "before": {
+    "data\\processed\\unit1\\demand_features.parquet": "08cf244123c946ec820475c710dee980f1338c9911a5130617b0d55dc707069c",
+    "data\\processed\\unit1\\demand_labels.parquet": "e5886c760414dc917d6a0c20196266f645251ba60a7c95677a5b6b640068a49a",
+    "data\\processed\\unit1\\joined_features.parquet": "98f91ddeab849878a524f716be090e8ac9eafe572424e5f1ff1c6ea30eff27cf",
+    "data\\processed\\unit1\\lot_labels.parquet": "8e830639b960ae614027227e031d1145743eb7eaf77bb57afe6489d6123f440d",
+    "data\\processed\\unit1\\hourly_sales_long.parquet": "1217fd726593a4e253a256b898a5e58dbbbdfdfe7c28adb8f468ea38e9ccdfa8"
+  },
+  "after": {
+    "data\\processed\\unit1\\demand_features.parquet": "08cf244123c946ec820475c710dee980f1338c9911a5130617b0d55dc707069c",
+    "data\\processed\\unit1\\demand_labels.parquet": "e5886c760414dc917d6a0c20196266f645251ba60a7c95677a5b6b640068a49a",
+    "data\\processed\\unit1\\joined_features.parquet": "98f91ddeab849878a524f716be090e8ac9eafe572424e5f1ff1c6ea30eff27cf",
+    "data\\processed\\unit1\\lot_labels.parquet": "8e830639b960ae614027227e031d1145743eb7eaf77bb57afe6489d6123f440d",
+    "data\\processed\\unit1\\hourly_sales_long.parquet": "1217fd726593a4e253a256b898a5e58dbbbdfdfe7c28adb8f468ea38e9ccdfa8"
+  },
+  "all_match": true
+}

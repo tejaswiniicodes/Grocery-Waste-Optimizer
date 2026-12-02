@@ -1,0 +1,151 @@
+{
+  "phase": "Phase 3 Unit I",
+  "status": "valid",
+  "source_validation": {
+    "products": 30,
+    "stores": 3,
+    "lots": 8029,
+    "pos_rows": 55426,
+    "sales_allocation_rows": 57621,
+    "lot_events": 66357,
+    "sensors": 25920,
+    "footfall": 6480,
+    "freshretail_train_sample": 7200,
+    "freshretail_eval_sample_loaded": false
+  },
+  "input_contracts": [
+    {
+      "name": "products",
+      "path": "data/raw/synthetic/products.csv",
+      "rows": 30,
+      "columns": 15,
+      "status": "valid"
+    },
+    {
+      "name": "stores",
+      "path": "data/raw/synthetic/stores.csv",
+      "rows": 3,
+      "columns": 8,
+      "status": "valid"
+    },
+    {
+      "name": "lots",
+      "path": "data/raw/synthetic/lots.csv",
+      "rows": 8029,
+      "columns": 11,
+      "status": "valid"
+    },
+    {
+      "name": "pos",
+      "path": "data/raw/synthetic/pos.csv",
+      "rows": 55426,
+      "columns": 10,
+      "status": "valid"
+    },
+    {
+      "name": "sales_allocations",
+      "path": "data/raw/synthetic/sales_allocations.csv",
+      "rows": 57621,
+      "columns": 7,
+      "status": "valid"
+    },
+    {
+      "name": "markdown",
+      "path": "data/raw/synthetic/markdown_history.csv",
+      "rows": 8100,
+      "columns": 9,
+      "status": "valid"
+    },
+    {
+      "name": "weather",
+      "path": "data/raw/synthetic/weather.csv",
+      "rows": 270,
+      "columns": 6,
+      "status": "valid"
+    },
+    {
+      "name": "footfall",
+      "path": "data/raw/synthetic/footfall.csv",
+      "rows": 6480,
+      "columns": 4,
+      "status": "valid"
+    },
+    {
+      "name": "sensors",
+      "path": "data/raw/synthetic/sensors.jsonl",
+      "rows": 25920,
+      "columns": 9,
+      "status": "valid"
+    },
+    {
+      "name": "events",
+      "path": "data/processed/lot_events.parquet",
+      "rows": 66357,
+      "columns": 17,
+      "status": "valid"
+    },
+    {
+      "name": "features_inference",
+      "path": "data/processed/features_inference.parquet",
+      "rows": 14875,
+      "columns": 30,
+      "status": "valid"
+    },
+    {
+      "name": "demand_inference",
+      "path": "data/processed/demand_inference_features.parquet",
+      "rows": 194400,
+      "columns": 18,
+      "status": "valid"
+    },
+    {
+      "name": "lot_labels",
+      "path": "data/processed/features.parquet",
+      "rows": 14380,
+      "columns": 35,
+      "status": "valid"
+    },
+    {
+      "name": "demand_labels",
+      "path": "data/processed/demand_features.parquet",
+      "rows": 194400,
+      "columns": 23,
+      "status": "valid"
+    },
+    {
+      "name": "freshretail_train",
+      "path": "data/samples/freshretailnet_train_sample.parquet",
+      "rows": 7200,
+      "columns": 19,
+      "status": "valid"
+    }
+  ],
+  "invariants": {
+    "invalid_expiry": 0,
+    "invalid_lot_qty": 0,
+    "invalid_pos_qty": 0,
+    "invalid_event_qty": 0,
+    "duplicate_lots": 0,
+    "orphan_pos_or_sale_event": 0
+  },
+  "manifest_verification": {
+    "phase1": {
+      "manifest_path": "reports/dataset_manifest.csv",
+      "checked": 9,
+      "matches": 9,
+      "issues": []
+    },
+    "phase2": {
+      "manifest_path": "reports/synthetic_dataset_manifest.csv",
+      "checked": 16,
+      "matches": 16,
+      "issues": []
+    }
+  },
+  "threshold_assumptions": {
+    "quarantine_exposure_degree_hours": 20.0,
+    "quarantine_hold_hours": 6,
+    "product_limits_from": "synthetic products.csv temp_limit_c",
+    "interpretation": "scenario/demo assumptions, not validated food-safety limits"
+  }
+}

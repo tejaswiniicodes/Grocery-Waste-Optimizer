@@ -1,0 +1,52 @@
+{
+  "exact_small_case": {
+    "state_inventory_units": [
+      0,
+      1,
+      2
+    ],
+    "periods": 2,
+    "actions": [
+      0.0,
+      0.5
+    ],
+    "dp_value_inr": 20.0,
+    "exhaustive_best_path_indices": [
+      0,
+      0
+    ],
+    "exhaustive_best_value_inr": 20.0,
+    "absolute_difference": 0.0,
+    "passed": true
+  },
+  "poisson_fulfillment_check": {
+    "expected_demand_mean": 2.0,
+    "available_units": 1,
+    "correct_expected_fulfilled_sales": 0.8646647167633873,
+    "incorrect_min_mean_stock_shortcut": 1.0,
+    "difference": 0.1353352832366127,
+    "passed": true
+  },
+  "array_evidence": {
+    "reward_tensor_shape": [
+      2,
+      3,
+      2
+    ],
+    "shape_contract": "(periods, inventory_states, markdown_actions)",
+    "dtype": "float64",
+    "nbytes": 96,
+    "vectorized_ufuncs": [
+      "np.minimum",
+      "np.maximum",
+      "np.multiply",
+      "np.subtract"
+    ],
+    "reductions": [
+      "np.sum",
+      "np.max",
+      "np.argmax"
+    ]
+  },
+  "fractional_reference_demand_assumption": "floor/ceil two-point outcomes preserve each fractional model mean; not a calibrated count distribution"
+}

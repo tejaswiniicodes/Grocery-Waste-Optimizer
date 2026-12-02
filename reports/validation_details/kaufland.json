@@ -1,0 +1,135 @@
+{
+  "dataset_id": "kaufland",
+  "checks": [
+    {
+      "dataset_id": "kaufland",
+      "dataset_name": "Kaufland Datathon 2020 Retail Supply Chain",
+      "local_file_path": "data/raw/kaufland/datathon_masterdata.csv",
+      "check": "negative_numeric_values:order_qty",
+      "result": "pass",
+      "count": 0,
+      "severity": "high",
+      "details": "Potential negative inventory/sales quantity"
+    },
+    {
+      "dataset_id": "kaufland",
+      "dataset_name": "Kaufland Datathon 2020 Retail Supply Chain",
+      "local_file_path": "data/raw/kaufland/datathon_masterdata.csv",
+      "check": "negative_numeric_values:transport_qty",
+      "result": "pass",
+      "count": 0,
+      "severity": "high",
+      "details": "Potential negative inventory/sales quantity"
+    },
+    {
+      "dataset_id": "kaufland",
+      "dataset_name": "Kaufland Datathon 2020 Retail Supply Chain",
+      "local_file_path": "data/raw/kaufland/datathon_masterdata.csv",
+      "check": "negative_numeric_values:min_stock",
+      "result": "pass",
+      "count": 0,
+      "severity": "high",
+      "details": "Potential negative inventory/sales quantity"
+    },
+    {
+      "dataset_id": "kaufland",
+      "dataset_name": "Kaufland Datathon 2020 Retail Supply Chain",
+      "local_file_path": "data/raw/kaufland/datathon_masterdata.csv",
+      "check": "negative_numeric_values:max_stock",
+      "result": "pass",
+      "count": 0,
+      "severity": "high",
+      "details": "Potential negative inventory/sales quantity"
+    },
+    {
+      "dataset_id": "kaufland",
+      "dataset_name": "Kaufland Datathon 2020 Retail Supply Chain",
+      "local_file_path": "data/raw/kaufland/datathon_masterdata.csv",
+      "check": "missing_product_identifier",
+      "result": "pass",
+      "count": 0,
+      "severity": "high",
+      "details": "Identifier column: item_id"
+    },
+    {
+      "dataset_id": "kaufland",
+      "dataset_name": "Kaufland Datathon 2020 Retail Supply Chain",
+      "local_file_path": "data/raw/kaufland/datathon_masterdata.csv",
+      "check": "duplicate_product_identifiers",
+      "result": "pass",
+      "count": 0,
+      "severity": "medium",
+      "details": "Checked at the source table's product-master grain"
+    },
+    {
+      "dataset_id": "kaufland",
+      "dataset_name": "Kaufland Datathon 2020 Retail Supply Chain",
+      "local_file_path": "data/raw/kaufland/datathon_masterdata.csv",
+      "check": "sha256_present",
+      "result": "pass",
+      "count": 0,
+      "severity": "info",
+      "details": "SHA-256 calculated from local bytes"
+    },
+    {
+      "dataset_id": "kaufland",
+      "dataset_name": "Kaufland Datathon 2020 Retail Supply Chain",
+      "local_file_path": "data/raw/kaufland/datathon_sales.csv",
+      "check": "negative_numeric_values:sold_qty",
+      "result": "issue",
+      "count": 4,
+      "severity": "high",
+      "details": "Potential negative inventory/sales quantity"
+    },
+    {
+      "dataset_id": "kaufland",
+      "dataset_name": "Kaufland Datathon 2020 Retail Supply Chain",
+      "local_file_path": "data/raw/kaufland/datathon_sales.csv",
+      "check": "missing_product_identifier",
+      "result": "pass",
+      "count": 0,
+      "severity": "high",
+      "details": "Identifier column: item_id"
+    },
+    {
+      "dataset_id": "kaufland",
+      "dataset_name": "Kaufland Datathon 2020 Retail Supply Chain",
+      "local_file_path": "data/raw/kaufland/datathon_sales.csv",
+      "check": "duplicate_item_date_keys",
+      "result": "pass",
+      "count": 0,
+      "severity": "medium",
+      "details": "Repeated item IDs are expected across dates; checked composite key ['item_id', 'the_date']"
+    },
+    {
+      "dataset_id": "kaufland",
+      "dataset_name": "Kaufland Datathon 2020 Retail Supply Chain",
+      "local_file_path": "data/raw/kaufland/datathon_sales.csv",
+      "check": "invalid_dates:the_date",
+      "result": "pass",
+      "count": 0,
+      "severity": "medium",
+      "details": "Invalid non-empty date values are reported; source values remain unchanged"
+    },
+    {
+      "dataset_id": "kaufland",
+      "dataset_name": "Kaufland Datathon 2020 Retail Supply Chain",
+      "local_file_path": "data/raw/kaufland/datathon_sales.csv",
+      "check": "missing_dates:the_date",
+      "result": "pass",
+      "count": 0,
+      "severity": "medium",
+      "details": "Missing dates are reported; source values remain unchanged"
+    },
+    {
+      "dataset_id": "kaufland",
+      "dataset_name": "Kaufland Datathon 2020 Retail Supply Chain",
+      "local_file_path": "data/raw/kaufland/datathon_sales.csv",
+      "check": "sha256_present",
+      "result": "pass",
+      "count": 0,
+      "severity": "info",
+      "details": "SHA-256 calculated from local bytes"
+    }
+  ]
+}

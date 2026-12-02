@@ -1,0 +1,73 @@
+{
+  "explicit_allowlists_used": true,
+  "excluded_columns": [
+    "current realized sales",
+    "current latent demand",
+    "sales_target",
+    "lost_demand_target",
+    "stockout_target",
+    "spoilage_target",
+    "expired_target",
+    "quarantine_disposal_target",
+    "future waste",
+    "future stockout outcomes",
+    "closing stock",
+    "base_daily_demand",
+    "price_elasticity simulator parameter",
+    "customer_count current interval",
+    "same-day realized weather",
+    "current/future sensor observations",
+    "raw current sales in the FreshRetailNet target interval"
+  ],
+  "synthetic_current_sales_feature_columns": [],
+  "real_stockout_observations_excluded_from_primary_target": true,
+  "unlabeled_lot_boundary_rows_excluded_from_fit": 495,
+  "features": {
+    "synthetic_hourly": [
+      "markdown_fraction",
+      "remaining_hours_min",
+      "hour",
+      "day_of_week",
+      "lag_sales_1h",
+      "lag_sales_24h",
+      "rolling_mean_sales_7d",
+      "stock_qty",
+      "quarantined_qty",
+      "lag_footfall_1h",
+      "lag_footfall_24h",
+      "lagged_ambient_temp_c",
+      "lagged_rain_mm",
+      "category",
+      "store_id",
+      "sku_id"
+    ],
+    "real_freshretailnet": [
+      "markdown_fraction",
+      "hour",
+      "day_of_week",
+      "lag_sales_1h",
+      "lag_sales_24h",
+      "rolling_mean_sales_7d",
+      "weather_temp_lag_24h",
+      "weather_rain_lag_24h",
+      "holiday_flag",
+      "store_id",
+      "product_id",
+      "first_category_id"
+    ],
+    "lot_allocated_sales": [
+      "markdown_fraction",
+      "remaining_hours",
+      "day_of_week",
+      "footfall_lag",
+      "lag_sales_1d",
+      "category",
+      "store_id",
+      "sku_id"
+    ]
+  },
+  "lag_construction": "shifted prior fully available normalized sales; current target values masked when stock status is censored",
+  "no_fit_transform_on_validation_test": true,
+  "split_horizon_boundary_checked": true,
+  "development_mode": false
+}

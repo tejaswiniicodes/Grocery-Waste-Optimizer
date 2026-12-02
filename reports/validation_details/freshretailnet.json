@@ -1,0 +1,185 @@
+{
+  "dataset_id": "freshretailnet",
+  "checks": [
+    {
+      "dataset_id": "freshretailnet",
+      "dataset_name": "FreshRetailNet-50K",
+      "local_file_path": "data/raw/freshretailnet/data/train.parquet",
+      "check": "required_primary_columns",
+      "result": "pass",
+      "count": 0,
+      "severity": "high",
+      "details": "Missing columns: []"
+    },
+    {
+      "dataset_id": "freshretailnet",
+      "dataset_name": "FreshRetailNet-50K",
+      "local_file_path": "data/raw/freshretailnet/data/train.parquet",
+      "check": "negative_sale_amount",
+      "result": "pass",
+      "count": 0,
+      "severity": "high",
+      "details": "sale_amount is normalized; negative values are still invalid"
+    },
+    {
+      "dataset_id": "freshretailnet",
+      "dataset_name": "FreshRetailNet-50K",
+      "local_file_path": "data/raw/freshretailnet/data/train.parquet",
+      "check": "missing_product_identifier",
+      "result": "pass",
+      "count": 0,
+      "severity": "high",
+      "details": "Counts null product_id values"
+    },
+    {
+      "dataset_id": "freshretailnet",
+      "dataset_name": "FreshRetailNet-50K",
+      "local_file_path": "data/raw/freshretailnet/data/train.parquet",
+      "check": "invalid_dates",
+      "result": "pass",
+      "count": 0,
+      "severity": "high",
+      "details": "dt must parse as YYYY-MM-DD"
+    },
+    {
+      "dataset_id": "freshretailnet",
+      "dataset_name": "FreshRetailNet-50K",
+      "local_file_path": "data/raw/freshretailnet/data/train.parquet",
+      "check": "normalized_noninteger_sales",
+      "result": "pass",
+      "count": 4036741,
+      "severity": "info",
+      "details": "Non-integer normalized values are expected; do not cast to unit counts"
+    },
+    {
+      "dataset_id": "freshretailnet",
+      "dataset_name": "FreshRetailNet-50K",
+      "local_file_path": "data/raw/freshretailnet/data/train.parquet",
+      "check": "discount_outside_expected_ratio_range",
+      "result": "pass",
+      "count": 0,
+      "severity": "medium",
+      "details": "Dataset card defines discount as a price ratio (1.0 full price); observed value limit checked against 1.1"
+    },
+    {
+      "dataset_id": "freshretailnet",
+      "dataset_name": "FreshRetailNet-50K",
+      "local_file_path": "data/raw/freshretailnet/data/train.parquet",
+      "check": "stockout_hours_outside_0_16",
+      "result": "pass",
+      "count": 0,
+      "severity": "medium",
+      "details": "stock_hour6_22_cnt counts out-of-stock hours from 06:00 through 22:00"
+    },
+    {
+      "dataset_id": "freshretailnet",
+      "dataset_name": "FreshRetailNet-50K",
+      "local_file_path": "data/raw/freshretailnet/data/train.parquet",
+      "check": "duplicate_city_store_product_date_keys",
+      "result": "pass",
+      "count": 0,
+      "severity": "high",
+      "details": "Exact disk-backed duplicate count"
+    },
+    {
+      "dataset_id": "freshretailnet",
+      "dataset_name": "FreshRetailNet-50K",
+      "local_file_path": "data/raw/freshretailnet/data/train.parquet",
+      "check": "sha256_present",
+      "result": "pass",
+      "count": 0,
+      "severity": "info",
+      "details": "SHA-256 calculated from local bytes"
+    },
+    {
+      "dataset_id": "freshretailnet",
+      "dataset_name": "FreshRetailNet-50K",
+      "local_file_path": "data/raw/freshretailnet/data/eval.parquet",
+      "check": "required_primary_columns",
+      "result": "pass",
+      "count": 0,
+      "severity": "high",
+      "details": "Missing columns: []"
+    },
+    {
+      "dataset_id": "freshretailnet",
+      "dataset_name": "FreshRetailNet-50K",
+      "local_file_path": "data/raw/freshretailnet/data/eval.parquet",
+      "check": "negative_sale_amount",
+      "result": "pass",
+      "count": 0,
+      "severity": "high",
+      "details": "sale_amount is normalized; negative values are still invalid"
+    },
+    {
+      "dataset_id": "freshretailnet",
+      "dataset_name": "FreshRetailNet-50K",
+      "local_file_path": "data/raw/freshretailnet/data/eval.parquet",
+      "check": "missing_product_identifier",
+      "result": "pass",
+      "count": 0,
+      "severity": "high",
+      "details": "Counts null product_id values"
+    },
+    {
+      "dataset_id": "freshretailnet",
+      "dataset_name": "FreshRetailNet-50K",
+      "local_file_path": "data/raw/freshretailnet/data/eval.parquet",
+      "check": "invalid_dates",
+      "result": "pass",
+      "count": 0,
+      "severity": "high",
+      "details": "dt must parse as YYYY-MM-DD"
+    },
+    {
+      "dataset_id": "freshretailnet",
+      "dataset_name": "FreshRetailNet-50K",
+      "local_file_path": "data/raw/freshretailnet/data/eval.parquet",
+      "check": "normalized_noninteger_sales",
+      "result": "pass",
+      "count": 312215,
+      "severity": "info",
+      "details": "Non-integer normalized values are expected; do not cast to unit counts"
+    },
+    {
+      "dataset_id": "freshretailnet",
+      "dataset_name": "FreshRetailNet-50K",
+      "local_file_path": "data/raw/freshretailnet/data/eval.parquet",
+      "check": "discount_outside_expected_ratio_range",
+      "result": "pass",
+      "count": 0,
+      "severity": "medium",
+      "details": "Dataset card defines discount as a price ratio (1.0 full price); observed value limit checked against 1.1"
+    },
+    {
+      "dataset_id": "freshretailnet",
+      "dataset_name": "FreshRetailNet-50K",
+      "local_file_path": "data/raw/freshretailnet/data/eval.parquet",
+      "check": "stockout_hours_outside_0_16",
+      "result": "pass",
+      "count": 0,
+      "severity": "medium",
+      "details": "stock_hour6_22_cnt counts out-of-stock hours from 06:00 through 22:00"
+    },
+    {
+      "dataset_id": "freshretailnet",
+      "dataset_name": "FreshRetailNet-50K",
+      "local_file_path": "data/raw/freshretailnet/data/eval.parquet",
+      "check": "duplicate_city_store_product_date_keys",
+      "result": "pass",
+      "count": 0,
+      "severity": "high",
+      "details": "Exact disk-backed duplicate count"
+    },
+    {
+      "dataset_id": "freshretailnet",
+      "dataset_name": "FreshRetailNet-50K",
+      "local_file_path": "data/raw/freshretailnet/data/eval.parquet",
+      "check": "sha256_present",
+      "result": "pass",
+      "count": 0,
+      "severity": "info",
+      "details": "SHA-256 calculated from local bytes"
+    }
+  ]
+}

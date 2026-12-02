@@ -1,0 +1,71 @@
+# Python environments, bytecode, test, and compiler caches
+.venv/
+venv/
+env/
+__pycache__/
+*.py[cod]
+*.pyo
+*.nbc
+*.nbi
+.numba_cache/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.tox/
+.nox/
+.coverage
+htmlcov/
+*.egg-info/
+
+# Build outputs; retain the verified submission wheel.
+build/
+dist/*
+!dist/grocery_waste_optimizer-0.1.0-py3-none-any.whl
+*.whl
+!dist/grocery_waste_optimizer-0.1.0-py3-none-any.whl
+
+# Credentials and private keys
+.env
+.env.*
+!.env.example
+kaggle.json
+.kaggle/
+.aws/
+.ssh/
+**/credentials
+**/*credentials.*
+*token*
+*.pem
+*.key
+*.p12
+*.pfx
+*.secret
+
+# Downloaded raw datasets remain local and source-separated
+data/raw/**
+!data/raw/**/.gitkeep
+!data/raw/synthetic/
+!data/raw/synthetic/**
+data/interim/**
+!data/interim/**/.gitkeep
+# Do not redistribute processed files derived from the third-party real dataset.
+data/samples/freshretailnet_*
+data/samples/fao_food_waste_*
+data/processed/unit2/training_data/real_freshretailnet_*.parquet
+data/processed/unit2/predictions/real_*.parquet
+data/processed/unit2/predictions/freshretailnet_*.parquet
+*.part
+*.tmp
+
+# Retain compact model artifacts and academic evidence.
+# Large serialized fit objects duplicate compact estimators and exceed GitHub limits.
+outputs/models/**/statsmodels_result.pickle
+outputs/storage/unit4/development/**
+*.dat
+
+# Temporary work, logs, editor state, and OS metadata
+tmp/**
+logs/*.log
+.ipynb_checkpoints/
+.DS_Store
+Thumbs.db

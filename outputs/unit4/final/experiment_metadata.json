@@ -1,0 +1,44 @@
+{
+  "schema_version": "unit4-v1",
+  "development": false,
+  "start_date": "2026-04-01",
+  "days": 14,
+  "scenario_names": [
+    "normal",
+    "overstock",
+    "low_demand",
+    "short_shelf_life",
+    "cold_chain_disruption"
+  ],
+  "seeds": [
+    42,
+    101
+  ],
+  "tables": {
+    "summaries": "tables/summaries.parquet",
+    "daily": "tables/daily.parquet",
+    "decisions": "tables/decisions.parquet",
+    "demand": "tables/demand.parquet",
+    "lots": "tables/lots.parquet",
+    "events": "tables/events.parquet",
+    "waste": "tables/waste.parquet",
+    "weather": "tables/weather.parquet",
+    "footfall": "tables/footfall.parquet",
+    "sensors": "tables/sensors.parquet",
+    "hourly": "tables/hourly.parquet",
+    "products": "tables/products.parquet",
+    "stores": "tables/stores.parquet"
+  },
+  "scope": {
+    "store_ids": [
+      "S001"
+    ],
+    "sku_ids": [
+      "DAI001",
+      "BAK001",
+      "FRU001",
+      "VEG001"
+    ]
+  },
+  "provenance": "Synthetic-only paired Unit IV simulation outputs; Phase 2 data and frozen model were read-only."
+}

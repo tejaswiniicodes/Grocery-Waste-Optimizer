@@ -1,0 +1,20 @@
+{
+  "pytest": {
+    "command": "python -m pytest -q",
+    "collected": 92,
+    "passed": 90,
+    "skipped": 2,
+    "failed": 0,
+    "skip_reason": "Windows Application Control blocks torch_python.dll (WinError 4551).",
+    "spark_rdd_dataframe_integration": "passed"
+  },
+  "compileall": {
+    "command": "python -m compileall -q src scripts tests",
+    "status": "passed"
+  },
+  "pip_check": {
+    "command": "python -m pip check",
+    "status": "passed",
+    "output": "No broken requirements found."
+  }
+}

@@ -1,0 +1,1192 @@
+{
+  "generated_at_utc": "2026-12-01T19:06:24.808695+00:00",
+  "datasets": [
+    {
+      "file_format": "parquet",
+      "file_size_bytes": 106436287,
+      "row_count": 4500000,
+      "column_count": 19,
+      "columns": [
+        {
+          "name": "city_id",
+          "dtype": "int64"
+        },
+        {
+          "name": "store_id",
+          "dtype": "int64"
+        },
+        {
+          "name": "management_group_id",
+          "dtype": "int64"
+        },
+        {
+          "name": "first_category_id",
+          "dtype": "int64"
+        },
+        {
+          "name": "second_category_id",
+          "dtype": "int64"
+        },
+        {
+          "name": "third_category_id",
+          "dtype": "int64"
+        },
+        {
+          "name": "product_id",
+          "dtype": "int64"
+        },
+        {
+          "name": "dt",
+          "dtype": "string"
+        },
+        {
+          "name": "sale_amount",
+          "dtype": "double"
+        },
+        {
+          "name": "hours_sale",
+          "dtype": "list<element: double>"
+        },
+        {
+          "name": "stock_hour6_22_cnt",
+          "dtype": "int32"
+        },
+        {
+          "name": "hours_stock_status",
+          "dtype": "list<element: int64>"
+        },
+        {
+          "name": "discount",
+          "dtype": "double"
+        },
+        {
+          "name": "holiday_flag",
+          "dtype": "int32"
+        },
+        {
+          "name": "activity_flag",
+          "dtype": "int32"
+        },
+        {
+          "name": "precpt",
+          "dtype": "double"
+        },
+        {
+          "name": "avg_temperature",
+          "dtype": "double"
+        },
+        {
+          "name": "avg_humidity",
+          "dtype": "double"
+        },
+        {
+          "name": "avg_wind_level",
+          "dtype": "double"
+        }
+      ],
+      "missing_value_counts": {
+        "city_id": 0,
+        "store_id": 0,
+        "management_group_id": 0,
+        "first_category_id": 0,
+        "second_category_id": 0,
+        "third_category_id": 0,
+        "product_id": 0,
+        "dt": 0,
+        "sale_amount": 0,
+        "hours_sale": 0,
+        "stock_hour6_22_cnt": 0,
+        "hours_stock_status": 0,
+        "discount": 0,
+        "holiday_flag": 0,
+        "activity_flag": 0,
+        "precpt": 0,
+        "avg_temperature": 0,
+        "avg_humidity": 0,
+        "avg_wind_level": 0
+      },
+      "unique_identifier_counts": {
+        "city_id": 18,
+        "store_id": 898,
+        "product_id": 865
+      },
+      "date_ranges_and_parse_checks": {
+        "dt": {
+          "invalid": 0,
+          "min": "2024-03-28T00:00:00+00:00",
+          "max": "2024-06-25T00:00:00+00:00"
+        }
+      },
+      "duplicate_record_count": {
+        "value": null,
+        "status": "not_computed_for_large_parquet"
+      },
+      "sha256": "6706832db892bbae4969c19d87e07975d2543d2ba7d7d4756360654785de5a3d",
+      "inspection_status": "success",
+      "dataset_id": "freshretailnet",
+      "dataset_name": "FreshRetailNet-50K",
+      "source_url": "https://huggingface.co/datasets/Dingdong-Inc/FreshRetailNet-50K",
+      "license": "CC BY 4.0",
+      "data_origin": "real_world",
+      "local_file_path": "data/raw/freshretailnet/data/train.parquet",
+      "download_url": "https://huggingface.co/datasets/Dingdong-Inc/FreshRetailNet-50K/resolve/c374e85975c82816c495acfa904cc55ab14a47d3/data/train.parquet",
+      "source_version": "c374e85975c82816c495acfa904cc55ab14a47d3"
+    },
+    {
+      "file_format": "parquet",
+      "file_size_bytes": 8440124,
+      "row_count": 350000,
+      "column_count": 19,
+      "columns": [
+        {
+          "name": "city_id",
+          "dtype": "int64"
+        },
+        {
+          "name": "store_id",
+          "dtype": "int64"
+        },
+        {
+          "name": "management_group_id",
+          "dtype": "int64"
+        },
+        {
+          "name": "first_category_id",
+          "dtype": "int64"
+        },
+        {
+          "name": "second_category_id",
+          "dtype": "int64"
+        },
+        {
+          "name": "third_category_id",
+          "dtype": "int64"
+        },
+        {
+          "name": "product_id",
+          "dtype": "int64"
+        },
+        {
+          "name": "dt",
+          "dtype": "string"
+        },
+        {
+          "name": "sale_amount",
+          "dtype": "double"
+        },
+        {
+          "name": "hours_sale",
+          "dtype": "list<element: double>"
+        },
+        {
+          "name": "stock_hour6_22_cnt",
+          "dtype": "int32"
+        },
+        {
+          "name": "hours_stock_status",
+          "dtype": "list<element: int64>"
+        },
+        {
+          "name": "discount",
+          "dtype": "double"
+        },
+        {
+          "name": "holiday_flag",
+          "dtype": "int32"
+        },
+        {
+          "name": "activity_flag",
+          "dtype": "int32"
+        },
+        {
+          "name": "precpt",
+          "dtype": "double"
+        },
+        {
+          "name": "avg_temperature",
+          "dtype": "double"
+        },
+        {
+          "name": "avg_humidity",
+          "dtype": "double"
+        },
+        {
+          "name": "avg_wind_level",
+          "dtype": "double"
+        }
+      ],
+      "missing_value_counts": {
+        "city_id": 0,
+        "store_id": 0,
+        "management_group_id": 0,
+        "first_category_id": 0,
+        "second_category_id": 0,
+        "third_category_id": 0,
+        "product_id": 0,
+        "dt": 0,
+        "sale_amount": 0,
+        "hours_sale": 0,
+        "stock_hour6_22_cnt": 0,
+        "hours_stock_status": 0,
+        "discount": 0,
+        "holiday_flag": 0,
+        "activity_flag": 0,
+        "precpt": 0,
+        "avg_temperature": 0,
+        "avg_humidity": 0,
+        "avg_wind_level": 0
+      },
+      "unique_identifier_counts": {
+        "city_id": 18,
+        "store_id": 898,
+        "product_id": 865
+      },
+      "date_ranges_and_parse_checks": {
+        "dt": {
+          "invalid": 0,
+          "min": "2024-06-26T00:00:00+00:00",
+          "max": "2024-07-02T00:00:00+00:00"
+        }
+      },
+      "duplicate_record_count": {
+        "value": null,
+        "status": "not_computed_for_large_parquet"
+      },
+      "sha256": "1b118840664280c6b88bffc84c80ee1f54c05d911e354b7599e5da10995e960e",
+      "inspection_status": "success",
+      "dataset_id": "freshretailnet",
+      "dataset_name": "FreshRetailNet-50K",
+      "source_url": "https://huggingface.co/datasets/Dingdong-Inc/FreshRetailNet-50K",
+      "license": "CC BY 4.0",
+      "data_origin": "real_world",
+      "local_file_path": "data/raw/freshretailnet/data/eval.parquet",
+      "download_url": "https://huggingface.co/datasets/Dingdong-Inc/FreshRetailNet-50K/resolve/c374e85975c82816c495acfa904cc55ab14a47d3/data/eval.parquet",
+      "source_version": "c374e85975c82816c495acfa904cc55ab14a47d3"
+    },
+    {
+      "file_format": "csv",
+      "file_size_bytes": 137097,
+      "row_count": 990,
+      "column_count": 16,
+      "columns": [
+        {
+          "name": "Product_ID",
+          "dtype": "object"
+        },
+        {
+          "name": "Product_Name",
+          "dtype": "object"
+        },
+        {
+          "name": "Catagory",
+          "dtype": "object"
+        },
+        {
+          "name": "Supplier_ID",
+          "dtype": "object"
+        },
+        {
+          "name": "Supplier_Name",
+          "dtype": "object"
+        },
+        {
+          "name": "Stock_Quantity",
+          "dtype": "int64"
+        },
+        {
+          "name": "Reorder_Level",
+          "dtype": "int64"
+        },
+        {
+          "name": "Reorder_Quantity",
+          "dtype": "int64"
+        },
+        {
+          "name": "Unit_Price",
+          "dtype": "object"
+        },
+        {
+          "name": "Date_Received",
+          "dtype": "object"
+        },
+        {
+          "name": "Last_Order_Date",
+          "dtype": "object"
+        },
+        {
+          "name": "Expiration_Date",
+          "dtype": "object"
+        },
+        {
+          "name": "Warehouse_Location",
+          "dtype": "object"
+        },
+        {
+          "name": "Sales_Volume",
+          "dtype": "int64"
+        },
+        {
+          "name": "Inventory_Turnover_Rate",
+          "dtype": "int64"
+        },
+        {
+          "name": "Status",
+          "dtype": "object"
+        }
+      ],
+      "missing_value_counts": {
+        "Product_ID": 0,
+        "Product_Name": 0,
+        "Catagory": 1,
+        "Supplier_ID": 0,
+        "Supplier_Name": 0,
+        "Stock_Quantity": 0,
+        "Reorder_Level": 0,
+        "Reorder_Quantity": 0,
+        "Unit_Price": 0,
+        "Date_Received": 0,
+        "Last_Order_Date": 0,
+        "Expiration_Date": 0,
+        "Warehouse_Location": 0,
+        "Sales_Volume": 0,
+        "Inventory_Turnover_Rate": 0,
+        "Status": 0
+      },
+      "unique_identifier_counts": {
+        "Product_ID": 990
+      },
+      "date_ranges_and_parse_checks": {
+        "Date_Received": {
+          "invalid": 0,
+          "min": "2024-02-25T00:00:00+00:00",
+          "max": "2025-02-24T00:00:00+00:00"
+        },
+        "Last_Order_Date": {
+          "invalid": 0,
+          "min": "2024-02-25T00:00:00+00:00",
+          "max": "2025-02-24T00:00:00+00:00"
+        },
+        "Expiration_Date": {
+          "invalid": 0,
+          "min": "2024-02-25T00:00:00+00:00",
+          "max": "2025-02-24T00:00:00+00:00"
+        }
+      },
+      "duplicate_record_count": {
+        "value": 0,
+        "status": "exact"
+      },
+      "sha256": "a3dfac8a9cc7f80ebc9638432ec184a550313d0738a46c30e27a1305b9b501f0",
+      "inspection_status": "success",
+      "dataset_id": "grocery_inventory",
+      "dataset_name": "Grocery Inventory and Sales Dataset",
+      "source_url": "https://www.kaggle.com/datasets/salahuddinahmedshuvo/grocery-inventory-and-sales-dataset",
+      "license": "Not confirmed; check Kaggle dataset terms",
+      "data_origin": "real_world_unverified_provenance",
+      "local_file_path": "data/raw/grocery_inventory/Grocery_Inventory_and_Sales_Dataset.csv",
+      "download_url": "https://www.kaggle.com/datasets/salahuddinahmedshuvo/grocery-inventory-and-sales-dataset",
+      "source_version": "KaggleHub cache metadata unavailable"
+    },
+    {
+      "file_format": "xls",
+      "file_size_bytes": 264704,
+      "row_count": 951,
+      "column_count": null,
+      "columns": [],
+      "sheets": {
+        "Version": {
+          "row_count": 21,
+          "rows_read": 21,
+          "schema_status": "complete",
+          "column_count": 6,
+          "columns": [
+            {
+              "name": "Data_Version_Number",
+              "dtype": "int64",
+              "missing": 0
+            },
+            {
+              "name": "Current_Version",
+              "dtype": "object",
+              "missing": 20
+            },
+            {
+              "name": "Modified_Date",
+              "dtype": "datetime64[ns]",
+              "missing": 1
+            },
+            {
+              "name": "FSIS_Approved_Flag",
+              "dtype": "object",
+              "missing": 20
+            },
+            {
+              "name": "Approved_Date",
+              "dtype": "datetime64[ns]",
+              "missing": 20
+            },
+            {
+              "name": "Notes",
+              "dtype": "object",
+              "missing": 6
+            }
+          ],
+          "duplicate_record_count": 0
+        },
+        "Category": {
+          "row_count": 25,
+          "rows_read": 25,
+          "schema_status": "complete",
+          "column_count": 3,
+          "columns": [
+            {
+              "name": "ID",
+              "dtype": "int64",
+              "missing": 0
+            },
+            {
+              "name": "Category_Name",
+              "dtype": "object",
+              "missing": 0
+            },
+            {
+              "name": "Subcategory_Name",
+              "dtype": "object",
+              "missing": 9
+            }
+          ],
+          "duplicate_record_count": 0
+        },
+        "Product": {
+          "row_count": 661,
+          "rows_read": 661,
+          "schema_status": "complete",
+          "column_count": 38,
+          "columns": [
+            {
+              "name": "ID",
+              "dtype": "int64",
+              "missing": 0
+            },
+            {
+              "name": "Category_ID",
+              "dtype": "int64",
+              "missing": 0
+            },
+            {
+              "name": "Name",
+              "dtype": "object",
+              "missing": 0
+            },
+            {
+              "name": "Name_subtitle",
+              "dtype": "object",
+              "missing": 263
+            },
+            {
+              "name": "Keywords",
+              "dtype": "object",
+              "missing": 1
+            },
+            {
+              "name": "Pantry_Min",
+              "dtype": "float64",
+              "missing": 564
+            },
+            {
+              "name": "Pantry_Max",
+              "dtype": "float64",
+              "missing": 563
+            },
+            {
+              "name": "Pantry_Metric",
+              "dtype": "object",
+              "missing": 530
+            },
+            {
+              "name": "Pantry_tips",
+              "dtype": "object",
+              "missing": 596
+            },
+            {
+              "name": "DOP_Pantry_Min",
+              "dtype": "float64",
+              "missing": 465
+            },
+            {
+              "name": "DOP_Pantry_Max",
+              "dtype": "float64",
+              "missing": 465
+            },
+            {
+              "name": "DOP_Pantry_Metric",
+              "dtype": "object",
+              "missing": 462
+            },
+            {
+              "name": "DOP_Pantry_tips",
+              "dtype": "object",
+              "missing": 655
+            },
+            {
+              "name": "Pantry_After_Opening_Min",
+              "dtype": "float64",
+              "missing": 586
+            },
+            {
+              "name": "Pantry_After_Opening_Max",
+              "dtype": "float64",
+              "missing": 586
+            },
+            {
+              "name": "Pantry_After_Opening_Metric",
+              "dtype": "object",
+              "missing": 579
+            },
+            {
+              "name": "Refrigerate_Min",
+              "dtype": "float64",
+              "missing": 532
+            },
+            {
+              "name": "Refrigerate_Max",
+              "dtype": "float64",
+              "missing": 532
+            },
+            {
+              "name": "Refrigerate_Metric",
+              "dtype": "object",
+              "missing": 507
+            },
+            {
+              "name": "Refrigerate_tips",
+              "dtype": "object",
+              "missing": 601
+            },
+            {
+              "name": "DOP_Refrigerate_Min",
+              "dtype": "float64",
+              "missing": 426
+            },
+            {
+              "name": "DOP_Refrigerate_Max",
+              "dtype": "float64",
+              "missing": 426
+            },
+            {
+              "name": "DOP_Refrigerate_Metric",
+              "dtype": "object",
+              "missing": 424
+            },
+            {
+              "name": "DOP_Refrigerate_tips",
+              "dtype": "object",
+              "missing": 653
+            },
+            {
+              "name": "Refrigerate_After_Opening_Min",
+              "dtype": "float64",
+              "missing": 516
+            },
+            {
+              "name": "Refrigerate_After_Opening_Max",
+              "dtype": "float64",
+              "missing": 516
+            },
+            {
+              "name": "Refrigerate_After_Opening_Metric",
+              "dtype": "object",
+              "missing": 515
+            },
+            {
+              "name": "Refrigerate_After_Thawing_Min",
+              "dtype": "object",
+              "missing": 655
+            },
+            {
+              "name": "Refrigerate_After_Thawing_Max",
+              "dtype": "float64",
+              "missing": 658
+            },
+            {
+              "name": "Refrigerate_After_Thawing_Metric",
+              "dtype": "object",
+              "missing": 658
+            },
+            {
+              "name": "Freeze_Min",
+              "dtype": "float64",
+              "missing": 518
+            },
+            {
+              "name": "Freeze_Max",
+              "dtype": "float64",
+              "missing": 518
+            },
+            {
+              "name": "Freeze_Metric",
+              "dtype": "object",
+              "missing": 462
+            },
+            {
+              "name": "Freeze_Tips",
+              "dtype": "object",
+              "missing": 627
+            },
+            {
+              "name": "DOP_Freeze_Min",
+              "dtype": "float64",
+              "missing": 465
+            },
+            {
+              "name": "DOP_Freeze_Max",
+              "dtype": "float64",
+              "missing": 465
+            },
+            {
+              "name": "DOP_Freeze_Metric",
+              "dtype": "object",
+              "missing": 465
+            },
+            {
+              "name": "DOP_Freeze_Tips",
+              "dtype": "object",
+              "missing": 644
+            }
+          ],
+          "duplicate_record_count": 0
+        },
+        "CookingTips": {
+          "row_count": 93,
+          "rows_read": 93,
+          "schema_status": "complete",
+          "column_count": 6,
+          "columns": [
+            {
+              "name": "ID",
+              "dtype": "int64",
+              "missing": 0
+            },
+            {
+              "name": "Product_ID",
+              "dtype": "int64",
+              "missing": 0
+            },
+            {
+              "name": "Tips",
+              "dtype": "object",
+              "missing": 39
+            },
+            {
+              "name": "Safe_Minimum_Temperature",
+              "dtype": "float64",
+              "missing": 11
+            },
+            {
+              "name": "Rest_Time",
+              "dtype": "float64",
+              "missing": 50
+            },
+            {
+              "name": "Rest_Time_metric",
+              "dtype": "object",
+              "missing": 50
+            }
+          ],
+          "duplicate_record_count": 0
+        },
+        "CookingMethods": {
+          "row_count": 89,
+          "rows_read": 89,
+          "schema_status": "complete",
+          "column_count": 11,
+          "columns": [
+            {
+              "name": "ID",
+              "dtype": "int64",
+              "missing": 0
+            },
+            {
+              "name": "Product_ID",
+              "dtype": "int64",
+              "missing": 0
+            },
+            {
+              "name": "Cooking_Method",
+              "dtype": "object",
+              "missing": 0
+            },
+            {
+              "name": "Measure_from",
+              "dtype": "float64",
+              "missing": 14
+            },
+            {
+              "name": "Measure_to",
+              "dtype": "float64",
+              "missing": 14
+            },
+            {
+              "name": "Size_metric",
+              "dtype": "object",
+              "missing": 14
+            },
+            {
+              "name": "Cooking_Temperature",
+              "dtype": "object",
+              "missing": 28
+            },
+            {
+              "name": "Timing_from",
+              "dtype": "float64",
+              "missing": 1
+            },
+            {
+              "name": "Timing_to",
+              "dtype": "float64",
+              "missing": 1
+            },
+            {
+              "name": "Timing_metric",
+              "dtype": "object",
+              "missing": 1
+            },
+            {
+              "name": "Timing_per",
+              "dtype": "object",
+              "missing": 48
+            }
+          ],
+          "duplicate_record_count": 0
+        },
+        "Data Dictionary": {
+          "row_count": 62,
+          "rows_read": 62,
+          "schema_status": "complete",
+          "column_count": 3,
+          "columns": [
+            {
+              "name": "Sheet",
+              "dtype": "object",
+              "missing": 0
+            },
+            {
+              "name": "Column",
+              "dtype": "object",
+              "missing": 0
+            },
+            {
+              "name": "Description",
+              "dtype": "object",
+              "missing": 0
+            }
+          ],
+          "duplicate_record_count": 0
+        }
+      },
+      "missing_value_counts": {},
+      "unique_identifier_counts": {},
+      "date_ranges_and_parse_checks": {},
+      "duplicate_record_count": {
+        "value": 0,
+        "status": "exact"
+      },
+      "sha256": "95b77f7b1d96b5ffceb72f732306984e6a934dbdb3e2bda10857d826cd541f64",
+      "inspection_status": "success",
+      "dataset_id": "foodkeeper",
+      "dataset_name": "USDA FSIS FoodKeeper Data",
+      "source_url": "https://catalog.data.gov/dataset/fsis-foodkeeper-data",
+      "license": "CC0 1.0 (Data.gov distribution metadata)",
+      "data_origin": "reference",
+      "local_file_path": "data/raw/foodkeeper/FoodKeeper-Data.xls",
+      "download_url": "https://www.fsis.usda.gov/shared/data/EN/FoodKeeper-Data.xls",
+      "source_version": "FoodKeeper data version 128; workbook Version sheet last modified 2018-09-06"
+    },
+    {
+      "file_format": "zip",
+      "file_size_bytes": 34488,
+      "row_count": null,
+      "column_count": null,
+      "columns": [],
+      "missing_value_counts": {},
+      "unique_identifier_counts": {},
+      "date_ranges_and_parse_checks": {},
+      "duplicate_record_count": {
+        "value": null,
+        "status": "not_applicable"
+      },
+      "archive_member_count": 1,
+      "archive_members": [
+        "Data for Temperature profiling of open- and closed-doored produce cases in retail grocery stores/retail data FC.xlsx"
+      ],
+      "sha256": "5959a4d44b5512fb0326b4d5db7535019c416f9a4b62e9edb16e89a1f5b91e81",
+      "inspection_status": "success",
+      "dataset_id": "cold_chain",
+      "dataset_name": "Temperature Profiling of Open- and Closed-Doored Produce Cases in Retail Grocery Stores",
+      "source_url": "https://data.mendeley.com/datasets/vdt2n9sygc/1",
+      "license": "CC BY 4.0",
+      "data_origin": "real_world_measurements",
+      "local_file_path": "data/raw/cold_chain/vdt2n9sygc-1.zip",
+      "download_url": "https://data.mendeley.com/public-api/zip/vdt2n9sygc/download/1",
+      "source_version": "Mendeley Data version 1, DOI 10.17632/vdt2n9sygc.1"
+    },
+    {
+      "file_format": "xlsx",
+      "file_size_bytes": 36684,
+      "row_count": 224,
+      "column_count": null,
+      "columns": [],
+      "sheets": {
+        "Sheet1": {
+          "row_count": 224,
+          "rows_read": 224,
+          "schema_status": "complete",
+          "column_count": 16,
+          "columns": [
+            {
+              "name": "RETAILER",
+              "dtype": "object",
+              "missing": 0
+            },
+            {
+              "name": "CASE",
+              "dtype": "int64",
+              "missing": 0
+            },
+            {
+              "name": "DOORS",
+              "dtype": "object",
+              "missing": 0
+            },
+            {
+              "name": "POSITION",
+              "dtype": "object",
+              "missing": 0
+            },
+            {
+              "name": "MEANTEMP",
+              "dtype": "float64",
+              "missing": 0
+            },
+            {
+              "name": "MEDIANTEMP",
+              "dtype": "float64",
+              "missing": 0
+            },
+            {
+              "name": "MAXTEMP",
+              "dtype": "float64",
+              "missing": 0
+            },
+            {
+              "name": "MINTEMP",
+              "dtype": "float64",
+              "missing": 0
+            },
+            {
+              "name": "PABUSEHIGH",
+              "dtype": "float64",
+              "missing": 0
+            },
+            {
+              "name": "CONSECUTIVEABUSEHIGH",
+              "dtype": "int64",
+              "missing": 0
+            },
+            {
+              "name": "PABUSELOW",
+              "dtype": "float64",
+              "missing": 0
+            },
+            {
+              "name": "CONSECUTIVELOWABUSE",
+              "dtype": "int64",
+              "missing": 0
+            },
+            {
+              "name": "MEANMOIST",
+              "dtype": "float64",
+              "missing": 127
+            },
+            {
+              "name": "MEDIANMOIST",
+              "dtype": "float64",
+              "missing": 127
+            },
+            {
+              "name": "MAXMOIST",
+              "dtype": "float64",
+              "missing": 127
+            },
+            {
+              "name": "MINMOIST",
+              "dtype": "float64",
+              "missing": 127
+            }
+          ],
+          "duplicate_record_count": 0
+        }
+      },
+      "missing_value_counts": {},
+      "unique_identifier_counts": {},
+      "date_ranges_and_parse_checks": {},
+      "duplicate_record_count": {
+        "value": 0,
+        "status": "exact"
+      },
+      "sha256": "ff5abd064160249e8370faa094104d67b091a6a903942b28ae1b5e6d06e61a59",
+      "inspection_status": "success",
+      "dataset_id": "cold_chain",
+      "dataset_name": "Temperature Profiling of Open- and Closed-Doored Produce Cases in Retail Grocery Stores",
+      "source_url": "https://data.mendeley.com/datasets/vdt2n9sygc/1",
+      "license": "CC BY 4.0",
+      "data_origin": "real_world_measurements",
+      "local_file_path": "data/raw/cold_chain/extracted/Data for Temperature profiling of open- and closed-doored produce cases in retail grocery stores/retail data FC.xlsx",
+      "download_url": "https://data.mendeley.com/public-api/zip/vdt2n9sygc/download/1",
+      "source_version": "Mendeley Data version 1, DOI 10.17632/vdt2n9sygc.1"
+    },
+    {
+      "file_format": "csv",
+      "file_size_bytes": 5767,
+      "row_count": 102,
+      "column_count": 10,
+      "columns": [
+        {
+          "name": "item_id",
+          "dtype": "int64"
+        },
+        {
+          "name": "item_name",
+          "dtype": "object"
+        },
+        {
+          "name": "unit",
+          "dtype": "object"
+        },
+        {
+          "name": "order_qty",
+          "dtype": "int64"
+        },
+        {
+          "name": "transport_qty",
+          "dtype": "int64"
+        },
+        {
+          "name": "min_stock",
+          "dtype": "int64"
+        },
+        {
+          "name": "max_stock",
+          "dtype": "int64"
+        },
+        {
+          "name": "item_prio ",
+          "dtype": "object"
+        },
+        {
+          "name": "storage_cost",
+          "dtype": "object"
+        },
+        {
+          "name": "mhd",
+          "dtype": "int64"
+        }
+      ],
+      "missing_value_counts": {
+        "item_id": 0,
+        "item_name": 0,
+        "unit": 0,
+        "order_qty": 0,
+        "transport_qty": 0,
+        "min_stock": 0,
+        "max_stock": 0,
+        "item_prio ": 0,
+        "storage_cost": 0,
+        "mhd": 0
+      },
+      "unique_identifier_counts": {
+        "item_id": 102
+      },
+      "date_ranges_and_parse_checks": {},
+      "duplicate_record_count": {
+        "value": 0,
+        "status": "exact"
+      },
+      "sha256": "b9015dd723f08fec9f8b6d7df2eff293a82cd3928de6d6b3cced8ed250d954d3",
+      "inspection_status": "success",
+      "dataset_id": "kaufland",
+      "dataset_name": "Kaufland Datathon 2020 Retail Supply Chain",
+      "source_url": "https://www.datasciencesociety.net/kaufland-case-2020/",
+      "license": "Not stated on the case page; verify reuse/redistribution terms",
+      "data_origin": "real_world_provided_for_case",
+      "local_file_path": "data/raw/kaufland/datathon_masterdata.csv",
+      "download_url": "https://datacases.s3.us-east-2.amazonaws.com/datathon-2020/kaufland/datathon_masterdata.csv",
+      "source_version": "Datathon 2020 public case resources"
+    },
+    {
+      "file_format": "csv",
+      "file_size_bytes": 820060,
+      "row_count": 37026,
+      "column_count": 3,
+      "columns": [
+        {
+          "name": "item_id",
+          "dtype": "int64"
+        },
+        {
+          "name": "the_date",
+          "dtype": "object"
+        },
+        {
+          "name": "sold_qty",
+          "dtype": "object"
+        }
+      ],
+      "missing_value_counts": {
+        "item_id": 0,
+        "the_date": 0,
+        "sold_qty": 0
+      },
+      "unique_identifier_counts": {
+        "item_id": 102
+      },
+      "date_ranges_and_parse_checks": {
+        "the_date": {
+          "invalid": 0,
+          "min": "2019-01-02T00:00:00+00:00",
+          "max": "2019-12-31T00:00:00+00:00"
+        }
+      },
+      "duplicate_record_count": {
+        "value": 0,
+        "status": "exact"
+      },
+      "sha256": "781e4510279cccb004d7a8005337b2b40686e4d237864ee246d844233503fb6e",
+      "inspection_status": "success",
+      "dataset_id": "kaufland",
+      "dataset_name": "Kaufland Datathon 2020 Retail Supply Chain",
+      "source_url": "https://www.datasciencesociety.net/kaufland-case-2020/",
+      "license": "Not stated on the case page; verify reuse/redistribution terms",
+      "data_origin": "real_world_provided_for_case",
+      "local_file_path": "data/raw/kaufland/datathon_sales.csv",
+      "download_url": "https://datacases.s3.us-east-2.amazonaws.com/datathon-2020/kaufland/datathon_sales.csv",
+      "source_version": "Datathon 2020 public case resources"
+    },
+    {
+      "file_format": "csv",
+      "file_size_bytes": 9716716,
+      "row_count": 39503,
+      "column_count": 18,
+      "columns": [
+        {
+          "name": "m49_code",
+          "dtype": "int64"
+        },
+        {
+          "name": "country",
+          "dtype": "object"
+        },
+        {
+          "name": "region",
+          "dtype": "object"
+        },
+        {
+          "name": "cpc_code",
+          "dtype": "object"
+        },
+        {
+          "name": "commodity",
+          "dtype": "object"
+        },
+        {
+          "name": "year",
+          "dtype": "int64"
+        },
+        {
+          "name": "loss_percentage",
+          "dtype": "float64"
+        },
+        {
+          "name": "loss_percentage_original",
+          "dtype": "object"
+        },
+        {
+          "name": "loss_quantity",
+          "dtype": "object"
+        },
+        {
+          "name": "activity",
+          "dtype": "object"
+        },
+        {
+          "name": "food_supply_stage",
+          "dtype": "object"
+        },
+        {
+          "name": "treatment",
+          "dtype": "object"
+        },
+        {
+          "name": "cause_of_loss",
+          "dtype": "object"
+        },
+        {
+          "name": "sample_size",
+          "dtype": "object"
+        },
+        {
+          "name": "method_data_collection",
+          "dtype": "object"
+        },
+        {
+          "name": "reference",
+          "dtype": "object"
+        },
+        {
+          "name": "url",
+          "dtype": "object"
+        },
+        {
+          "name": "notes",
+          "dtype": "object"
+        }
+      ],
+      "missing_value_counts": {
+        "m49_code": 0,
+        "country": 0,
+        "region": 37091,
+        "cpc_code": 0,
+        "commodity": 0,
+        "year": 0,
+        "loss_percentage": 0,
+        "loss_percentage_original": 0,
+        "loss_quantity": 31213,
+        "activity": 13215,
+        "food_supply_stage": 3470,
+        "treatment": 37149,
+        "cause_of_loss": 37933,
+        "sample_size": 37189,
+        "method_data_collection": 60,
+        "reference": 81,
+        "url": 14569,
+        "notes": 37261
+      },
+      "unique_identifier_counts": {},
+      "date_ranges_and_parse_checks": {},
+      "duplicate_record_count": {
+        "value": 317,
+        "status": "exact"
+      },
+      "sha256": "feb22923032cfcd4d80a85304a9edfbea1afd83de0741b7427427c29c68610b7",
+      "inspection_status": "success",
+      "dataset_id": "fao_food_waste",
+      "dataset_name": "FAO Food Loss and Waste Database",
+      "source_url": "https://www.fao.org/platform-food-loss-waste/flw-data/en",
+      "license": "No single license stated; underlying studies and sources vary",
+      "data_origin": "aggregated_reference",
+      "local_file_path": "data/raw/fao_food_waste/FAO_FLW_database_export_1965-2026_all_groups_2026-12-01.csv",
+      "download_url": "https://foodandagricultureorganization.shinyapps.io/FoodLoss/",
+      "source_version": "Interactive FAO export dated 2026-12-01; years 1965-2026; all groups selected"
+    }
+  ]
+}

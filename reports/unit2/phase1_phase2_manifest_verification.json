@@ -1,0 +1,8 @@
+{
+  "verified_rows": {
+    "reports/dataset_manifest.csv": 9,
+    "reports/synthetic_dataset_manifest.csv": 16
+  },
+  "failures": [],
+  "all_verified": true
+}

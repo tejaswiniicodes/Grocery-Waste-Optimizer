@@ -1,0 +1,604 @@
+{
+  "model_id": "synthetic_hist_gradient",
+  "model_version": "unit2-v1.0",
+  "prediction_horizon": "remaining open hours, 14 one-hour forecasts",
+  "aggregation_method": "sum hourly estimates from current hour through 21; decision-time lags, weather, footfall and inventory context are held fixed; remaining shelf life counts down by forecast hour",
+  "estimate_type": "simulation-based model estimates; not validated causal counterfactuals",
+  "candidates": [
+    {
+      "markdown_fraction": 0.0,
+      "candidate_selling_price_inr": 42.0,
+      "predicted_remaining_open_hours_demand": 7.722852654098481,
+      "hourly_predictions": [
+        {
+          "hour": 8,
+          "predicted_demand": 0.7351630198380602,
+          "supported": true
+        },
+        {
+          "hour": 9,
+          "predicted_demand": 0.7351630198380602,
+          "supported": true
+        },
+        {
+          "hour": 10,
+          "predicted_demand": 0.7351630198380602,
+          "supported": true
+        },
+        {
+          "hour": 11,
+          "predicted_demand": 0.6194948733638902,
+          "supported": true
+        },
+        {
+          "hour": 12,
+          "predicted_demand": 0.5092508385213232,
+          "supported": true
+        },
+        {
+          "hour": 13,
+          "predicted_demand": 0.5092508385213232,
+          "supported": true
+        },
+        {
+          "hour": 14,
+          "predicted_demand": 0.5275078967398387,
+          "supported": true
+        },
+        {
+          "hour": 15,
+          "predicted_demand": 0.7367740521678845,
+          "supported": true
+        },
+        {
+          "hour": 16,
+          "predicted_demand": 0.770453348994116,
+          "supported": true
+        },
+        {
+          "hour": 17,
+          "predicted_demand": 0.643592439390248,
+          "supported": true
+        },
+        {
+          "hour": 18,
+          "predicted_demand": 0.4281319647386619,
+          "supported": true
+        },
+        {
+          "hour": 19,
+          "predicted_demand": 0.3524228823501748,
+          "supported": true
+        },
+        {
+          "hour": 20,
+          "predicted_demand": 0.2518877774495677,
+          "supported": true
+        },
+        {
+          "hour": 21,
+          "predicted_demand": 0.168596682347272,
+          "supported": true
+        }
+      ],
+      "training_support_rows": 1132,
+      "supported": true,
+      "outside_overall_training_markdown_range": false,
+      "unknown_category": false,
+      "unknown_store": false,
+      "unknown_sku": false,
+      "outside_numeric_ranges": [],
+      "support_warning": null
+    },
+    {
+      "markdown_fraction": 0.1,
+      "candidate_selling_price_inr": 37.800000000000004,
+      "predicted_remaining_open_hours_demand": 8.59988826046406,
+      "hourly_predictions": [
+        {
+          "hour": 8,
+          "predicted_demand": 0.8182357288087911,
+          "supported": true
+        },
+        {
+          "hour": 9,
+          "predicted_demand": 0.8182357288087911,
+          "supported": true
+        },
+        {
+          "hour": 10,
+          "predicted_demand": 0.8093107351274865,
+          "supported": true
+        },
+        {
+          "hour": 11,
+          "predicted_demand": 0.6774497091895655,
+          "supported": true
+        },
+        {
+          "hour": 12,
+          "predicted_demand": 0.5731846154274394,
+          "supported": true
+        },
+        {
+          "hour": 13,
+          "predicted_demand": 0.5593498032741228,
+          "supported": true
+        },
+        {
+          "hour": 14,
+          "predicted_demand": 0.5892279275746465,
+          "supported": true
+        },
+        {
+          "hour": 15,
+          "predicted_demand": 0.801666029794658,
+          "supported": true
+        },
+        {
+          "hour": 16,
+          "predicted_demand": 0.8429110908253588,
+          "supported": true
+        },
+        {
+          "hour": 17,
+          "predicted_demand": 0.710914062655265,
+          "supported": true
+        },
+        {
+          "hour": 18,
+          "predicted_demand": 0.4847064160046148,
+          "supported": true
+        },
+        {
+          "hour": 19,
+          "predicted_demand": 0.40899733361612783,
+          "supported": true
+        },
+        {
+          "hour": 20,
+          "predicted_demand": 0.300823921491746,
+          "supported": true
+        },
+        {
+          "hour": 21,
+          "predicted_demand": 0.2048751578654462,
+          "supported": true
+        }
+      ],
+      "training_support_rows": 1513,
+      "supported": true,
+      "outside_overall_training_markdown_range": false,
+      "unknown_category": false,
+      "unknown_store": false,
+      "unknown_sku": false,
+      "outside_numeric_ranges": [],
+      "support_warning": null
+    },
+    {
+      "markdown_fraction": 0.2,
+      "candidate_selling_price_inr": 33.6,
+      "predicted_remaining_open_hours_demand": 9.955503830091832,
+      "hourly_predictions": [
+        {
+          "hour": 8,
+          "predicted_demand": 0.9802651622359428,
+          "supported": true
+        },
+        {
+          "hour": 9,
+          "predicted_demand": 0.9802651622359428,
+          "supported": true
+        },
+        {
+          "hour": 10,
+          "predicted_demand": 0.9713401685546381,
+          "supported": true
+        },
+        {
+          "hour": 11,
+          "predicted_demand": 0.7744148598429063,
+          "supported": true
+        },
+        {
+          "hour": 12,
+          "predicted_demand": 0.648010233933749,
+          "supported": true
+        },
+        {
+          "hour": 13,
+          "predicted_demand": 0.6341754217804324,
+          "supported": true
+        },
+        {
+          "hour": 14,
+          "predicted_demand": 0.6640535460809561,
+          "supported": true
+        },
+        {
+          "hour": 15,
+          "predicted_demand": 0.8848426940032994,
+          "supported": true
+        },
+        {
+          "hour": 16,
+          "predicted_demand": 0.9468724466528837,
+          "supported": true
+        },
+        {
+          "hour": 17,
+          "predicted_demand": 0.8051547800693104,
+          "supported": true
+        },
+        {
+          "hour": 18,
+          "predicted_demand": 0.5523367323984458,
+          "supported": true
+        },
+        {
+          "hour": 19,
+          "predicted_demand": 0.47662765000995916,
+          "supported": true
+        },
+        {
+          "hour": 20,
+          "predicted_demand": 0.37515815012133996,
+          "supported": true
+        },
+        {
+          "hour": 21,
+          "predicted_demand": 0.26198682217202657,
+          "supported": true
+        }
+      ],
+      "training_support_rows": 1529,
+      "supported": true,
+      "outside_overall_training_markdown_range": false,
+      "unknown_category": false,
+      "unknown_store": false,
+      "unknown_sku": false,
+      "outside_numeric_ranges": [],
+      "support_warning": null
+    },
+    {
+      "markdown_fraction": 0.25,
+      "candidate_selling_price_inr": 31.5,
+      "predicted_remaining_open_hours_demand": 9.946379289395203,
+      "hourly_predictions": [
+        {
+          "hour": 8,
+          "predicted_demand": 0.9709402561238427,
+          "supported": true
+        },
+        {
+          "hour": 9,
+          "predicted_demand": 0.9709402561238427,
+          "supported": true
+        },
+        {
+          "hour": 10,
+          "predicted_demand": 0.9677016026906674,
+          "supported": true
+        },
+        {
+          "hour": 11,
+          "predicted_demand": 0.7707762939789355,
+          "supported": true
+        },
+        {
+          "hour": 12,
+          "predicted_demand": 0.6609242632163016,
+          "supported": true
+        },
+        {
+          "hour": 13,
+          "predicted_demand": 0.647089451062985,
+          "supported": true
+        },
+        {
+          "hour": 14,
+          "predicted_demand": 0.6769675753635087,
+          "supported": true
+        },
+        {
+          "hour": 15,
+          "predicted_demand": 0.8724642454095841,
+          "supported": true
+        },
+        {
+          "hour": 16,
+          "predicted_demand": 0.9344939980591684,
+          "supported": true
+        },
+        {
+          "hour": 17,
+          "predicted_demand": 0.792776331475595,
+          "supported": true
+        },
+        {
+          "hour": 18,
+          "predicted_demand": 0.5555418555154679,
+          "supported": true
+        },
+        {
+          "hour": 19,
+          "predicted_demand": 0.4798327731269812,
+          "supported": true
+        },
+        {
+          "hour": 20,
+          "predicted_demand": 0.378363273238362,
+          "supported": true
+        },
+        {
+          "hour": 21,
+          "predicted_demand": 0.26756711400996075,
+          "supported": true
+        }
+      ],
+      "training_support_rows": 306,
+      "supported": true,
+      "outside_overall_training_markdown_range": false,
+      "unknown_category": false,
+      "unknown_store": false,
+      "unknown_sku": false,
+      "outside_numeric_ranges": [],
+      "support_warning": null
+    },
+    {
+      "markdown_fraction": 0.3,
+      "candidate_selling_price_inr": 29.4,
+      "predicted_remaining_open_hours_demand": 10.655367648206708,
+      "hourly_predictions": [
+        {
+          "hour": 8,
+          "predicted_demand": 1.0513632860005404,
+          "supported": true
+        },
+        {
+          "hour": 9,
+          "predicted_demand": 1.0513632860005404,
+          "supported": true
+        },
+        {
+          "hour": 10,
+          "predicted_demand": 1.0481246325673654,
+          "supported": true
+        },
+        {
+          "hour": 11,
+          "predicted_demand": 0.8185778743647351,
+          "supported": true
+        },
+        {
+          "hour": 12,
+          "predicted_demand": 0.7087258436021011,
+          "supported": true
+        },
+        {
+          "hour": 13,
+          "predicted_demand": 0.6948910314487845,
+          "supported": true
+        },
+        {
+          "hour": 14,
+          "predicted_demand": 0.713838160296774,
+          "supported": true
+        },
+        {
+          "hour": 15,
+          "predicted_demand": 0.9093348303428495,
+          "supported": true
+        },
+        {
+          "hour": 16,
+          "predicted_demand": 0.9609518717391116,
+          "supported": true
+        },
+        {
+          "hour": 17,
+          "predicted_demand": 0.8343670731128804,
+          "supported": true
+        },
+        {
+          "hour": 18,
+          "predicted_demand": 0.6011730412255314,
+          "supported": true
+        },
+        {
+          "hour": 19,
+          "predicted_demand": 0.5254639588370444,
+          "supported": true
+        },
+        {
+          "hour": 20,
+          "predicted_demand": 0.4239944589484253,
+          "supported": true
+        },
+        {
+          "hour": 21,
+          "predicted_demand": 0.31319829972002405,
+          "supported": true
+        }
+      ],
+      "training_support_rows": 78,
+      "supported": true,
+      "outside_overall_training_markdown_range": false,
+      "unknown_category": false,
+      "unknown_store": false,
+      "unknown_sku": false,
+      "outside_numeric_ranges": [],
+      "support_warning": null
+    },
+    {
+      "markdown_fraction": 0.4,
+      "candidate_selling_price_inr": 25.2,
+      "predicted_remaining_open_hours_demand": 13.246892956510672,
+      "hourly_predictions": [
+        {
+          "hour": 8,
+          "predicted_demand": 1.233961872583571,
+          "supported": true
+        },
+        {
+          "hour": 9,
+          "predicted_demand": 1.233961872583571,
+          "supported": true
+        },
+        {
+          "hour": 10,
+          "predicted_demand": 1.230723219150396,
+          "supported": true
+        },
+        {
+          "hour": 11,
+          "predicted_demand": 1.0011764609477656,
+          "supported": true
+        },
+        {
+          "hour": 12,
+          "predicted_demand": 0.8913244301851316,
+          "supported": true
+        },
+        {
+          "hour": 13,
+          "predicted_demand": 0.877489618031815,
+          "supported": true
+        },
+        {
+          "hour": 14,
+          "predicted_demand": 0.8964367468798046,
+          "supported": true
+        },
+        {
+          "hour": 15,
+          "predicted_demand": 1.0919334169258808,
+          "supported": true
+        },
+        {
+          "hour": 16,
+          "predicted_demand": 1.2053292137299545,
+          "supported": true
+        },
+        {
+          "hour": 17,
+          "predicted_demand": 1.016965659695911,
+          "supported": true
+        },
+        {
+          "hour": 18,
+          "predicted_demand": 0.7927458391678414,
+          "supported": true
+        },
+        {
+          "hour": 19,
+          "predicted_demand": 0.7170367567793544,
+          "supported": true
+        },
+        {
+          "hour": 20,
+          "predicted_demand": 0.5611277177061628,
+          "supported": true
+        },
+        {
+          "hour": 21,
+          "predicted_demand": 0.4966801321435131,
+          "supported": true
+        }
+      ],
+      "training_support_rows": 58,
+      "supported": true,
+      "outside_overall_training_markdown_range": false,
+      "unknown_category": false,
+      "unknown_store": false,
+      "unknown_sku": false,
+      "outside_numeric_ranges": [],
+      "support_warning": null
+    },
+    {
+      "markdown_fraction": 0.5,
+      "candidate_selling_price_inr": 21.0,
+      "predicted_remaining_open_hours_demand": 16.5168051328334,
+      "hourly_predictions": [
+        {
+          "hour": 8,
+          "predicted_demand": 1.4892554168347663,
+          "supported": true
+        },
+        {
+          "hour": 9,
+          "predicted_demand": 1.4892554168347663,
+          "supported": true
+        },
+        {
+          "hour": 10,
+          "predicted_demand": 1.4860167634015913,
+          "supported": true
+        },
+        {
+          "hour": 11,
+          "predicted_demand": 1.2645234545310589,
+          "supported": true
+        },
+        {
+          "hour": 12,
+          "predicted_demand": 1.155199622177649,
+          "supported": true
+        },
+        {
+          "hour": 13,
+          "predicted_demand": 1.1413648100243323,
+          "supported": true
+        },
+        {
+          "hour": 14,
+          "predicted_demand": 1.1529858761063407,
+          "supported": true
+        },
+        {
+          "hour": 15,
+          "predicted_demand": 1.2946323170581866,
+          "supported": true
+        },
+        {
+          "hour": 16,
+          "predicted_demand": 1.3966330069109114,
+          "supported": true
+        },
+        {
+          "hour": 17,
+          "predicted_demand": 1.238243151660005,
+          "supported": true
+        },
+        {
+          "hour": 18,
+          "predicted_demand": 1.0268767703697523,
+          "supported": true
+        },
+        {
+          "hour": 19,
+          "predicted_demand": 0.9511676879812654,
+          "supported": true
+        },
+        {
+          "hour": 20,
+          "predicted_demand": 0.7474862924868891,
+          "supported": true
+        },
+        {
+          "hour": 21,
+          "predicted_demand": 0.6831645464558876,
+          "supported": true
+        }
+      ],
+      "training_support_rows": 48,
+      "supported": true,
+      "outside_overall_training_markdown_range": false,
+      "unknown_category": false,
+      "unknown_store": false,
+      "unknown_sku": false,
+      "outside_numeric_ranges": [],
+      "support_warning": null
+    }
+  ]
+}

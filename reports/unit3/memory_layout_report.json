@@ -1,0 +1,129 @@
+{
+  "purpose": "actual DP immediate reward tensor",
+  "array_shape_contract": "(periods, inventory_states, markdown_actions)",
+  "c_order": {
+    "shape": [
+      1,
+      11,
+      7
+    ],
+    "dtype": "float64",
+    "itemsize_bytes": 8,
+    "nbytes": 616,
+    "strides_bytes": [
+      616,
+      56,
+      8
+    ],
+    "c_contiguous": true,
+    "f_contiguous": false
+  },
+  "f_order": {
+    "shape": [
+      1,
+      11,
+      7
+    ],
+    "dtype": "float64",
+    "itemsize_bytes": 8,
+    "nbytes": 616,
+    "strides_bytes": [
+      8,
+      8,
+      88
+    ],
+    "c_contiguous": false,
+    "f_contiguous": true
+  },
+  "memory_layouts_equal_values": true,
+  "view_and_copy_checks": {
+    "basic_slice": {
+      "shape": [
+        1,
+        11,
+        4
+      ],
+      "shares_memory": true,
+      "strides_bytes": [
+        616,
+        56,
+        16
+      ]
+    },
+    "transpose": {
+      "shape": [
+        7,
+        11,
+        1
+      ],
+      "shares_memory": true,
+      "strides_bytes": [
+        8,
+        56,
+        616
+      ]
+    },
+    "explicit_copy": {
+      "shape": [
+        1,
+        11,
+        7
+      ],
+      "shares_memory": false,
+      "strides_bytes": [
+        616,
+        56,
+        8
+      ]
+    },
+    "c_order_reshape": {
+      "shape": [
+        77
+      ],
+      "shares_memory": true,
+      "strides_bytes": [
+        8
+      ]
+    },
+    "f_array_reshape_f_order": {
+      "shape": [
+        77
+      ],
+      "shares_memory": true,
+      "strides_bytes": [
+        8
+      ]
+    },
+    "f_array_reshape_c_order": {
+      "shape": [
+        77
+      ],
+      "shares_memory": false,
+      "strides_bytes": [
+        8
+      ]
+    }
+  },
+  "reduction_access_benchmark": {
+    "sum_over_actions_axis_2": {
+      "c_order_seconds_median": 0.00033045001327991486,
+      "f_order_seconds_median": 0.00032760004978626966
+    },
+    "sum_over_periods_axis_0": {
+      "c_order_seconds_median": 0.0002923499559983611,
+      "f_order_seconds_median": 0.0002937000244855881
+    }
+  },
+  "benchmark_parameters": {
+    "repeats": 20,
+    "access_iterations": 100
+  },
+  "interpretation": "C and F order differ in strides and locality. These measured timings apply only to this shape, axis, machine, and run.",
+  "scalar_comparison_max_abs_error": 2.842170943040401e-14,
+  "reduction_examples": {
+    "np_sum_all_rewards": 11777.789293861977,
+    "np_max_reward": 314.7829908004554,
+    "np_argmax_first_inventory_action": 2
+  },
+  "source_candidate_context": "actual Phase 4 White bread/S001 current-period model candidate forecasts"
+}

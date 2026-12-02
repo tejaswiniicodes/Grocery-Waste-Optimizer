@@ -1,0 +1,60 @@
+# Phase 6 settings; all scenarios and effects remain synthetic assumptions.
+simulation:
+  start_date: "2026-04-01" # strictly after the Phase 2 train/validation/test period
+  days: 14
+  seeds: [42, 101, 202, 303, 404]
+  store_ids: [S001] # predeclared smallest store for a bounded evaluation
+  sku_ids: [DAI001, BAK001, FRU001, VEG001] # first SKU per category in catalog order
+  output_development_subdirectory: development
+  optimizer_horizon_days: 1 # one daily decision interval; below Unit III's 14-day ceiling
+  max_optimizer_states: 100000
+  numba_parallel_replicates: 64
+  benchmark_repeats: 5
+
+scenarios:
+  normal:
+    replenishment_multiplier: 1.0
+    demand_multiplier: 1.0
+    shelf_life_multiplier: 1.0
+    temperature_excursion_multiplier: 1.0
+  overstock:
+    replenishment_multiplier: 1.5
+    demand_multiplier: 1.0
+    shelf_life_multiplier: 1.0
+    temperature_excursion_multiplier: 1.0
+  low_demand:
+    replenishment_multiplier: 1.0
+    demand_multiplier: 0.7
+    shelf_life_multiplier: 1.0
+    temperature_excursion_multiplier: 1.0
+  short_shelf_life:
+    replenishment_multiplier: 1.0
+    demand_multiplier: 1.0
+    shelf_life_multiplier: 0.6
+    temperature_excursion_multiplier: 1.0
+  cold_chain_disruption:
+    replenishment_multiplier: 1.0
+    demand_multiplier: 1.0
+    shelf_life_multiplier: 1.0
+    temperature_excursion_multiplier: 2.0
+
+accounting:
+  convention: "revenue - acquisition expenditure + closing inventory value - disposal expense"
+  closing_inventory_valuation: acquisition cost per unit
+  waste_acquisition_cost_is_subtracted_once: true
+  margin_definition: "(revenue - acquisition cost of sold units) / revenue"
+
+storage:
+  schema_version: "unit4-v1"
+  timezone: Asia/Kolkata
+  compression: gzip
+  compression_level: 1
+  chunk_rows: 256
+
+benchmark:
+  seed: 2404
+  replicates: 64
+  days: 14
+  open_hours_per_day: 14
+  lot_slots: 4
+  max_units_per_lot: 40

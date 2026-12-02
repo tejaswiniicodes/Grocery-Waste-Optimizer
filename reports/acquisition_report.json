@@ -1,0 +1,243 @@
+{
+  "generated_at_utc": "2026-12-01T19:06:07+00:00",
+  "datasets": {
+    "freshretailnet": {
+      "dataset_name": "FreshRetailNet-50K",
+      "status": "success",
+      "started_at_utc": "2026-12-01T19:06:03+00:00",
+      "finished_at_utc": "2026-12-01T19:06:04+00:00",
+      "source_url": "https://huggingface.co/datasets/Dingdong-Inc/FreshRetailNet-50K",
+      "source_version": "c374e85975c82816c495acfa904cc55ab14a47d3",
+      "notes": "Preserve train and eval splits. sale_amount and hours_sale are globally normalized; discount is a price ratio.",
+      "files": [
+        {
+          "dataset_id": "freshretailnet",
+          "dataset_name": "FreshRetailNet-50K",
+          "source_url": "https://huggingface.co/datasets/Dingdong-Inc/FreshRetailNet-50K",
+          "download_url": "https://huggingface.co/datasets/Dingdong-Inc/FreshRetailNet-50K/resolve/c374e85975c82816c495acfa904cc55ab14a47d3/data/train.parquet",
+          "local_file_path": "data/raw/freshretailnet/data/train.parquet",
+          "file_format": "parquet",
+          "file_size_bytes": 106436287,
+          "row_count": "",
+          "column_count": "",
+          "license": "CC BY 4.0",
+          "source_version": "c374e85975c82816c495acfa904cc55ab14a47d3",
+          "download_timestamp": "2026-12-01T19:06:04+00:00",
+          "sha256": "6706832db892bbae4969c19d87e07975d2543d2ba7d7d4756360654785de5a3d",
+          "data_origin": "real_world",
+          "download_status": "success",
+          "notes": "Preserve train and eval splits. sale_amount and hours_sale are globally normalized; discount is a price ratio."
+        },
+        {
+          "dataset_id": "freshretailnet",
+          "dataset_name": "FreshRetailNet-50K",
+          "source_url": "https://huggingface.co/datasets/Dingdong-Inc/FreshRetailNet-50K",
+          "download_url": "https://huggingface.co/datasets/Dingdong-Inc/FreshRetailNet-50K/resolve/c374e85975c82816c495acfa904cc55ab14a47d3/data/eval.parquet",
+          "local_file_path": "data/raw/freshretailnet/data/eval.parquet",
+          "file_format": "parquet",
+          "file_size_bytes": 8440124,
+          "row_count": "",
+          "column_count": "",
+          "license": "CC BY 4.0",
+          "source_version": "c374e85975c82816c495acfa904cc55ab14a47d3",
+          "download_timestamp": "2026-12-01T19:06:04+00:00",
+          "sha256": "1b118840664280c6b88bffc84c80ee1f54c05d911e354b7599e5da10995e960e",
+          "data_origin": "real_world",
+          "download_status": "success",
+          "notes": "Preserve train and eval splits. sale_amount and hours_sale are globally normalized; discount is a price ratio."
+        }
+      ]
+    },
+    "grocery_inventory": {
+      "dataset_name": "Grocery Inventory and Sales Dataset",
+      "status": "success",
+      "started_at_utc": "2026-12-01T19:06:04+00:00",
+      "finished_at_utc": "2026-12-01T19:06:05+00:00",
+      "source_url": "https://www.kaggle.com/datasets/salahuddinahmedshuvo/grocery-inventory-and-sales-dataset",
+      "source_version": "KaggleHub cache metadata unavailable",
+      "notes": "Reference inventory dataset only. GitHub preview fallback is explicitly unverified and must not be presented as the Kaggle release.",
+      "files": [
+        {
+          "dataset_id": "grocery_inventory",
+          "dataset_name": "Grocery Inventory and Sales Dataset",
+          "source_url": "https://www.kaggle.com/datasets/salahuddinahmedshuvo/grocery-inventory-and-sales-dataset",
+          "download_url": "https://www.kaggle.com/datasets/salahuddinahmedshuvo/grocery-inventory-and-sales-dataset",
+          "local_file_path": "data/raw/grocery_inventory/Grocery_Inventory_and_Sales_Dataset.csv",
+          "file_format": "csv",
+          "file_size_bytes": 137097,
+          "row_count": "",
+          "column_count": "",
+          "license": "Not confirmed; check Kaggle dataset terms",
+          "source_version": "KaggleHub cache metadata unavailable",
+          "download_timestamp": "2026-12-01T19:06:05+00:00",
+          "sha256": "a3dfac8a9cc7f80ebc9638432ec184a550313d0738a46c30e27a1305b9b501f0",
+          "data_origin": "real_world_unverified_provenance",
+          "download_status": "success",
+          "notes": "Reference inventory dataset only. GitHub preview fallback is explicitly unverified and must not be presented as the Kaggle release."
+        }
+      ]
+    },
+    "foodkeeper": {
+      "dataset_name": "USDA FSIS FoodKeeper Data",
+      "status": "partial",
+      "started_at_utc": "2026-12-01T19:06:05+00:00",
+      "finished_at_utc": "2026-12-01T19:06:05+00:00",
+      "source_url": "https://catalog.data.gov/dataset/fsis-foodkeeper-data",
+      "source_version": "FoodKeeper data version 128; workbook Version sheet last modified 2018-09-06",
+      "notes": "Only 1 of 2 configured official resources downloaded. Valid local official resources: FoodKeeper-Data.xls. Other resource attempt(s): foodkeeper.json: HTTP 403; source requires access or permission: https://www.fsis.usda.gov/shared/data/EN/foodkeeper.json",
+      "files": [
+        {
+          "dataset_id": "foodkeeper",
+          "dataset_name": "USDA FSIS FoodKeeper Data",
+          "source_url": "https://catalog.data.gov/dataset/fsis-foodkeeper-data",
+          "download_url": "https://www.fsis.usda.gov/shared/data/EN/FoodKeeper-Data.xls",
+          "local_file_path": "data/raw/foodkeeper/FoodKeeper-Data.xls",
+          "file_format": "xls",
+          "file_size_bytes": 264704,
+          "row_count": "",
+          "column_count": "",
+          "license": "CC0 1.0 (Data.gov distribution metadata)",
+          "source_version": "FoodKeeper data version 128; workbook Version sheet last modified 2018-09-06",
+          "download_timestamp": "2026-12-01T19:06:05+00:00",
+          "sha256": "95b77f7b1d96b5ffceb72f732306984e6a934dbdb3e2bda10857d826cd541f64",
+          "data_origin": "reference",
+          "download_status": "success",
+          "notes": "General quality and storage guidance; not batch expiry dates or guaranteed food-safety limits."
+        }
+      ]
+    },
+    "cold_chain": {
+      "dataset_name": "Temperature Profiling of Open- and Closed-Doored Produce Cases in Retail Grocery Stores",
+      "status": "success",
+      "started_at_utc": "2026-12-01T19:06:05+00:00",
+      "finished_at_utc": "2026-12-01T19:06:06+00:00",
+      "source_url": "https://data.mendeley.com/datasets/vdt2n9sygc/1",
+      "source_version": "Mendeley Data version 1, DOI 10.17632/vdt2n9sygc.1",
+      "notes": "Temperature observations are not spoilage labels.",
+      "files": [
+        {
+          "dataset_id": "cold_chain",
+          "dataset_name": "Temperature Profiling of Open- and Closed-Doored Produce Cases in Retail Grocery Stores",
+          "source_url": "https://data.mendeley.com/datasets/vdt2n9sygc/1",
+          "download_url": "https://data.mendeley.com/public-api/zip/vdt2n9sygc/download/1",
+          "local_file_path": "data/raw/cold_chain/vdt2n9sygc-1.zip",
+          "file_format": "zip",
+          "file_size_bytes": 34488,
+          "row_count": "",
+          "column_count": "",
+          "license": "CC BY 4.0",
+          "source_version": "Mendeley Data version 1, DOI 10.17632/vdt2n9sygc.1",
+          "download_timestamp": "2026-12-01T19:06:06+00:00",
+          "sha256": "5959a4d44b5512fb0326b4d5db7535019c416f9a4b62e9edb16e89a1f5b91e81",
+          "data_origin": "real_world_measurements",
+          "download_status": "success",
+          "notes": "Temperature observations are not spoilage labels."
+        },
+        {
+          "dataset_id": "cold_chain",
+          "dataset_name": "Temperature Profiling of Open- and Closed-Doored Produce Cases in Retail Grocery Stores",
+          "source_url": "https://data.mendeley.com/datasets/vdt2n9sygc/1",
+          "download_url": "https://data.mendeley.com/public-api/zip/vdt2n9sygc/download/1",
+          "local_file_path": "data/raw/cold_chain/extracted/Data for Temperature profiling of open- and closed-doored produce cases in retail grocery stores/retail data FC.xlsx",
+          "file_format": "xlsx",
+          "file_size_bytes": 36684,
+          "row_count": "",
+          "column_count": "",
+          "license": "CC BY 4.0",
+          "source_version": "Mendeley Data version 1, DOI 10.17632/vdt2n9sygc.1",
+          "download_timestamp": "2026-12-01T19:06:06+00:00",
+          "sha256": "ff5abd064160249e8370faa094104d67b091a6a903942b28ae1b5e6d06e61a59",
+          "data_origin": "real_world_measurements",
+          "download_status": "success",
+          "notes": "Temperature observations are not spoilage labels."
+        }
+      ]
+    },
+    "kaufland": {
+      "dataset_name": "Kaufland Datathon 2020 Retail Supply Chain",
+      "status": "success",
+      "started_at_utc": "2026-12-01T19:06:06+00:00",
+      "finished_at_utc": "2026-12-01T19:06:06+00:00",
+      "source_url": "https://www.datasciencesociety.net/kaufland-case-2020/",
+      "source_version": "Datathon 2020 public case resources",
+      "notes": "The hosting page attributes these case resources to Kaufland; schemas and delimiter conventions must be inspected.",
+      "files": [
+        {
+          "dataset_id": "kaufland",
+          "dataset_name": "Kaufland Datathon 2020 Retail Supply Chain",
+          "source_url": "https://www.datasciencesociety.net/kaufland-case-2020/",
+          "download_url": "https://datacases.s3.us-east-2.amazonaws.com/datathon-2020/kaufland/datathon_masterdata.csv",
+          "local_file_path": "data/raw/kaufland/datathon_masterdata.csv",
+          "file_format": "csv",
+          "file_size_bytes": 5767,
+          "row_count": "",
+          "column_count": "",
+          "license": "Not stated on the case page; verify reuse/redistribution terms",
+          "source_version": "Datathon 2020 public case resources",
+          "download_timestamp": "2026-12-01T19:06:06+00:00",
+          "sha256": "b9015dd723f08fec9f8b6d7df2eff293a82cd3928de6d6b3cced8ed250d954d3",
+          "data_origin": "real_world_provided_for_case",
+          "download_status": "success",
+          "notes": "The hosting page attributes these case resources to Kaufland; schemas and delimiter conventions must be inspected."
+        },
+        {
+          "dataset_id": "kaufland",
+          "dataset_name": "Kaufland Datathon 2020 Retail Supply Chain",
+          "source_url": "https://www.datasciencesociety.net/kaufland-case-2020/",
+          "download_url": "https://datacases.s3.us-east-2.amazonaws.com/datathon-2020/kaufland/datathon_sales.csv",
+          "local_file_path": "data/raw/kaufland/datathon_sales.csv",
+          "file_format": "csv",
+          "file_size_bytes": 820060,
+          "row_count": "",
+          "column_count": "",
+          "license": "Not stated on the case page; verify reuse/redistribution terms",
+          "source_version": "Datathon 2020 public case resources",
+          "download_timestamp": "2026-12-01T19:06:06+00:00",
+          "sha256": "781e4510279cccb004d7a8005337b2b40686e4d237864ee246d844233503fb6e",
+          "data_origin": "real_world_provided_for_case",
+          "download_status": "success",
+          "notes": "The hosting page attributes these case resources to Kaufland; schemas and delimiter conventions must be inspected."
+        }
+      ]
+    },
+    "fao_food_waste": {
+      "dataset_name": "FAO Food Loss and Waste Database",
+      "status": "success",
+      "started_at_utc": "2026-12-01T19:06:06+00:00",
+      "finished_at_utc": "2026-12-01T19:06:06+00:00",
+      "source_url": "https://www.fao.org/platform-food-loss-waste/flw-data/en",
+      "source_version": "Interactive FAO export dated 2026-12-01; years 1965-2026; all groups selected",
+      "notes": "Interactive FAO export dated 2026-12-01; years 1965-2026; all groups selected",
+      "files": [
+        {
+          "dataset_id": "fao_food_waste",
+          "dataset_name": "FAO Food Loss and Waste Database",
+          "source_url": "https://www.fao.org/platform-food-loss-waste/flw-data/en",
+          "download_url": "https://foodandagricultureorganization.shinyapps.io/FoodLoss/",
+          "local_file_path": "data/raw/fao_food_waste/FAO_FLW_database_export_1965-2026_all_groups_2026-12-01.csv",
+          "file_format": "csv",
+          "file_size_bytes": 9716716,
+          "row_count": "",
+          "column_count": "",
+          "license": "No single license stated; underlying studies and sources vary",
+          "source_version": "Interactive FAO export dated 2026-12-01; years 1965-2026; all groups selected",
+          "download_timestamp": "2026-12-01T19:06:06+00:00",
+          "sha256": "feb22923032cfcd4d80a85304a9edfbea1afd83de0741b7427427c29c68610b7",
+          "data_origin": "aggregated_reference",
+          "download_status": "success",
+          "notes": "Exported through FAO's official Shiny app on 2026-12-01 with years 1965-2026 and all groups selected. FAO warns broad grouping may bias statistics; this aggregate reference has no store-level or lot-expiry labels."
+        }
+      ]
+    },
+    "m5_forecasting": {
+      "dataset_name": "M5 Forecasting - Accuracy",
+      "status": "blocked",
+      "started_at_utc": "2026-12-01T19:06:06+00:00",
+      "finished_at_utc": "2026-12-01T19:06:07+00:00",
+      "source_url": "https://www.kaggle.com/competitions/m5-forecasting-accuracy/data",
+      "source_version": "Kaggle competition archive version",
+      "notes": "Kaggle API could not download M5 in this environment: Could not find kaggle.json. Make sure it's located in C:\\Users\\HP LAPTOP\\.kaggle. Or use the environment method. See setup instructions at https://github.com/Kaggle/kaggle-api/",
+      "files": []
+    }
+  }
+}

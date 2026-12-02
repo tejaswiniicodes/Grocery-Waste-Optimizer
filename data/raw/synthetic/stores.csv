@@ -1,0 +1,4 @@
+store_id,store_name,city,store_size,opening_hour,closing_hour,demand_multiplier,origin
+S001,Navanagar Small Market 1,Navanagar (fictional),small,8,22,0.78,synthetic
+S002,Navanagar Medium Market 2,Navanagar (fictional),medium,8,22,1.0,synthetic
+S003,Navanagar Large Market 3,Navanagar (fictional),large,8,22,1.22,synthetic

@@ -1,0 +1,136 @@
+{
+  "summary": {
+    "joined_feature_rows": 14875,
+    "demand_feature_rows": 194400,
+    "freshretail_train_hourly_rows": 172800,
+    "freshretail_eval_rows_read": 0,
+    "lot_label_rows": 14380,
+    "demand_label_rows": 194400,
+    "future_matches": 0,
+    "phase2_snapshot_comparison": {
+      "stock_qty": {
+        "mismatches": 0,
+        "max_absolute_difference": 0.0
+      },
+      "quarantined_qty": {
+        "mismatches": 0,
+        "max_absolute_difference": 0.0
+      },
+      "physical_qty": {
+        "mismatches": 0,
+        "max_absolute_difference": 0.0
+      },
+      "remaining_hours": {
+        "mismatches": 0,
+        "max_absolute_difference": 0.0
+      },
+      "temp_exposure": {
+        "mismatches": 0,
+        "max_absolute_difference": 1.5987211554602254e-14
+      }
+    },
+    "inference_outputs_contain_target_columns": false
+  },
+  "joins": [
+    {
+      "join": "snapshot_to_lot_master",
+      "left_rows": 14875,
+      "output_rows": 14875,
+      "unmatched_rows": 0
+    },
+    {
+      "join": "snapshot_to_products",
+      "left_rows": 14875,
+      "output_rows": 14875,
+      "unmatched_rows": 0
+    },
+    {
+      "join": "snapshot_to_stores",
+      "left_rows": 14875,
+      "output_rows": 14875,
+      "unmatched_rows": 0
+    },
+    {
+      "join": "historical_markdown_asof_24h",
+      "left_rows": 14875,
+      "output_rows": 14875,
+      "unmatched_rows": 0,
+      "future_matches": 0
+    },
+    {
+      "join": "prior_day_weather_many_to_one",
+      "left_rows": 14875,
+      "output_rows": 14875,
+      "unmatched_rows": 90
+    },
+    {
+      "join": "sensors_by_store_zone_sku_asof_2h",
+      "left_rows": 14875,
+      "output_rows": 14875,
+      "unmatched_rows": 0,
+      "future_matches": 0,
+      "stale_rows": 0,
+      "missing_history_rows": 0
+    },
+    {
+      "join": "completed_footfall_interval_asof_2h",
+      "left_rows": 14875,
+      "output_rows": 14875,
+      "unmatched_rows": 0,
+      "future_matches": 0
+    },
+    {
+      "join": "inference_features_one_to_one",
+      "left_rows": 14875,
+      "output_rows": 14875,
+      "unmatched_rows": 0
+    },
+    {
+      "join": "demand_to_products",
+      "left_rows": 194400,
+      "output_rows": 194400,
+      "unmatched_rows": 0
+    },
+    {
+      "join": "demand_to_stores",
+      "left_rows": 194400,
+      "output_rows": 194400,
+      "unmatched_rows": 0
+    },
+    {
+      "join": "historical_markdown_asof_24h",
+      "left_rows": 194400,
+      "output_rows": 194400,
+      "unmatched_rows": 720,
+      "future_matches": 0
+    },
+    {
+      "join": "prior_day_weather_many_to_one",
+      "left_rows": 194400,
+      "output_rows": 194400,
+      "unmatched_rows": 2160
+    },
+    {
+      "join": "sensors_by_store_zone_sku_asof_2h",
+      "left_rows": 194400,
+      "output_rows": 194400,
+      "unmatched_rows": 0,
+      "future_matches": 0,
+      "stale_rows": 0,
+      "missing_history_rows": 0
+    },
+    {
+      "join": "completed_footfall_interval_asof_2h",
+      "left_rows": 194400,
+      "output_rows": 194400,
+      "unmatched_rows": 90,
+      "future_matches": 0
+    },
+    {
+      "join": "demand_to_hourly_pos",
+      "left_rows": 194400,
+      "output_rows": 194400,
+      "unmatched_rows": 138974
+    }
+  ]
+}

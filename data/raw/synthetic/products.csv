@@ -1,0 +1,31 @@
+sku_id,category,name,unit,list_price_inr,unit_cost_inr,shelf_life_days,temp_limit_c,storage_zone,base_daily_demand,price_elasticity,disposal_cost_inr,shelf_life_source,foodkeeper_reference_days,origin
+DAI001,Dairy,Milk,500 ml pouch,32.0,21.76,3,5.0,dairy_chiller,16.0,1.25,0.87,simulation assumption; product-specific template,,synthetic
+DAI002,Dairy,Curd,500 g tub,42.0,28.56,4,5.0,dairy_chiller,14.0,1.25,1.14,simulation assumption; product-specific template,,synthetic
+DAI003,Dairy,Paneer,200 g pack,88.0,59.84,3,5.0,dairy_chiller,7.0,1.25,2.39,simulation assumption; product-specific template,,synthetic
+DAI004,Dairy,Yogurt,400 g cup,56.0,38.08,7,5.0,dairy_chiller,10.0,1.25,1.52,simulation assumption; product-specific template,,synthetic
+DAI005,Dairy,Cream,200 ml pack,64.0,43.52,5,5.0,dairy_chiller,5.0,1.25,1.74,simulation assumption; product-specific template,,synthetic
+DAI006,Dairy,Buttermilk,500 ml bottle,30.0,20.4,4,5.0,dairy_chiller,13.0,1.25,0.82,simulation assumption; product-specific template,,synthetic
+DAI007,Dairy,Cheese,200 g pack,115.0,78.2,10,5.0,dairy_chiller,5.0,1.25,3.13,simulation assumption; product-specific template,,synthetic
+DAI008,Dairy,Lassi,200 ml bottle,28.0,19.04,4,5.0,dairy_chiller,12.0,1.25,0.76,simulation assumption; product-specific template,,synthetic
+BAK001,Bakery,White bread loaf,loaf,42.0,26.04,4,28.0,bakery_display,10.0,1.33,1.04,USDA FoodKeeper numeric pantry reference: Bread,4.0,synthetic
+BAK002,Bakery,Brown bread loaf,loaf,48.0,29.76,4,28.0,bakery_display,8.0,1.33,1.19,USDA FoodKeeper numeric pantry reference: Whole wheat bread,4.0,synthetic
+BAK003,Bakery,Buns,6-piece pack,38.0,23.56,3,28.0,bakery_display,8.0,1.33,0.94,simulation assumption; product-specific template,,synthetic
+BAK004,Bakery,Pav,6-piece pack,36.0,22.32,3,28.0,bakery_display,10.0,1.33,0.89,simulation assumption; product-specific template,,synthetic
+BAK005,Bakery,Muffin,2-piece pack,65.0,40.3,5,28.0,bakery_display,6.0,1.33,1.61,USDA FoodKeeper numeric pantry reference: Muffin,5.0,synthetic
+BAK006,Bakery,Cake slice,piece,55.0,34.1,3,28.0,bakery_display,5.0,1.33,1.36,simulation assumption; product-specific template,,synthetic
+FRU001,Fruits,Banana,piece,8.0,4.64,3,10.0,produce_cooler,34.0,1.2,0.19,USDA FoodKeeper numeric refrigerated reference: Bananas,3.0,synthetic
+FRU002,Fruits,Apple,piece,24.0,13.92,10,10.0,produce_cooler,18.0,1.2,0.56,simulation assumption; product-specific template,,synthetic
+FRU003,Fruits,Orange,piece,14.0,8.12,8,10.0,produce_cooler,16.0,1.2,0.32,simulation assumption; product-specific template,,synthetic
+FRU004,Fruits,Grapes,500 g pack,78.0,45.24,5,10.0,produce_cooler,8.0,1.2,1.81,simulation assumption; product-specific template,,synthetic
+FRU005,Fruits,Papaya,piece,48.0,27.84,5,10.0,produce_cooler,8.0,1.2,1.11,simulation assumption; product-specific template,,synthetic
+FRU006,Fruits,Watermelon,piece,85.0,49.3,6,10.0,produce_cooler,5.0,1.2,1.97,simulation assumption; product-specific template,,synthetic
+FRU007,Fruits,Strawberries,200 g pack,110.0,63.8,3,10.0,produce_cooler,4.0,1.2,2.55,simulation assumption; product-specific template,,synthetic
+FRU008,Fruits,Pineapple,piece,72.0,41.76,6,10.0,produce_cooler,6.0,1.2,1.67,USDA FoodKeeper numeric refrigerated reference: Pineapple,6.0,synthetic
+VEG001,Vegetables,Tomato,500 g pack,28.0,15.4,6,10.0,produce_cooler,27.0,1.17,0.62,simulation assumption; product-specific template,,synthetic
+VEG002,Vegetables,Potato,1 kg bag,38.0,20.9,18,30.0,ambient_backroom,22.0,1.17,0.84,simulation assumption; product-specific template,,synthetic
+VEG003,Vegetables,Onion,1 kg bag,42.0,23.1,20,30.0,ambient_backroom,18.0,1.17,0.92,simulation assumption; product-specific template,,synthetic
+VEG004,Vegetables,Spinach,bunch,24.0,13.2,3,10.0,produce_cooler,13.0,1.17,0.53,simulation assumption; product-specific template,,synthetic
+VEG005,Vegetables,Carrot,500 g pack,32.0,17.6,8,10.0,produce_cooler,14.0,1.17,0.7,simulation assumption; product-specific template,,synthetic
+VEG006,Vegetables,Cabbage,piece,34.0,18.7,10,10.0,produce_cooler,8.0,1.17,0.75,simulation assumption; product-specific template,,synthetic
+VEG007,Vegetables,Cucumber,500 g pack,30.0,16.5,6,10.0,produce_cooler,12.0,1.17,0.66,simulation assumption; product-specific template,,synthetic
+VEG008,Vegetables,Capsicum,500 g pack,52.0,28.6,6,10.0,produce_cooler,8.0,1.17,1.14,simulation assumption; product-specific template,,synthetic

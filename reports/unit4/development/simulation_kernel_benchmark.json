@@ -1,0 +1,50 @@
+{
+  "workload": {
+    "replicates": 64,
+    "days": 14,
+    "open_hours_per_day": 14,
+    "lot_slots": 4,
+    "max_units_per_lot_uniform_capacity": 40,
+    "output_shape": [
+      64,
+      14,
+      7
+    ]
+  },
+  "repeat_count": 5,
+  "numba_threads": 12,
+  "measurements": [
+    {
+      "backend": "scalar_python",
+      "median_warm_seconds": 0.030739400070160627,
+      "first_call_compile_seconds": 0.0
+    },
+    {
+      "backend": "numpy_vectorized_across_replicates",
+      "median_warm_seconds": 0.01327820005826652,
+      "first_call_compile_seconds": 0.0
+    },
+    {
+      "backend": "numba_njit_serial",
+      "median_warm_seconds": 0.00012780004180967808,
+      "first_call_compile_seconds": 0.9428722998127341
+    },
+    {
+      "backend": "numba_njit_parallel",
+      "median_warm_seconds": 9.909993968904018e-05,
+      "first_call_compile_seconds": 4.345062099862844
+    }
+  ],
+  "speedups_vs_scalar_python": {
+    "numpy_vectorized_across_replicates": 2.315027634413702,
+    "numba_njit_serial": 240.5273084021228,
+    "numba_njit_parallel": 310.18586052237737
+  },
+  "numerical_agreement": {
+    "numpy_matches_python": true,
+    "numba_serial_matches_python": true,
+    "numba_parallel_matches_python": true
+  },
+  "agreement_passed": true,
+  "note": "Synthetic kernel benchmark only; does not represent model inference, DP optimization or end-to-end pricing latency."
+}

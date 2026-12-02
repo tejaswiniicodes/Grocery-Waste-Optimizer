@@ -1,0 +1,42 @@
+{
+  "synthetic_ridge": {
+    "selected_alpha": 0.1,
+    "fold_scores": [
+      {
+        "alpha": 0.1,
+        "mean_fold_operational_mae": 0.7336578745738568,
+        "folds": 3
+      },
+      {
+        "alpha": 1.0,
+        "mean_fold_operational_mae": 0.7336834612641905,
+        "folds": 3
+      },
+      {
+        "alpha": 10.0,
+        "mean_fold_operational_mae": 0.7339281132435519,
+        "folds": 3
+      }
+    ]
+  },
+  "real_ridge": {
+    "selected_alpha": 1.0,
+    "fold_scores": [
+      {
+        "alpha": 0.1,
+        "mean_fold_operational_mae": 0.0619317505348204,
+        "folds": 3
+      },
+      {
+        "alpha": 1.0,
+        "mean_fold_operational_mae": 0.061930032488108466,
+        "folds": 3
+      },
+      {
+        "alpha": 10.0,
+        "mean_fold_operational_mae": 0.061945829004921606,
+        "folds": 3
+      }
+    ]
+  }
+}

@@ -1,0 +1,45 @@
+{
+  "model_version": "unit2-v1.0",
+  "finalized_at_utc": "2026-12-02T12:55:16.869196+00:00",
+  "status": "finalized_before_test_and_official_eval_access",
+  "test_accessed": false,
+  "official_eval_sample_accessed": false,
+  "selection_rule": "select only with validation partitions; minimum validation operational MAE; RMSE tie-break",
+  "models": {
+    "synthetic_demand": "synthetic_hist_gradient",
+    "real_demand": "real_hist_gradient",
+    "lot_allocated_sales": "lot_ols"
+  },
+  "details": {
+    "synthetic_demand": {
+      "selected_model": "synthetic_hist_gradient",
+      "selection_metric": "validation MAE after nonnegative operational clipping; RMSE breaks ties",
+      "selected_validation_mae": 0.7386163501955947,
+      "selected_validation_rmse": 0.9886506248450972,
+      "compared_candidates": [
+        "synthetic_poisson_glm",
+        "synthetic_ols",
+        "synthetic_ridge",
+        "synthetic_hist_gradient"
+      ]
+    },
+    "real_demand": {
+      "selected_model": "real_hist_gradient",
+      "selection_metric": "validation MAE after nonnegative operational clipping; RMSE breaks ties",
+      "selected_validation_mae": 0.053702397249836505,
+      "selected_validation_rmse": 0.09624367278993681,
+      "compared_candidates": [
+        "real_ols",
+        "real_ridge",
+        "real_hist_gradient"
+      ]
+    },
+    "lot_allocated_sales": {
+      "selected_model": "lot_ols",
+      "selection_metric": "required Patsy OLS interaction demonstration; baseline metrics are provided for context",
+      "selected_validation_mae": 3.4842958898541503,
+      "selected_validation_rmse": 4.973560251969981,
+      "target_grain": "lot-level FEFO-allocated sales, 24-hour horizon"
+    }
+  }
+}

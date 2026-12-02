@@ -1,0 +1,19 @@
+{
+  "status": "complete",
+  "model_path": "outputs/models/unit5/demand_spoilage_model.pt",
+  "preprocessor_path": "outputs/models/unit5/feature_preprocessor.joblib",
+  "config_path": "outputs/models/unit5/model_config.json",
+  "feature_count_after_preprocessing": 55,
+  "rows": {
+    "train": 5580,
+    "validation": 1080,
+    "test": 1170
+  },
+  "spoilage_unit_counts_train": {
+    "positive_units": 395,
+    "negative_units": 90048
+  },
+  "epochs_completed": 8,
+  "best_epoch": 7,
+  "best_validation_combined_loss": 0.4108256267176734
+}

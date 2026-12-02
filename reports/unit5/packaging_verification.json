@@ -1,0 +1,19 @@
+{
+  "status": "verified",
+  "build_command": "python -m build --wheel",
+  "build_return_code": 0,
+  "wheel_filename": "grocery_waste_optimizer-0.1.0-py3-none-any.whl",
+  "wheel_size_bytes": 185116,
+  "grocery_audit_in_wheel": true,
+  "required_package_files": [
+    "grocery_audit/__init__.py",
+    "grocery_audit/audit.py"
+  ],
+  "missing_package_files": [],
+  "temporary_install_without_dependencies": true,
+  "import_and_audit_check": {
+    "version": "0.1.0",
+    "module": "C:\\Users\\HPLAPT~1\\AppData\\Local\\Temp\\unit5_wheel_verify_dukr21tj\\site\\grocery_audit\\__init__.py",
+    "audit_rows": 2
+  }
+}

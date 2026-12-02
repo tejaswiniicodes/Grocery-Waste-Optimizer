@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="560" viewBox="0 0 1000 560">
+<rect width="100%" height="100%" fill="#ffffff"/>
+<text x="500.0" y="38" text-anchor="middle" font-family="Arial,sans-serif" font-size="23" font-weight="bold" fill="#243247">Average hourly footfall by hour (synthetic)</text>
+<line x1="88" y1="72.0" x2="965" y2="72.0" stroke="#dfe5ec"/>
+<text x="76" y="76.0" text-anchor="end" font-family="Arial,sans-serif" font-size="12" fill="#516072">72.4</text>
+<line x1="88" y1="165.2" x2="965" y2="165.2" stroke="#dfe5ec"/>
+<text x="76" y="169.2" text-anchor="end" font-family="Arial,sans-serif" font-size="12" fill="#516072">54.3</text>
+<line x1="88" y1="258.5" x2="965" y2="258.5" stroke="#dfe5ec"/>
+<text x="76" y="262.5" text-anchor="end" font-family="Arial,sans-serif" font-size="12" fill="#516072">36.2</text>
+<line x1="88" y1="351.8" x2="965" y2="351.8" stroke="#dfe5ec"/>
+<text x="76" y="355.8" text-anchor="end" font-family="Arial,sans-serif" font-size="12" fill="#516072">18.1</text>
+<line x1="88" y1="445.0" x2="965" y2="445.0" stroke="#dfe5ec"/>
+<text x="76" y="449.0" text-anchor="end" font-family="Arial,sans-serif" font-size="12" fill="#516072">0.0</text>
+<line x1="88" y1="72" x2="88" y2="445" stroke="#516072"/>
+<line x1="88" y1="445" x2="965" y2="445" stroke="#516072"/>
+<polyline fill="none" stroke="#1261a0" stroke-width="2.5" points="88.0,445.0 126.1,445.0 164.3,445.0 202.4,445.0 240.5,445.0 278.7,445.0 316.8,445.0 354.9,445.0 393.0,199.8 431.2,123.1 469.3,114.9 507.4,170.0 545.6,231.4 583.7,268.7 621.8,272.7 660.0,248.8 698.1,198.5 736.2,142.0 774.3,99.6 812.5,104.5 850.6,161.7 888.7,250.3 926.9,445.0 965.0,445.0"/>
+<text x="88.0" y="468" text-anchor="middle" font-family="Arial,sans-serif" font-size="11" fill="#516072">0</text>
+<text x="164.3" y="468" text-anchor="middle" font-family="Arial,sans-serif" font-size="11" fill="#516072">2</text>
+<text x="240.5" y="468" text-anchor="middle" font-family="Arial,sans-serif" font-size="11" fill="#516072">4</text>
+<text x="316.8" y="468" text-anchor="middle" font-family="Arial,sans-serif" font-size="11" fill="#516072">6</text>
+<text x="393.0" y="468" text-anchor="middle" font-family="Arial,sans-serif" font-size="11" fill="#516072">8</text>
+<text x="469.3" y="468" text-anchor="middle" font-family="Arial,sans-serif" font-size="11" fill="#516072">10</text>
+<text x="545.6" y="468" text-anchor="middle" font-family="Arial,sans-serif" font-size="11" fill="#516072">12</text>
+<text x="621.8" y="468" text-anchor="middle" font-family="Arial,sans-serif" font-size="11" fill="#516072">14</text>
+<text x="698.1" y="468" text-anchor="middle" font-family="Arial,sans-serif" font-size="11" fill="#516072">16</text>
+<text x="774.3" y="468" text-anchor="middle" font-family="Arial,sans-serif" font-size="11" fill="#516072">18</text>
+<text x="850.6" y="468" text-anchor="middle" font-family="Arial,sans-serif" font-size="11" fill="#516072">20</text>
+<text x="926.9" y="468" text-anchor="middle" font-family="Arial,sans-serif" font-size="11" fill="#516072">22</text>
+<rect x="397.5" y="522" width="13" height="13" fill="#1261a0"/>
+<text x="416.5" y="534" font-family="Arial,sans-serif" font-size="12" fill="#243247">Customers per store-hour</text>
+</svg>

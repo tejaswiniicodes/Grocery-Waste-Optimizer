@@ -1,0 +1,70 @@
+{
+  "format": "numpy.memmap",
+  "path": "inventory_lots.dat",
+  "schema_version": "unit4-v1",
+  "shape": [
+    1118
+  ],
+  "dtype": [
+    [
+      "lot_id",
+      "|S20"
+    ],
+    [
+      "store_id",
+      "|S4"
+    ],
+    [
+      "sku_id",
+      "|S6"
+    ],
+    [
+      "received_at_utc_ns",
+      "<i8"
+    ],
+    [
+      "expiry_at_utc_ns",
+      "<i8"
+    ],
+    [
+      "physical_qty",
+      "<i4"
+    ],
+    [
+      "saleable_qty",
+      "<i4"
+    ],
+    [
+      "quarantined_qty",
+      "<i4"
+    ],
+    [
+      "unit_cost_inr",
+      "<f8"
+    ],
+    [
+      "temperature_exposure_degree_hours",
+      "<f8"
+    ]
+  ],
+  "order": "C",
+  "mode_reopened": "read-only",
+  "row_chunk_size": 1118,
+  "sample_indices": [
+    0,
+    159,
+    319,
+    478,
+    638,
+    797,
+    957,
+    1117
+  ],
+  "random_row_validation_ok": true,
+  "first_row_validation_ok": true,
+  "file_size_bytes": 82732,
+  "source_nbytes": 82732,
+  "write_seconds": 0.06904049986042082,
+  "random_access_read_seconds": 2.7200207114219666e-05,
+  "provenance": "Unit IV bounded synthetic simulation lots; synthetic-only records"
+}

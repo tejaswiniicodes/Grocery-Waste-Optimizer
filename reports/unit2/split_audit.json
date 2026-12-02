@@ -1,0 +1,122 @@
+{
+  "synthetic_hourly": {
+    "all_rows_by_split": {
+      "test": 30240,
+      "train": 136080,
+      "validation": 28080
+    },
+    "open_hour_rows_by_split": {
+      "test": 17640,
+      "train": 79380,
+      "validation": 16380
+    },
+    "closed_hour_rows_by_split": {
+      "test": 12600,
+      "train": 56700,
+      "validation": 11700
+    },
+    "expected_all_rows_by_split": {
+      "train": 136080,
+      "validation": 28080,
+      "test": 30240
+    },
+    "actual_equals_contract": true,
+    "open_hours": [
+      8,
+      21
+    ],
+    "horizon_hours": 1,
+    "target_definition": "synthetic latent integer customer demand at store/SKU/hour grain"
+  },
+  "lot_allocated_sales": {
+    "labeled_rows_by_split": {
+      "test": 2141,
+      "train": 10302,
+      "validation": 1937
+    },
+    "expected_labeled_rows_by_split": {
+      "train": 10302,
+      "validation": 1937,
+      "test": 2141
+    },
+    "unlabeled_boundary_rows_preserved_for_inference": 495,
+    "horizon_hours": 24,
+    "target_definition": "FEFO-allocated POS sales for this lot during its 24-hour window; not SKU latent demand"
+  },
+  "freshretailnet_train_sample": {
+    "rows_by_split": {
+      "test": 26880,
+      "train": 120960,
+      "validation": 24960
+    },
+    "fully_available_rows_by_split": {
+      "test": 20518,
+      "train": 86781,
+      "validation": 19593
+    },
+    "stockout_rows_by_split": {
+      "test": 6362,
+      "train": 34179,
+      "validation": 5367
+    },
+    "row_counts": {
+      "source": "data/processed/unit1/hourly_sales_long.parquet",
+      "source_origin": "real_world_freshretailnet_train",
+      "rows": 172800,
+      "distinct_dates": 90,
+      "date_min": "2024-03-28",
+      "date_max": "2024-06-25",
+      "entity_series": 80,
+      "stockout_rows": 45908,
+      "stockout_coverage_percent": 26.567129629629633,
+      "fully_available_rows": 126892,
+      "fully_available_fraction": 0.7343287037037037,
+      "split_date_ranges": {
+        "test": [
+          "2024-06-12",
+          "2024-06-25"
+        ],
+        "train": [
+          "2024-03-28",
+          "2024-05-29"
+        ],
+        "validation": [
+          "2024-05-30",
+          "2024-06-11"
+        ]
+      }
+    },
+    "split_method": "first 63, next 13, final 14 dates from the reproducible 90-day train sample",
+    "target_definition": "observed normalized hourly sales on fully available (status 0) observations"
+  },
+  "join_audits": {
+    "synthetic_hourly": {
+      "feature_rows": 194400,
+      "label_rows": 194400,
+      "joined_rows": 194400,
+      "unmatched_feature_rows": 0,
+      "unmatched_label_rows": 0,
+      "duplicate_feature_keys": 0,
+      "duplicate_label_keys": 0,
+      "split_mismatch_rows": 0,
+      "expected_split_rows": {
+        "train": 136080,
+        "validation": 28080,
+        "test": 30240
+      }
+    },
+    "lot": {
+      "feature_rows": 14875,
+      "label_rows": 14380,
+      "joined_labeled_rows": 14380,
+      "unlabeled_inference_rows": 495,
+      "unmatched_label_rows": 0,
+      "duplicate_feature_keys": 0,
+      "duplicate_label_keys": 0,
+      "split_mismatch_rows": 0,
+      "target_window_crossing_rows": 0
+    }
+  },
+  "development_mode": false,
+  "no_eval_data_read_during_prepare": true
+}

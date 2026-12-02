@@ -1,0 +1,145 @@
+{
+  "dataset_id": "cold_chain",
+  "checks": [
+    {
+      "dataset_id": "cold_chain",
+      "dataset_name": "Temperature Profiling of Open- and Closed-Doored Produce Cases in Retail Grocery Stores",
+      "local_file_path": "data/raw/cold_chain/vdt2n9sygc-1.zip",
+      "check": "temperature_schema",
+      "result": "not_computed",
+      "count": null,
+      "severity": "info",
+      "details": "Unsupported temperature file format"
+    },
+    {
+      "dataset_id": "cold_chain",
+      "dataset_name": "Temperature Profiling of Open- and Closed-Doored Produce Cases in Retail Grocery Stores",
+      "local_file_path": "data/raw/cold_chain/vdt2n9sygc-1.zip",
+      "check": "sha256_present",
+      "result": "pass",
+      "count": 0,
+      "severity": "info",
+      "details": "SHA-256 calculated from local bytes"
+    },
+    {
+      "dataset_id": "cold_chain",
+      "dataset_name": "Temperature Profiling of Open- and Closed-Doored Produce Cases in Retail Grocery Stores",
+      "local_file_path": "data/raw/cold_chain/extracted/Data for Temperature profiling of open- and closed-doored produce cases in retail grocery stores/retail data FC.xlsx",
+      "check": "missing_temperature_values:MEANTEMP",
+      "result": "pass",
+      "count": 0,
+      "severity": "medium",
+      "details": "Unit is source-defined and not inferred"
+    },
+    {
+      "dataset_id": "cold_chain",
+      "dataset_name": "Temperature Profiling of Open- and Closed-Doored Produce Cases in Retail Grocery Stores",
+      "local_file_path": "data/raw/cold_chain/extracted/Data for Temperature profiling of open- and closed-doored produce cases in retail grocery stores/retail data FC.xlsx",
+      "check": "suspicious_temperature_outside_-40_to_80:MEANTEMP",
+      "result": "pass",
+      "count": 0,
+      "severity": "medium",
+      "details": "Broad screening range only; not a food-safety threshold"
+    },
+    {
+      "dataset_id": "cold_chain",
+      "dataset_name": "Temperature Profiling of Open- and Closed-Doored Produce Cases in Retail Grocery Stores",
+      "local_file_path": "data/raw/cold_chain/extracted/Data for Temperature profiling of open- and closed-doored produce cases in retail grocery stores/retail data FC.xlsx",
+      "check": "missing_temperature_values:MEDIANTEMP",
+      "result": "pass",
+      "count": 0,
+      "severity": "medium",
+      "details": "Unit is source-defined and not inferred"
+    },
+    {
+      "dataset_id": "cold_chain",
+      "dataset_name": "Temperature Profiling of Open- and Closed-Doored Produce Cases in Retail Grocery Stores",
+      "local_file_path": "data/raw/cold_chain/extracted/Data for Temperature profiling of open- and closed-doored produce cases in retail grocery stores/retail data FC.xlsx",
+      "check": "suspicious_temperature_outside_-40_to_80:MEDIANTEMP",
+      "result": "pass",
+      "count": 0,
+      "severity": "medium",
+      "details": "Broad screening range only; not a food-safety threshold"
+    },
+    {
+      "dataset_id": "cold_chain",
+      "dataset_name": "Temperature Profiling of Open- and Closed-Doored Produce Cases in Retail Grocery Stores",
+      "local_file_path": "data/raw/cold_chain/extracted/Data for Temperature profiling of open- and closed-doored produce cases in retail grocery stores/retail data FC.xlsx",
+      "check": "missing_temperature_values:MAXTEMP",
+      "result": "pass",
+      "count": 0,
+      "severity": "medium",
+      "details": "Unit is source-defined and not inferred"
+    },
+    {
+      "dataset_id": "cold_chain",
+      "dataset_name": "Temperature Profiling of Open- and Closed-Doored Produce Cases in Retail Grocery Stores",
+      "local_file_path": "data/raw/cold_chain/extracted/Data for Temperature profiling of open- and closed-doored produce cases in retail grocery stores/retail data FC.xlsx",
+      "check": "suspicious_temperature_outside_-40_to_80:MAXTEMP",
+      "result": "pass",
+      "count": 0,
+      "severity": "medium",
+      "details": "Broad screening range only; not a food-safety threshold"
+    },
+    {
+      "dataset_id": "cold_chain",
+      "dataset_name": "Temperature Profiling of Open- and Closed-Doored Produce Cases in Retail Grocery Stores",
+      "local_file_path": "data/raw/cold_chain/extracted/Data for Temperature profiling of open- and closed-doored produce cases in retail grocery stores/retail data FC.xlsx",
+      "check": "missing_temperature_values:MINTEMP",
+      "result": "pass",
+      "count": 0,
+      "severity": "medium",
+      "details": "Unit is source-defined and not inferred"
+    },
+    {
+      "dataset_id": "cold_chain",
+      "dataset_name": "Temperature Profiling of Open- and Closed-Doored Produce Cases in Retail Grocery Stores",
+      "local_file_path": "data/raw/cold_chain/extracted/Data for Temperature profiling of open- and closed-doored produce cases in retail grocery stores/retail data FC.xlsx",
+      "check": "suspicious_temperature_outside_-40_to_80:MINTEMP",
+      "result": "pass",
+      "count": 0,
+      "severity": "medium",
+      "details": "Broad screening range only; not a food-safety threshold"
+    },
+    {
+      "dataset_id": "cold_chain",
+      "dataset_name": "Temperature Profiling of Open- and Closed-Doored Produce Cases in Retail Grocery Stores",
+      "local_file_path": "data/raw/cold_chain/extracted/Data for Temperature profiling of open- and closed-doored produce cases in retail grocery stores/retail data FC.xlsx",
+      "check": "raw_timestamps_available",
+      "result": "not_computed",
+      "count": null,
+      "severity": "info",
+      "details": "No timestamp column in this file; source records are case/position temperature summaries"
+    },
+    {
+      "dataset_id": "cold_chain",
+      "dataset_name": "Temperature Profiling of Open- and Closed-Doored Produce Cases in Retail Grocery Stores",
+      "local_file_path": "data/raw/cold_chain/extracted/Data for Temperature profiling of open- and closed-doored produce cases in retail grocery stores/retail data FC.xlsx",
+      "check": "sensor_id_available",
+      "result": "not_computed",
+      "count": null,
+      "severity": "info",
+      "details": "No sensor identifier column in this file"
+    },
+    {
+      "dataset_id": "cold_chain",
+      "dataset_name": "Temperature Profiling of Open- and Closed-Doored Produce Cases in Retail Grocery Stores",
+      "local_file_path": "data/raw/cold_chain/extracted/Data for Temperature profiling of open- and closed-doored produce cases in retail grocery stores/retail data FC.xlsx",
+      "check": "missing_moisture_summary_values",
+      "result": "issue",
+      "count": 508,
+      "severity": "medium",
+      "details": "Missing cells across source moisture/humidity summary columns: ['MEANMOIST', 'MEDIANMOIST', 'MAXMOIST', 'MINMOIST']"
+    },
+    {
+      "dataset_id": "cold_chain",
+      "dataset_name": "Temperature Profiling of Open- and Closed-Doored Produce Cases in Retail Grocery Stores",
+      "local_file_path": "data/raw/cold_chain/extracted/Data for Temperature profiling of open- and closed-doored produce cases in retail grocery stores/retail data FC.xlsx",
+      "check": "sha256_present",
+      "result": "pass",
+      "count": 0,
+      "severity": "info",
+      "details": "SHA-256 calculated from local bytes"
+    }
+  ]
+}

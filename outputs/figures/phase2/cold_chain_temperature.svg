@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="560" viewBox="0 0 1000 560">
+<rect width="100%" height="100%" fill="#ffffff"/>
+<text x="500.0" y="38" text-anchor="middle" font-family="Arial,sans-serif" font-size="23" font-weight="bold" fill="#243247">Mean hourly cold-chain temperature by zone (°C, synthetic)</text>
+<line x1="88" y1="72.0" x2="965" y2="72.0" stroke="#dfe5ec"/>
+<text x="76" y="76.0" text-anchor="end" font-family="Arial,sans-serif" font-size="12" fill="#516072">27.3</text>
+<line x1="88" y1="165.2" x2="965" y2="165.2" stroke="#dfe5ec"/>
+<text x="76" y="169.2" text-anchor="end" font-family="Arial,sans-serif" font-size="12" fill="#516072">20.5</text>
+<line x1="88" y1="258.5" x2="965" y2="258.5" stroke="#dfe5ec"/>
+<text x="76" y="262.5" text-anchor="end" font-family="Arial,sans-serif" font-size="12" fill="#516072">13.7</text>
+<line x1="88" y1="351.8" x2="965" y2="351.8" stroke="#dfe5ec"/>
+<text x="76" y="355.8" text-anchor="end" font-family="Arial,sans-serif" font-size="12" fill="#516072">6.8</text>
+<line x1="88" y1="445.0" x2="965" y2="445.0" stroke="#dfe5ec"/>
+<text x="76" y="449.0" text-anchor="end" font-family="Arial,sans-serif" font-size="12" fill="#516072">0.0</text>
+<line x1="88" y1="72" x2="88" y2="445" stroke="#516072"/>
+<line x1="88" y1="445" x2="965" y2="445" stroke="#516072"/>
+<polyline fill="none" stroke="#1261a0" stroke-width="2.5" points="88.0,107.1 126.1,107.2 164.3,107.2 202.4,106.6 240.5,106.1 278.7,105.5 316.8,105.1 354.9,104.5 393.0,103.4 431.2,102.2 469.3,101.3 507.4,100.4 545.6,100.3 583.7,99.6 621.8,99.9 660.0,100.2 698.1,100.7 736.2,101.5 774.3,102.0 812.5,102.6 850.6,103.2 888.7,104.2 926.9,105.1 965.0,105.9"/>
+<polyline fill="none" stroke="#e87500" stroke-width="2.5" points="88.0,146.0 126.1,146.5 164.3,146.9 202.4,145.9 240.5,146.0 278.7,146.2 316.8,145.7 354.9,145.0 393.0,144.5 431.2,143.5 469.3,142.9 507.4,141.9 545.6,141.0 583.7,140.7 621.8,141.4 660.0,140.7 698.1,141.6 736.2,142.4 774.3,142.8 812.5,143.6 850.6,144.4 888.7,145.2 926.9,146.2 965.0,146.5"/>
+<polyline fill="none" stroke="#16856b" stroke-width="2.5" points="88.0,400.3 126.1,400.7 164.3,400.7 202.4,400.3 240.5,400.2 278.7,400.0 316.8,399.2 354.9,397.8 393.0,397.4 431.2,397.1 469.3,395.8 507.4,395.3 545.6,394.2 583.7,393.1 621.8,392.2 660.0,392.4 698.1,392.9 736.2,393.8 774.3,395.0 812.5,395.9 850.6,396.8 888.7,397.3 926.9,398.3 965.0,399.1"/>
+<polyline fill="none" stroke="#9753a6" stroke-width="2.5" points="88.0,351.7 126.1,352.3 164.3,352.2 202.4,352.0 240.5,352.4 278.7,351.4 316.8,350.9 354.9,349.9 393.0,349.1 431.2,347.8 469.3,346.1 507.4,345.3 545.6,344.7 583.7,344.0 621.8,343.9 660.0,344.9 698.1,345.0 736.2,345.4 774.3,346.5 812.5,346.7 850.6,347.7 888.7,349.1 926.9,350.1 965.0,351.0"/>
+<text x="88.0" y="468" text-anchor="middle" font-family="Arial,sans-serif" font-size="11" fill="#516072">0</text>
+<text x="164.3" y="468" text-anchor="middle" font-family="Arial,sans-serif" font-size="11" fill="#516072">2</text>
+<text x="240.5" y="468" text-anchor="middle" font-family="Arial,sans-serif" font-size="11" fill="#516072">4</text>
+<text x="316.8" y="468" text-anchor="middle" font-family="Arial,sans-serif" font-size="11" fill="#516072">6</text>
+<text x="393.0" y="468" text-anchor="middle" font-family="Arial,sans-serif" font-size="11" fill="#516072">8</text>
+<text x="469.3" y="468" text-anchor="middle" font-family="Arial,sans-serif" font-size="11" fill="#516072">10</text>
+<text x="545.6" y="468" text-anchor="middle" font-family="Arial,sans-serif" font-size="11" fill="#516072">12</text>
+<text x="621.8" y="468" text-anchor="middle" font-family="Arial,sans-serif" font-size="11" fill="#516072">14</text>
+<text x="698.1" y="468" text-anchor="middle" font-family="Arial,sans-serif" font-size="11" fill="#516072">16</text>
+<text x="774.3" y="468" text-anchor="middle" font-family="Arial,sans-serif" font-size="11" fill="#516072">18</text>
+<text x="850.6" y="468" text-anchor="middle" font-family="Arial,sans-serif" font-size="11" fill="#516072">20</text>
+<text x="926.9" y="468" text-anchor="middle" font-family="Arial,sans-serif" font-size="11" fill="#516072">22</text>
+<rect x="90.0" y="522" width="13" height="13" fill="#1261a0"/>
+<text x="109.0" y="534" font-family="Arial,sans-serif" font-size="12" fill="#243247">ambient_backroom</text>
+<rect x="295.0" y="522" width="13" height="13" fill="#e87500"/>
+<text x="314.0" y="534" font-family="Arial,sans-serif" font-size="12" fill="#243247">bakery_display</text>
+<rect x="500.0" y="522" width="13" height="13" fill="#16856b"/>
+<text x="519.0" y="534" font-family="Arial,sans-serif" font-size="12" fill="#243247">dairy_chiller</text>
+<rect x="705.0" y="522" width="13" height="13" fill="#9753a6"/>
+<text x="724.0" y="534" font-family="Arial,sans-serif" font-size="12" fill="#243247">produce_cooler</text>
+</svg>

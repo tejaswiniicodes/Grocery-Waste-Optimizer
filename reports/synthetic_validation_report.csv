@@ -1,0 +1,30 @@
+check,status,issue_count,severity,details
+product primary keys,pass,0,error,duplicate sku_id values
+store primary keys,pass,0,error,duplicate store_id values
+lot primary keys,pass,0,error,duplicate lot_id values
+POS event IDs,pass,0,error,duplicate event_id values
+lot event IDs,pass,0,error,duplicate event_id values
+waste event IDs,pass,0,error,duplicate event_id values
+sensor event IDs,pass,0,error,duplicate event_id values
+foreign key consistency,pass,0,error,"Store, SKU and lot references resolve."
+sales allocation foreign keys,pass,0,error,"Every allocation references a valid store, SKU and lot."
+lot quantity and receipt-expiry validity,pass,0,error,Receipts are positive and expiry follows receipt.
+"catalog price, cost and shelf-life validity",pass,0,error,"Catalog prices, costs and shelf lives are positive; modeled unit costs remain below list price."
+weather range validity,pass,0,error,Rain is nonnegative and humidity is between 0 and 100 percent.
+"POS quantity, price and revenue",pass,0,error,POS quantities and prices are positive; revenue equals quantity × price.
+markdown fraction validity,pass,0,error,"Markdown fractions are in [0, 1]."
+POS price matches historical markdown,pass,0,error,Every sale uses its store/SKU/day opening markdown price.
+POS-to-lot allocation reconciliation,pass,0,error,Each POS line equals its allocated lot quantities.
+latent demand and lost-demand arithmetic,pass,0,error,Latent demand is at least sales and lost demand equals demand minus sales.
+physical inventory event replay and conservation,pass,0,error,"Receipt, sale, waste, expiry, quarantine and disposal replay to nonnegative physical stock."
+per-lot inventory conservation,pass,0,error,Initial receipt equals sales + physical waste/disposal + closing inventory.
+FEFO sale allocation,pass,0,error,Each sale consumes the earliest-expiry eligible lot first.
+"sale receipt, expiry and quarantine eligibility",pass,0,error,No sale occurs before receipt or at/after expiry; replay excludes quarantined stock.
+"sensor intervals, timezone and expected volume",pass,0,error,Expected 25920 unique hourly readings in Asia/Kolkata with one-hour steps.
+footfall count validity,pass,0,error,"Footfall is a nonnegative integer, with closed hours represented by zero."
+zero footfall outside operating hours,pass,0,error,Configured opening and closing hours are treated as local time.
+synthetic provenance labels,pass,0,error,Every generated record is marked origin=synthetic.
+inference feature label separation,pass,0,error,Lot leakage columns=[]; demand leakage columns=[].
+chronological split and lot target boundary,pass,0,error,"No lot target window crosses its train, validation or test boundary."
+scenario outcome variation,pass,0,warning,"markdown_levels=7, demand_values=17; no outcome is forced to meet an accuracy target."
+"nonzero demand, stockout and spoilage support",pass,0,warning,"nonzero_demand_rows=58463, stockout_intervals=3526, pre_expiry_spoilage_events=617; review counts before model use."

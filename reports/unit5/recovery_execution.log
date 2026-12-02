@@ -1,0 +1,61 @@
+TRAIN {'train': 5580, 'validation': 1080, 'test': 1170}
+TRAINED {'status': 'complete', 'model_path': 'outputs/models/unit5/demand_spoilage_model.pt', 'preprocessor_path': 'outputs/models/unit5/feature_preprocessor.joblib', 'config_path': 'outputs/models/unit5/model_config.json', 'feature_count_after_preprocessing': 55, 'rows': {'train': 5580, 'validation': 1080, 'test': 1170}, 'spoilage_unit_counts_train': {'positive_units': 395, 'negative_units': 90048}, 'epochs_completed': 8, 'best_epoch': 7, 'best_validation_combined_loss': 0.4108256267176734}
+METRICS {"status": "complete", "model": "CPU multi-head PyTorch neural network", "architecture": "Linear(n,64) -> ReLU -> Linear(64,32) -> ReLU -> demand Linear(32,1)+Softplus and spoilage Linear(32,1) logits", "target_windows_hours": {"demand": 24, "spoilage": 24}, "rows": {"train": 5580, "validation": 1080, "test": 1170}, "spoilage_class_counts": {"train": {"rows": 5580, "event_positive_store_sku_days": 378, "event_negative_store_sku_days": 5202, "spoilage_positive_units": 395, "spoilage_negative_units": 90048}, "validation": {"rows": 1080, "event_positive_store_sku_days": 67, "event_negative_store_sku_days": 1013, "spoilage_positive_units": 69, "spoilage_negative_units": 17437}, "test": {"rows": 1170, "event_positive_store_sku_days": 69, "event_negative_store_sku_days": 1101, "spoilage_positive_units": 77, "spoilage_negative_units": 19071}}, "demand": {"target": "daily latent units over following 24-hour window (14 configured open hours)", "model_test": {"mae": 2.9824604904549754, "rmse": 3.8972584375620047, "r2": 0.8193987779723487}, "per_sku_training_mean_baseline_test": {"mae": 3.6360169102104587, "rmse": 5.1310604638375406, "r2": 0.686947960577678}}, "spoilage": {"target": "per-unit risk from spoilage units / saleable opening units, excluding expired and quarantined disposal", "event_probability_conversion": "1 - (1 - per_unit_risk) ** saleable_opening_units, assuming independent units", "event_level_model_test": {"threshold": 0.9299999999999999, "positive_count": 69, "negative_count": 1101, "precision": 0.11731843575418995, "recall": 0.30434782608695654, "f1": 0.1693548387096774, "confusion_matrix_tn_fp_fn_tp": [[943, 158], [48, 21]], "average_precision": 0.0968560442523547, "roc_auc": 0.6696020745304007}, "event_level_training_per_sku_baseline_test": {"threshold": 0.09999999999999999, "positive_count": 69, "negative_count": 1101, "precision": 0.09313725490196079, "recall": 0.2753623188405797, "f1": 0.1391941391941392, "confusion_matrix_tn_fp_fn_tp": [[916, 185], [50, 19]], "average_precision": 0.09691217313774649, "roc_auc": 0.6618554936882148}, "per_unit_model_test": {"threshold": 0.19999999999999996, "positive_unit_count": 77, "negative_unit_count": 19071, "precision": 0.0, "recall": 0.0, "f1": 0.0, "confusion_matrix_tn_fp_fn_tp": [[18961, 110], [77, 0]], "average_precision": 0.0051513105660071605, "roc_auc": 0.5810287190655288}, "per_unit_training_prevalence_baseline_test": {"threshold": 0.95, "positive_unit_count": 77, "negative_unit_count": 19071, "precision": 0.0, "recall": 0.0, "f1": 0.0, "confusion_matrix_tn_fp_fn_tp": [[19071, 0], [77, 0]], "average_precision": 0.004914944327055474, "roc_auc": 0.5523637916275953}, "event_threshold": 0.9299999999999999, "per_unit_threshold": 0.19999999999999996, "threshold_selection": "maximize validation F1 over thresholds 0.05..0.95; test not used"}, "validation_demand_metrics": {"mae": 3.021267142119231, "rmse": 4.30082223066246, "r2": 0.8214295027737621}, "limitations": ["All data and targets are synthetic scenario outputs.", "Per-unit risk is not calibrated or validated as a food-safety probability.", "The daily model is evaluated at store/SKU/day grain and is not directly comparable to the Unit II hourly model."], "figures": ["outputs/figures/unit5/training_validation_loss.png", "outputs/figures/unit5/actual_vs_predicted_demand.png", "outputs/figures/unit5/spoilage_confusion_matrix.png", "outputs/figures/unit5/spoilage_precision_recall.png"]}
+RELOAD PASS 1.7831800449999946
+
+Original focused integration test:
+F                                                                        [100%]
+=================================== FAILURES ===================================
+_____________ test_training_history_saved_state_reload_and_metrics _____________
+
+tmp_path = PosixPath('/tmp/pytest-of-root/pytest-0/test_training_history_saved_st0')
+
+    def test_training_history_saved_state_reload_and_metrics(tmp_path):
+        torch = _torch_or_skip()
+    
+        from grocery_optimizer.deep_learning.dataset import DatasetPartitions
+        from grocery_optimizer.deep_learning.evaluation import evaluate_saved_model
+        from grocery_optimizer.deep_learning.model import DemandSpoilageNetwork
+        from grocery_optimizer.deep_learning.training import train_multitask
+    
+        rows = []
+        base_date = {"train": "2026-01-01", "validation": "2026-02-01", "test": "2026-03-01"}
+        for split, n in (("train", 20), ("validation", 8), ("test", 8)):
+            for index in range(n):
+                rows.append({
+                    "x": float(index), "category": "A" if index % 2 else "B",
+                    "store_id": "S1", "sku_id": f"SKU{index % 2}",
+                    "decision_ts": pd.Timestamp(base_date[split], tz="Asia/Kolkata") + pd.Timedelta(days=index),
+                    "split": split, "demand_target": float(index % 5), "spoilage_target": int(index % 4 == 0),
+                    "spoilage_units_target": int(index % 4 == 0), "spoilage_exposure_units": 10,
+                    "spoilage_rate_target": float(int(index % 4 == 0) / 10),
+                })
+        frame = pd.DataFrame(rows)
+        partitions = DatasetPartitions(
+            frame=frame, feature_columns=["x", "category"], numeric_features=["x"],
+            categorical_features=["category"], audit={"target_definitions": {"demand_target": "d", "spoilage_target": "s"}},
+        )
+        assert partitions.split("train").decision_ts.max() < partitions.split("validation").decision_ts.min()
+        assert partitions.split("validation").decision_ts.max() < partitions.split("test").decision_ts.min()
+        (tmp_path / "data" / "processed" / "unit5").mkdir(parents=True)
+        result = train_multitask(partitions, tmp_path, epochs=5, batch_size=8, seed=7)
+        assert result["epochs_completed"] >= 1
+        history = pd.read_csv(tmp_path / "reports" / "unit5" / "training_history.csv")
+        assert np.isfinite(history[["train_loss", "validation_loss"]].to_numpy()).all()
+        state = torch.load(tmp_path / "outputs" / "models" / "unit5" / "demand_spoilage_model.pt", map_location="cpu", weights_only=True)
+        model = DemandSpoilageNetwork(1 + 2)  # one numeric plus training-fitted categories
+        model.load_state_dict(state)
+        metrics = evaluate_saved_model(tmp_path, partitions)
+        assert metrics["rows"] == {"train": 20, "validation": 8, "test": 8}
+>       assert 0 <= metrics["spoilage"]["model_test"]["recall"] <= 1
+                    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+E       KeyError: 'model_test'
+
+/tmp/unit5_checks/test_original.py:203: KeyError
+=========================== short test summary info ============================
+FAILED ../../../tmp/unit5_checks/test_original.py::test_training_history_saved_state_reload_and_metrics - KeyError: 'model_test'
+1 failed in 3.65s
+
+Corrected focused tests:
+..                                                                       [100%]
+2 passed in 3.26s

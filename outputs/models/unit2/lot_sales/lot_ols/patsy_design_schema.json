@@ -1,0 +1,92 @@
+{
+  "formula": "allocated_sales_target ~ markdown_fraction * remaining_hours + C(category) + C(day_of_week) + C(store_id) + footfall_lag + lag_sales_1d",
+  "target_column": "allocated_sales_target",
+  "numeric_medians": {
+    "markdown_fraction": 0.0,
+    "remaining_hours": 117.0,
+    "day_of_week": 3.0,
+    "footfall_lag": 663.0,
+    "lag_sales_1d": 9.0
+  },
+  "category_modes": {
+    "category": "Vegetables",
+    "store_id": "S003",
+    "sku_id": "FRU006"
+  },
+  "category_levels": {
+    "category": [
+      "Bakery",
+      "Dairy",
+      "Fruits",
+      "Vegetables"
+    ],
+    "store_id": [
+      "S001",
+      "S002",
+      "S003"
+    ],
+    "sku_id": [
+      "BAK001",
+      "BAK002",
+      "BAK003",
+      "BAK004",
+      "BAK005",
+      "BAK006",
+      "DAI001",
+      "DAI002",
+      "DAI003",
+      "DAI004",
+      "DAI005",
+      "DAI006",
+      "DAI007",
+      "DAI008",
+      "FRU001",
+      "FRU002",
+      "FRU003",
+      "FRU004",
+      "FRU005",
+      "FRU006",
+      "FRU007",
+      "FRU008",
+      "VEG001",
+      "VEG002",
+      "VEG003",
+      "VEG004",
+      "VEG005",
+      "VEG006",
+      "VEG007",
+      "VEG008"
+    ]
+  },
+  "columns": [
+    "Intercept",
+    "C(category)[T.Dairy]",
+    "C(category)[T.Fruits]",
+    "C(category)[T.Vegetables]",
+    "C(day_of_week)[T.1]",
+    "C(day_of_week)[T.2]",
+    "C(day_of_week)[T.3]",
+    "C(day_of_week)[T.4]",
+    "C(day_of_week)[T.5]",
+    "C(day_of_week)[T.6]",
+    "C(store_id)[T.S002]",
+    "C(store_id)[T.S003]",
+    "markdown_fraction",
+    "remaining_hours",
+    "markdown_fraction:remaining_hours",
+    "footfall_lag",
+    "lag_sales_1d"
+  ],
+  "numeric_columns": [
+    "markdown_fraction",
+    "remaining_hours",
+    "day_of_week",
+    "footfall_lag",
+    "lag_sales_1d"
+  ],
+  "categorical_columns": [
+    "category",
+    "store_id",
+    "sku_id"
+  ]
+}

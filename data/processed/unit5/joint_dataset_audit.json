@@ -1,0 +1,67 @@
+{
+  "rows": 7830,
+  "grain": "one store/SKU/08:00 decision per local day",
+  "partition_rows": {
+    "train": 5580,
+    "test": 1170,
+    "validation": 1080
+  },
+  "spoilage_event_positive_counts": {
+    "test": 69,
+    "train": 378,
+    "validation": 67
+  },
+  "spoilage_event_negative_counts": {
+    "test": 1101,
+    "train": 5202,
+    "validation": 1013
+  },
+  "spoilage_exposure_units": {
+    "test": 19148,
+    "train": 90443,
+    "validation": 17506
+  },
+  "spoilage_positive_units": {
+    "test": 77,
+    "train": 395,
+    "validation": 69
+  },
+  "spoilage_zero_exposure_rows": 0,
+  "demand_target_window_hours": 24,
+  "demand_open_hours_per_window": 14,
+  "spoilage_target_window_hours": 24,
+  "demand_label_rows_per_sample": 24,
+  "stock_snapshot_mismatches": 0,
+  "quarantine_snapshot_mismatches": 0,
+  "lot_grain_aggregated_before_demand_join": true,
+  "expiry_and_quarantine_used_as_predictors": false,
+  "expiry_and_quarantine_counts_are_audit_only": true,
+  "feature_names": [
+    "opening_stock_qty",
+    "opening_quarantine_qty",
+    "opening_lot_count",
+    "min_remaining_shelf_life_hours",
+    "max_temperature_exposure_degree_hours",
+    "lag_sales_1h",
+    "lag_sales_24h",
+    "rolling_mean_sales_7d",
+    "markdown_fraction",
+    "lag_footfall_1h",
+    "lag_footfall_24h",
+    "lagged_ambient_temp_c",
+    "lagged_rain_mm",
+    "temp_c",
+    "humidity_pct",
+    "zone_cumulative_exposure_degree_hours",
+    "day_of_week_sin",
+    "day_of_week_cos",
+    "store_id",
+    "sku_id",
+    "category"
+  ],
+  "target_definitions": {
+    "demand_target": "sum of 24 hourly latent-demand labels from 08:00 inclusive to next-day 08:00 exclusive; closed hours are zero",
+    "spoilage_target": "binary event flag derived from positive spoilage units among saleable opening units over the 24-hour Unit I label window",
+    "spoilage_rate_target": "spoilage units divided by saleable opening units; trained as per-unit risk with binomial exposure weighting"
+  }
+}

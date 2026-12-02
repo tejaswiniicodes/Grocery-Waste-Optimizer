@@ -1,0 +1,49 @@
+{
+  "eda_rows": {
+    "synthetic_hourly_train_open": 79380,
+    "freshretailnet_train_all": 120960,
+    "freshretailnet_train_fully_available": 86781
+  },
+  "synthetic_demand_target": {
+    "count": 79380,
+    "mean": 0.8778155706727135,
+    "std": 1.1765177308264096,
+    "median": 1.0,
+    "min": 0,
+    "max": 16,
+    "zero_fraction": 0.48934240362811793
+  },
+  "synthetic_markdown_fraction": {
+    "mean": 0.07675485008818342,
+    "min": 0.0,
+    "max": 0.5,
+    "distinct_values": [
+      0.0,
+      0.1,
+      0.2,
+      0.25,
+      0.3,
+      0.4,
+      0.5
+    ]
+  },
+  "synthetic_remaining_hours": {
+    "missing": 4951,
+    "median": 106.0,
+    "range": [
+      8.0,
+      501.0
+    ]
+  },
+  "synthetic_stockout_target_audit_fraction": 0.02981859410430839,
+  "real_world_train_target": {
+    "normalized_sale_count": 86781,
+    "mean": 0.05098298014542354,
+    "std": 0.13287640634181358,
+    "min": 0.0,
+    "max": 3.9,
+    "out_of_stock_rows_excluded_from_primary_analysis": 34179,
+    "stockout_coverage_percent": 28.256448412698415
+  },
+  "interpretation": "Descriptive associations only. Normalized observed sales are not latent demand; markdown correlations do not identify causal price effects."
+}

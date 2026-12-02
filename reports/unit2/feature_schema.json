@@ -1,0 +1,87 @@
+{
+  "synthetic_hourly": {
+    "target": "demand_target",
+    "grain": [
+      "store_id",
+      "sku_id",
+      "decision_ts"
+    ],
+    "numeric": [
+      "markdown_fraction",
+      "remaining_hours_min",
+      "hour",
+      "day_of_week",
+      "lag_sales_1h",
+      "lag_sales_24h",
+      "rolling_mean_sales_7d",
+      "stock_qty",
+      "quarantined_qty",
+      "lag_footfall_1h",
+      "lag_footfall_24h",
+      "lagged_ambient_temp_c",
+      "lagged_rain_mm"
+    ],
+    "categorical": [
+      "category",
+      "store_id",
+      "sku_id"
+    ]
+  },
+  "real_freshretailnet": {
+    "target": "normalized_hourly_sale",
+    "grain": [
+      "city_id",
+      "store_id",
+      "product_id",
+      "dt",
+      "hour"
+    ],
+    "numeric": [
+      "markdown_fraction",
+      "hour",
+      "day_of_week",
+      "lag_sales_1h",
+      "lag_sales_24h",
+      "rolling_mean_sales_7d",
+      "weather_temp_lag_24h",
+      "weather_rain_lag_24h",
+      "holiday_flag"
+    ],
+    "categorical": [
+      "store_id",
+      "product_id",
+      "first_category_id"
+    ],
+    "stockout_label": "hours_stock_status"
+  },
+  "lot_allocated_sales": {
+    "target": "allocated_sales_target",
+    "grain": [
+      "store_id",
+      "lot_id",
+      "decision_ts"
+    ],
+    "numeric": [
+      "markdown_fraction",
+      "remaining_hours",
+      "day_of_week",
+      "footfall_lag",
+      "lag_sales_1d"
+    ],
+    "categorical": [
+      "category",
+      "store_id",
+      "sku_id"
+    ]
+  },
+  "allowed_markdowns": [
+    0.0,
+    0.1,
+    0.2,
+    0.25,
+    0.3,
+    0.4,
+    0.5
+  ],
+  "development_mode": false
+}

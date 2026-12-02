@@ -1,0 +1,88 @@
+{
+  "status": "complete",
+  "spark_version": "4.3.0",
+  "master": "local[2]",
+  "java_home": "C:\\Program Files\\Microsoft\\jdk-25.0.5.103-hotspot",
+  "session_timezone": "Asia/Kolkata",
+  "provenance": "Phase 2 synthetic data; timestamps parsed as Asia/Kolkata local instants",
+  "input_rows": {
+    "pos": {
+      "rows": 55426,
+      "null_key_rows": 0,
+      "duplicate_identifier_rows": 0
+    },
+    "sensors": {
+      "rows": 25920,
+      "null_key_rows": 0,
+      "duplicate_identifier_rows": 0
+    },
+    "products": {
+      "rows": 30,
+      "null_key_rows": 0,
+      "duplicate_identifier_rows": 0
+    },
+    "lots": {
+      "rows": 8029,
+      "null_key_rows": 0,
+      "duplicate_identifier_rows": 0
+    },
+    "waste_events": {
+      "rows": 621,
+      "null_key_rows": 0,
+      "duplicate_identifier_rows": 0
+    }
+  },
+  "result_rows": {
+    "daily_store_sku_sales": 8078,
+    "daily_store_revenue": 270,
+    "category_sales": 4,
+    "hourly_sensor_summaries": 25920,
+    "hourly_product_temperature": 194400
+  },
+  "pandas_daily_aggregation_agrees": true,
+  "pandas_reference_rows": 8078,
+  "spark_reference_rows": 8078,
+  "rdd": {
+    "result_keys": 90,
+    "rdd_collect_rows": 90,
+    "rdd_sample": [
+      {
+        "store_id": "S001",
+        "sku_id": "BAK001",
+        "quantity": 744
+      },
+      {
+        "store_id": "S001",
+        "sku_id": "BAK003",
+        "quantity": 612
+      },
+      {
+        "store_id": "S001",
+        "sku_id": "DAI006",
+        "quantity": 948
+      },
+      {
+        "store_id": "S002",
+        "sku_id": "BAK001",
+        "quantity": 934
+      },
+      {
+        "store_id": "S002",
+        "sku_id": "DAI006",
+        "quantity": 1221
+      }
+    ],
+    "total_quantity": 95527,
+    "dataframe_rows": 90,
+    "rdd_dataframe_agree": true
+  },
+  "execution_plan": "reports\\unit5\\spark_execution_plan.txt",
+  "execution_plan_sections": {
+    "Parsed Logical Plan": true,
+    "Analyzed Logical Plan": true,
+    "Optimized Logical Plan": true,
+    "Physical Plan": true
+  },
+  "outputs": "data\\processed\\unit5\\spark",
+  "figure": "outputs\\figures\\unit5\\spark_category_sales.png"
+}

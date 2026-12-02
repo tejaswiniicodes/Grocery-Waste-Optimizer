@@ -1,0 +1,86 @@
+datasets:
+  freshretailnet:
+    name: FreshRetailNet-50K
+    source_url: https://huggingface.co/datasets/Dingdong-Inc/FreshRetailNet-50K
+    download_urls:
+      - https://huggingface.co/datasets/Dingdong-Inc/FreshRetailNet-50K/resolve/main/data/train.parquet
+      - https://huggingface.co/datasets/Dingdong-Inc/FreshRetailNet-50K/resolve/main/data/eval.parquet
+    destination: data/raw/freshretailnet
+    method: huggingface_hub
+    license: CC BY 4.0
+    data_origin: real_world
+    source_version: main (resolved commit recorded at download)
+    notes: Preserve train and eval splits. sale_amount and hours_sale are globally normalized; discount is a price ratio.
+
+  grocery_inventory:
+    name: Grocery Inventory and Sales Dataset
+    source_url: https://www.kaggle.com/datasets/salahuddinahmedshuvo/grocery-inventory-and-sales-dataset
+    download_urls: []
+    alternative_url: https://github.com/vanchameghamshreddy-glitch/Grocery-Inventory-and-Sales-Dataset/blob/main/Grocery_Inventory_and_Sales_Dataset.csv
+    destination: data/raw/grocery_inventory
+    method: kagglehub
+    license: Not confirmed; check Kaggle dataset terms
+    data_origin: unverified_provenance
+    source_version: Kaggle version (recorded by KaggleHub when available)
+    notes: Reference inventory dataset only. GitHub preview fallback is explicitly unverified and must not be presented as the Kaggle release.
+
+  foodkeeper:
+    name: USDA FSIS FoodKeeper Data
+    source_url: https://catalog.data.gov/dataset/fsis-foodkeeper-data
+    download_urls:
+      - https://www.fsis.usda.gov/shared/data/EN/foodkeeper.json
+      - https://www.fsis.usda.gov/shared/data/EN/FoodKeeper-Data.xls
+    destination: data/raw/foodkeeper
+    method: official_http
+    license: CC0 1.0 (Data.gov distribution metadata)
+    data_origin: reference
+    source_version: FoodKeeper data version 128; workbook Version sheet last modified 2018-09-06
+    notes: General quality and storage guidance; not batch expiry dates or guaranteed food-safety limits.
+
+  cold_chain:
+    name: Temperature Profiling of Open- and Closed-Doored Produce Cases in Retail Grocery Stores
+    source_url: https://data.mendeley.com/datasets/vdt2n9sygc/1
+    download_urls:
+      - https://data.mendeley.com/public-api/zip/vdt2n9sygc/download/1
+    destination: data/raw/cold_chain
+    method: mendeley_public_api
+    license: CC BY 4.0
+    data_origin: real_world_measurements
+    source_version: Mendeley Data version 1, DOI 10.17632/vdt2n9sygc.1
+    notes: Temperature observations are not spoilage labels.
+
+  kaufland:
+    name: Kaufland Datathon 2020 Retail Supply Chain
+    source_url: https://www.datasciencesociety.net/kaufland-case-2020/
+    download_urls:
+      - https://datacases.s3.us-east-2.amazonaws.com/datathon-2020/kaufland/datathon_masterdata.csv
+      - https://datacases.s3.us-east-2.amazonaws.com/datathon-2020/kaufland/datathon_sales.csv
+    destination: data/raw/kaufland
+    method: official_case_resource_http
+    license: Not stated on the case page; verify reuse/redistribution terms
+    data_origin: real_world_provided_for_case
+    source_version: Datathon 2020 public case resources
+    notes: The hosting page attributes these case resources to Kaufland; schemas and delimiter conventions must be inspected.
+
+  fao_food_waste:
+    name: FAO Food Loss and Waste Database
+    source_url: https://www.fao.org/platform-food-loss-waste/flw-data/en
+    download_urls: []
+    interactive_app_url: https://foodandagricultureorganization.shinyapps.io/FoodLoss/
+    destination: data/raw/fao_food_waste
+    method: fao_interactive_export
+    license: No single license stated; underlying studies and sources vary
+    data_origin: aggregated_reference
+    source_version: Interactive FAO export dated 2026-12-01; years 1965-2026; all groups selected
+    notes: Exported through FAO's official Shiny app on 2026-12-01 with years 1965-2026 and all groups selected. FAO warns broad grouping may bias statistics; this aggregate reference has no store-level or lot-expiry labels.
+
+  m5_forecasting:
+    name: M5 Forecasting - Accuracy
+    source_url: https://www.kaggle.com/competitions/m5-forecasting-accuracy/data
+    download_urls: []
+    destination: data/raw/m5_forecasting
+    method: kaggle_competition_cli
+    license: Kaggle competition terms; acceptance/authentication may be required
+    data_origin: real_world_benchmark
+    source_version: Kaggle competition archive version
+    notes: Keep raw archive, extract files safely, and do not redistribute without confirming competition terms.

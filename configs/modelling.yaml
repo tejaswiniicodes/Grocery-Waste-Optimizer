@@ -1,0 +1,51 @@
+random_seed: 42
+model_version: unit2-v1.0
+
+synthetic_hourly:
+  target: demand_target
+  grain: [store_id, sku_id, decision_ts]
+  horizon_hours: 1
+  train_open_hours_only: true
+  open_hour_range_inclusive: [8, 21]
+  allowed_markdowns: [0.0, 0.1, 0.2, 0.25, 0.3, 0.4, 0.5]
+  formula: >-
+    demand_target ~ markdown_fraction * remaining_hours_model + C(category) +
+    C(day_of_week) + C(hour) + C(store_id) + lag_sales_1h +
+    lag_sales_24h + rolling_mean_sales_7d + stock_qty + quarantined_qty +
+    lag_footfall_1h + lag_footfall_24h + lagged_ambient_temp_c + lagged_rain_mm
+
+real_freshretailnet:
+  target: normalized_hourly_sale
+  grain: [city_id, store_id, product_id, dt, hour]
+  primary_target_availability_status: 0
+  censored_status: 1
+  rolling_evaluation: one_step_ahead_with_prior_observed_sales
+  formula: >-
+    normalized_hourly_sale ~ markdown_fraction * C(hour) +
+    C(day_of_week) + C(store_id) + C(product_id) +
+    lag_sales_1h + lag_sales_24h + rolling_mean_sales_7d +
+    weather_temp_lag_24h + weather_rain_lag_24h + holiday_flag
+  note: normalized sales are continuous and are not converted to unit counts
+
+lot_allocated_sales:
+  target: allocated_sales_target
+  source_label: lot_labels.demand_target
+  grain: [store_id, lot_id, decision_ts]
+  horizon_hours: 24
+  target_note: FEFO-allocated POS sales for this lot, not SKU latent demand
+  formula: >-
+    allocated_sales_target ~ markdown_fraction * remaining_hours + C(category) +
+    C(day_of_week) + C(store_id) + footfall_lag + lag_sales_1d
+
+splits:
+  synthetic_source: reports/data_split_report.json
+  freshretailnet_train_dates: [63, 13, 14]
+  tuning: expanding_date_blocks_inside_training_partition
+  selection: validation_operational_mae_then_rmse
+  test_access: after_final_model_selection_only
+
+preprocessing:
+  numeric_imputation: training_partition_median
+  ridge_numeric_scaling: standard
+  one_hot_unknown_categories: ignore
+  histogram_unknown_categories: ordinal_unknown_minus_one_with_native_categorical_splits

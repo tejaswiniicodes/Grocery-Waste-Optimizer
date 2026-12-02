@@ -1,0 +1,42 @@
+                              OLS Regression Results                              
+==================================================================================
+Dep. Variable:     allocated_sales_target   R-squared:                       0.443
+Model:                                OLS   Adj. R-squared:                  0.442
+Method:                     Least Squares   F-statistic:                     146.8
+Date:                    Wed, 02 Dec 2026   Prob (F-statistic):               0.00
+Time:                            18:25:11   Log-Likelihood:                -30392.
+No. Observations:                   10302   AIC:                         6.082e+04
+Df Residuals:                       10285   BIC:                         6.094e+04
+Df Model:                              16                                         
+Covariance Type:                      HC3                                         
+=====================================================================================================
+                                        coef    std err          z      P>|z|      [0.025      0.975]
+-----------------------------------------------------------------------------------------------------
+Intercept                             5.7842      0.528     10.962      0.000       4.750       6.818
+C(category)[T.Dairy]                  0.0076      0.107      0.072      0.943      -0.202       0.217
+C(category)[T.Fruits]                 0.1313      0.119      1.107      0.268      -0.101       0.364
+C(category)[T.Vegetables]            -0.0371      0.138     -0.269      0.788      -0.308       0.233
+C(day_of_week)[T.1]                  -1.4665      0.216     -6.796      0.000      -1.889      -1.044
+C(day_of_week)[T.2]                  -1.4028      0.213     -6.578      0.000      -1.821      -0.985
+C(day_of_week)[T.3]                  -1.5020      0.217     -6.912      0.000      -1.928      -1.076
+C(day_of_week)[T.4]                  -1.6653      0.228     -7.308      0.000      -2.112      -1.219
+C(day_of_week)[T.5]                  -0.8970      0.218     -4.122      0.000      -1.324      -0.471
+C(day_of_week)[T.6]                   0.2208      0.183      1.204      0.229      -0.139       0.580
+C(store_id)[T.S002]                   2.2200      0.223      9.950      0.000       1.783       2.657
+C(store_id)[T.S003]                   4.8504      0.452     10.731      0.000       3.964       5.736
+markdown_fraction                    -0.4184      0.835     -0.501      0.616      -2.055       1.218
+remaining_hours                      -0.0019      0.001     -2.633      0.008      -0.003      -0.000
+markdown_fraction:remaining_hours     0.0646      0.008      7.857      0.000       0.049       0.081
+footfall_lag                         -0.0095      0.001    -10.811      0.000      -0.011      -0.008
+lag_sales_1d                          0.5097      0.013     38.004      0.000       0.483       0.536
+==============================================================================
+Omnibus:                     1493.094   Durbin-Watson:                   2.506
+Prob(Omnibus):                  0.000   Jarque-Bera (JB):            11296.723
+Skew:                           0.475   Prob(JB):                         0.00
+Kurtosis:                       8.041   Cond. No.                     1.12e+04
+==============================================================================
+
+Notes:
+[1] Standard Errors are heteroscedasticity robust (HC3)
+[2] The condition number is large, 1.12e+04. This might indicate that there are
+strong multicollinearity or other numerical problems.

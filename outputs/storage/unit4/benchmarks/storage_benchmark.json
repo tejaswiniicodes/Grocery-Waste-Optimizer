@@ -1,0 +1,100 @@
+{
+  "logical_data": "Numeric inventory/sales daily summary fields; identical column values for each available format",
+  "rows": 1120,
+  "columns": [
+    "seed",
+    "received_units",
+    "latent_demand_units",
+    "sold_units",
+    "lost_demand_units",
+    "revenue_inr",
+    "acquisition_cost_inr",
+    "cogs_sold_inr",
+    "wasted_acquisition_cost_inr",
+    "disposal_expense_inr",
+    "closing_inventory_value_inr",
+    "net_contribution_inr",
+    "closing_physical_units",
+    "closing_saleable_units",
+    "closing_quarantined_units",
+    "stockout_hours",
+    "expired_units",
+    "temperature_related_waste_units",
+    "other_spoilage_units",
+    "quarantine_disposal_units",
+    "physical_waste_units",
+    "average_remaining_shelf_life_hours",
+    "markdown_fraction",
+    "selling_price_inr"
+  ],
+  "repeats": 5,
+  "partial_rows": 128,
+  "compression": {
+    "CSV": "none",
+    "Parquet": "snappy",
+    "HDF5": "gzip level 1",
+    "memmap": "none"
+  },
+  "results": [
+    {
+      "format": "CSV",
+      "status": "ok",
+      "shape": [
+        1120,
+        24
+      ],
+      "file_size_bytes": 97023,
+      "write_median_seconds": 0.007876500021666288,
+      "full_read_median_seconds": 0.0024129000958055258,
+      "partial_read_median_seconds": 0.0014545999001711607,
+      "partial_rows_or_values": 128,
+      "integrity_ok": true,
+      "memory_measurement": "not measured: platform-independent peak RSS was not available"
+    },
+    {
+      "format": "Parquet (snappy)",
+      "status": "ok",
+      "shape": [
+        1120,
+        24
+      ],
+      "file_size_bytes": 33985,
+      "write_median_seconds": 0.003974999999627471,
+      "full_read_median_seconds": 0.0027097000274807215,
+      "partial_read_median_seconds": 0.0018984999042004347,
+      "partial_rows_or_values": 128,
+      "integrity_ok": true,
+      "memory_measurement": "not measured: platform-independent peak RSS was not available"
+    },
+    {
+      "format": "NumPy memmap (uncompressed)",
+      "status": "ok",
+      "shape": [
+        1120,
+        24
+      ],
+      "file_size_bytes": 215040,
+      "write_median_seconds": 0.0013665000442415476,
+      "full_read_median_seconds": 0.0007633999921381474,
+      "partial_read_median_seconds": 0.0006615999154746532,
+      "partial_rows_or_values": 128,
+      "integrity_ok": true,
+      "memory_measurement": "not measured: platform-independent peak RSS was not available"
+    },
+    {
+      "format": "HDF5 (gzip level 1)",
+      "status": "ok",
+      "shape": [
+        1120,
+        24
+      ],
+      "file_size_bytes": 53104,
+      "write_median_seconds": 0.0031184998806566,
+      "full_read_median_seconds": 0.001527699874714017,
+      "partial_read_median_seconds": 0.001060799928382039,
+      "partial_rows_or_values": 128,
+      "integrity_ok": true,
+      "memory_measurement": "not measured: platform-independent peak RSS was not available"
+    }
+  ]
+}

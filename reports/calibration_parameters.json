@@ -1,0 +1,564 @@
+{
+  "provenance_rule": "Synthetic records remain synthetic even where a narrow reference informs a parameter.",
+  "parameters": [
+    {
+      "parameter": "relative_hourly_demand_profile",
+      "value": {
+        "8": 0.10012464380693015,
+        "9": 0.11099609968063803,
+        "10": 0.10240129109754674,
+        "11": 0.07609047775597332,
+        "12": 0.05997393255339424,
+        "13": 0.05685466382783275,
+        "14": 0.06721747368860184,
+        "15": 0.08823026301266196,
+        "16": 0.09833200550725177,
+        "17": 0.07781763190601283,
+        "18": 0.05498565005487238,
+        "19": 0.04669896579221689,
+        "20": 0.036399411772105615,
+        "21": 0.023877489543961593
+      },
+      "source_dataset": "FreshRetailNet-50K training split only",
+      "source_column": "hours_sale and hours_stock_status",
+      "extraction_method": "For each training row, normalize hours_sale over configured open hours that have hours_stock_status == 0; average relative shares by hour over in-stock observations; renormalize over project open hours. No values from eval.parquet are read.",
+      "empirically_derived": true,
+      "limitations": [
+        "Source amounts are normalized and are used only for relative time-of-day shape.",
+        "Stockout hours (status 1) are censored and excluded.",
+        "The estimated profile is not a unit-demand, price-elasticity, or causal estimate.",
+        "The dataset and synthetic scenario have no matching store or product identifiers."
+      ],
+      "details": {
+        "status": "empirical_relative_profile",
+        "source_dataset": "FreshRetailNet-50K training split only",
+        "source_file": "data\\raw\\freshretailnet\\data\\train.parquet",
+        "source_url": "https://huggingface.co/datasets/Dingdong-Inc/FreshRetailNet-50K",
+        "source_column": "hours_sale and hours_stock_status",
+        "method": "For each training row, normalize hours_sale over configured open hours that have hours_stock_status == 0; average relative shares by hour over in-stock observations; renormalize over project open hours. No values from eval.parquet are read.",
+        "rows_processed": 4500000,
+        "rows_with_positive_in_stock_sales": 4203504,
+        "in_stock_observations_by_hour": {
+          "8": 4245604,
+          "9": 4178628,
+          "10": 4076797,
+          "11": 3948454,
+          "12": 3834706,
+          "13": 3752197,
+          "14": 3690938,
+          "15": 3602375,
+          "16": 3420569,
+          "17": 3179665,
+          "18": 2988837,
+          "19": 2862189,
+          "20": 2756368,
+          "21": 2655479
+        },
+        "sha256": "6706832db892bbae4969c19d87e07975d2543d2ba7d7d4756360654785de5a3d",
+        "limitations": [
+          "Source amounts are normalized and are used only for relative time-of-day shape.",
+          "Stockout hours (status 1) are censored and excluded.",
+          "The estimated profile is not a unit-demand, price-elasticity, or causal estimate.",
+          "The dataset and synthetic scenario have no matching store or product identifiers."
+        ]
+      }
+    },
+    {
+      "parameter": "product_shelf_life_days",
+      "value": "product-specific catalog values",
+      "source_dataset": "USDA FoodKeeper where valid; otherwise scenario template",
+      "source_column": "Product name and numeric Pantry/Refrigerate duration fields",
+      "extraction_method": "Median of valid numeric interval midpoints; days/weeks/months/years converted explicitly; text metrics excluded.",
+      "empirically_derived": false,
+      "limitations": "FoodKeeper is consumer guidance; all resulting catalog and lot records remain synthetic.",
+      "products": [
+        {
+          "sku_id": "DAI001",
+          "product_name": "Milk",
+          "shelf_life_days_used": 3,
+          "source": "simulation assumption",
+          "foodkeeper_reference": null,
+          "assumption_template_days": 3,
+          "note": "A consumer guidance reference informs the synthetic value only; each simulated lot gets a new expiry timestamp."
+        },
+        {
+          "sku_id": "DAI002",
+          "product_name": "Curd",
+          "shelf_life_days_used": 4,
+          "source": "simulation assumption",
+          "foodkeeper_reference": null,
+          "assumption_template_days": 4,
+          "note": "A consumer guidance reference informs the synthetic value only; each simulated lot gets a new expiry timestamp."
+        },
+        {
+          "sku_id": "DAI003",
+          "product_name": "Paneer",
+          "shelf_life_days_used": 3,
+          "source": "simulation assumption",
+          "foodkeeper_reference": null,
+          "assumption_template_days": 3,
+          "note": "A consumer guidance reference informs the synthetic value only; each simulated lot gets a new expiry timestamp."
+        },
+        {
+          "sku_id": "DAI004",
+          "product_name": "Yogurt",
+          "shelf_life_days_used": 7,
+          "source": "simulation assumption",
+          "foodkeeper_reference": null,
+          "assumption_template_days": 7,
+          "note": "A consumer guidance reference informs the synthetic value only; each simulated lot gets a new expiry timestamp."
+        },
+        {
+          "sku_id": "DAI005",
+          "product_name": "Cream",
+          "shelf_life_days_used": 5,
+          "source": "simulation assumption",
+          "foodkeeper_reference": null,
+          "assumption_template_days": 5,
+          "note": "A consumer guidance reference informs the synthetic value only; each simulated lot gets a new expiry timestamp."
+        },
+        {
+          "sku_id": "DAI006",
+          "product_name": "Buttermilk",
+          "shelf_life_days_used": 4,
+          "source": "simulation assumption",
+          "foodkeeper_reference": null,
+          "assumption_template_days": 4,
+          "note": "A consumer guidance reference informs the synthetic value only; each simulated lot gets a new expiry timestamp."
+        },
+        {
+          "sku_id": "DAI007",
+          "product_name": "Cheese",
+          "shelf_life_days_used": 10,
+          "source": "simulation assumption",
+          "foodkeeper_reference": null,
+          "assumption_template_days": 10,
+          "note": "A consumer guidance reference informs the synthetic value only; each simulated lot gets a new expiry timestamp."
+        },
+        {
+          "sku_id": "DAI008",
+          "product_name": "Lassi",
+          "shelf_life_days_used": 4,
+          "source": "simulation assumption",
+          "foodkeeper_reference": null,
+          "assumption_template_days": 4,
+          "note": "A consumer guidance reference informs the synthetic value only; each simulated lot gets a new expiry timestamp."
+        },
+        {
+          "sku_id": "BAK001",
+          "product_name": "White bread loaf",
+          "shelf_life_days_used": 4,
+          "source": "USDA FoodKeeper",
+          "foodkeeper_reference": {
+            "days": 4.0,
+            "source_name": "Bread",
+            "condition": "pantry",
+            "metric_values": [
+              "days"
+            ],
+            "valid_rows": 1,
+            "source_intervals_days": [
+              [
+                3.0,
+                5.0
+              ]
+            ],
+            "extraction_method": "Median of numeric interval midpoints after explicit unit conversion.",
+            "limitations": "General consumer guidance; not a lot expiry date or food-safety guarantee."
+          },
+          "assumption_template_days": 4,
+          "note": "A consumer guidance reference informs the synthetic value only; each simulated lot gets a new expiry timestamp."
+        },
+        {
+          "sku_id": "BAK002",
+          "product_name": "Brown bread loaf",
+          "shelf_life_days_used": 4,
+          "source": "USDA FoodKeeper",
+          "foodkeeper_reference": {
+            "days": 4.0,
+            "source_name": "Whole wheat bread",
+            "condition": "pantry",
+            "metric_values": [
+              "days"
+            ],
+            "valid_rows": 2,
+            "source_intervals_days": [
+              [
+                3.0,
+                5.0
+              ],
+              [
+                3.0,
+                5.0
+              ]
+            ],
+            "extraction_method": "Median of numeric interval midpoints after explicit unit conversion.",
+            "limitations": "General consumer guidance; not a lot expiry date or food-safety guarantee."
+          },
+          "assumption_template_days": 5,
+          "note": "A consumer guidance reference informs the synthetic value only; each simulated lot gets a new expiry timestamp."
+        },
+        {
+          "sku_id": "BAK003",
+          "product_name": "Buns",
+          "shelf_life_days_used": 3,
+          "source": "simulation assumption",
+          "foodkeeper_reference": null,
+          "assumption_template_days": 3,
+          "note": "A consumer guidance reference informs the synthetic value only; each simulated lot gets a new expiry timestamp."
+        },
+        {
+          "sku_id": "BAK004",
+          "product_name": "Pav",
+          "shelf_life_days_used": 3,
+          "source": "simulation assumption",
+          "foodkeeper_reference": null,
+          "assumption_template_days": 3,
+          "note": "A consumer guidance reference informs the synthetic value only; each simulated lot gets a new expiry timestamp."
+        },
+        {
+          "sku_id": "BAK005",
+          "product_name": "Muffin",
+          "shelf_life_days_used": 5,
+          "source": "USDA FoodKeeper",
+          "foodkeeper_reference": {
+            "days": 5.0,
+            "source_name": "Muffin",
+            "condition": "pantry",
+            "metric_values": [
+              "days",
+              "months"
+            ],
+            "valid_rows": 3,
+            "source_intervals_days": [
+              [
+                3.0,
+                7.0
+              ],
+              [
+                3.0,
+                7.0
+              ],
+              [
+                273.9375,
+                273.9375
+              ]
+            ],
+            "extraction_method": "Median of numeric interval midpoints after explicit unit conversion.",
+            "limitations": "General consumer guidance; not a lot expiry date or food-safety guarantee."
+          },
+          "assumption_template_days": 5,
+          "note": "A consumer guidance reference informs the synthetic value only; each simulated lot gets a new expiry timestamp."
+        },
+        {
+          "sku_id": "BAK006",
+          "product_name": "Cake slice",
+          "shelf_life_days_used": 3,
+          "source": "simulation assumption",
+          "foodkeeper_reference": null,
+          "assumption_template_days": 3,
+          "note": "A consumer guidance reference informs the synthetic value only; each simulated lot gets a new expiry timestamp."
+        },
+        {
+          "sku_id": "FRU001",
+          "product_name": "Banana",
+          "shelf_life_days_used": 3,
+          "source": "USDA FoodKeeper",
+          "foodkeeper_reference": {
+            "days": 3.0,
+            "source_name": "Bananas",
+            "condition": "refrigerated",
+            "metric_values": [
+              "days"
+            ],
+            "valid_rows": 1,
+            "source_intervals_days": [
+              [
+                3.0,
+                3.0
+              ]
+            ],
+            "extraction_method": "Median of numeric interval midpoints after explicit unit conversion.",
+            "limitations": "General consumer guidance; not a lot expiry date or food-safety guarantee."
+          },
+          "assumption_template_days": 4,
+          "note": "A consumer guidance reference informs the synthetic value only; each simulated lot gets a new expiry timestamp."
+        },
+        {
+          "sku_id": "FRU002",
+          "product_name": "Apple",
+          "shelf_life_days_used": 10,
+          "source": "simulation assumption",
+          "foodkeeper_reference": null,
+          "assumption_template_days": 10,
+          "note": "A consumer guidance reference informs the synthetic value only; each simulated lot gets a new expiry timestamp."
+        },
+        {
+          "sku_id": "FRU003",
+          "product_name": "Orange",
+          "shelf_life_days_used": 8,
+          "source": "simulation assumption",
+          "foodkeeper_reference": null,
+          "assumption_template_days": 8,
+          "note": "A consumer guidance reference informs the synthetic value only; each simulated lot gets a new expiry timestamp."
+        },
+        {
+          "sku_id": "FRU004",
+          "product_name": "Grapes",
+          "shelf_life_days_used": 5,
+          "source": "simulation assumption",
+          "foodkeeper_reference": null,
+          "assumption_template_days": 5,
+          "note": "A consumer guidance reference informs the synthetic value only; each simulated lot gets a new expiry timestamp."
+        },
+        {
+          "sku_id": "FRU005",
+          "product_name": "Papaya",
+          "shelf_life_days_used": 5,
+          "source": "simulation assumption",
+          "foodkeeper_reference": null,
+          "assumption_template_days": 5,
+          "note": "A consumer guidance reference informs the synthetic value only; each simulated lot gets a new expiry timestamp."
+        },
+        {
+          "sku_id": "FRU006",
+          "product_name": "Watermelon",
+          "shelf_life_days_used": 6,
+          "source": "simulation assumption",
+          "foodkeeper_reference": null,
+          "assumption_template_days": 6,
+          "note": "A consumer guidance reference informs the synthetic value only; each simulated lot gets a new expiry timestamp."
+        },
+        {
+          "sku_id": "FRU007",
+          "product_name": "Strawberries",
+          "shelf_life_days_used": 3,
+          "source": "simulation assumption",
+          "foodkeeper_reference": null,
+          "assumption_template_days": 3,
+          "note": "A consumer guidance reference informs the synthetic value only; each simulated lot gets a new expiry timestamp."
+        },
+        {
+          "sku_id": "FRU008",
+          "product_name": "Pineapple",
+          "shelf_life_days_used": 6,
+          "source": "USDA FoodKeeper",
+          "foodkeeper_reference": {
+            "days": 6.0,
+            "source_name": "Pineapple",
+            "condition": "refrigerated",
+            "metric_values": [
+              "days"
+            ],
+            "valid_rows": 1,
+            "source_intervals_days": [
+              [
+                5.0,
+                7.0
+              ]
+            ],
+            "extraction_method": "Median of numeric interval midpoints after explicit unit conversion.",
+            "limitations": "General consumer guidance; not a lot expiry date or food-safety guarantee."
+          },
+          "assumption_template_days": 6,
+          "note": "A consumer guidance reference informs the synthetic value only; each simulated lot gets a new expiry timestamp."
+        },
+        {
+          "sku_id": "VEG001",
+          "product_name": "Tomato",
+          "shelf_life_days_used": 6,
+          "source": "simulation assumption",
+          "foodkeeper_reference": null,
+          "assumption_template_days": 6,
+          "note": "A consumer guidance reference informs the synthetic value only; each simulated lot gets a new expiry timestamp."
+        },
+        {
+          "sku_id": "VEG002",
+          "product_name": "Potato",
+          "shelf_life_days_used": 18,
+          "source": "simulation assumption",
+          "foodkeeper_reference": null,
+          "assumption_template_days": 18,
+          "note": "A consumer guidance reference informs the synthetic value only; each simulated lot gets a new expiry timestamp."
+        },
+        {
+          "sku_id": "VEG003",
+          "product_name": "Onion",
+          "shelf_life_days_used": 20,
+          "source": "simulation assumption",
+          "foodkeeper_reference": null,
+          "assumption_template_days": 20,
+          "note": "A consumer guidance reference informs the synthetic value only; each simulated lot gets a new expiry timestamp."
+        },
+        {
+          "sku_id": "VEG004",
+          "product_name": "Spinach",
+          "shelf_life_days_used": 3,
+          "source": "simulation assumption",
+          "foodkeeper_reference": null,
+          "assumption_template_days": 3,
+          "note": "A consumer guidance reference informs the synthetic value only; each simulated lot gets a new expiry timestamp."
+        },
+        {
+          "sku_id": "VEG005",
+          "product_name": "Carrot",
+          "shelf_life_days_used": 8,
+          "source": "simulation assumption",
+          "foodkeeper_reference": null,
+          "assumption_template_days": 8,
+          "note": "A consumer guidance reference informs the synthetic value only; each simulated lot gets a new expiry timestamp."
+        },
+        {
+          "sku_id": "VEG006",
+          "product_name": "Cabbage",
+          "shelf_life_days_used": 10,
+          "source": "simulation assumption",
+          "foodkeeper_reference": null,
+          "assumption_template_days": 10,
+          "note": "A consumer guidance reference informs the synthetic value only; each simulated lot gets a new expiry timestamp."
+        },
+        {
+          "sku_id": "VEG007",
+          "product_name": "Cucumber",
+          "shelf_life_days_used": 6,
+          "source": "simulation assumption",
+          "foodkeeper_reference": null,
+          "assumption_template_days": 6,
+          "note": "A consumer guidance reference informs the synthetic value only; each simulated lot gets a new expiry timestamp."
+        },
+        {
+          "sku_id": "VEG008",
+          "product_name": "Capsicum",
+          "shelf_life_days_used": 6,
+          "source": "simulation assumption",
+          "foodkeeper_reference": null,
+          "assumption_template_days": 6,
+          "note": "A consumer guidance reference informs the synthetic value only; each simulated lot gets a new expiry timestamp."
+        }
+      ]
+    },
+    {
+      "parameter": "price_elasticity",
+      "value": 1.25,
+      "source_dataset": null,
+      "source_column": null,
+      "extraction_method": "Configurable demonstration assumption; observed FreshRetailNet discounts are not interpreted causally.",
+      "empirically_derived": false,
+      "limitations": "No causal price response is claimed."
+    },
+    {
+      "parameter": "replenishment, store size and operating hours",
+      "value": {
+        "replenishment": {
+          "review_hour": 5,
+          "target_coverage_days": 1.35,
+          "order_quantity_jitter": [
+            0.82,
+            1.18
+          ],
+          "batch_shelf_life_jitter_days": [
+            -1,
+            1
+          ]
+        },
+        "stores": {
+          "city": "Navanagar (fictional)",
+          "sizes": [
+            "small",
+            "medium",
+            "large"
+          ],
+          "demand_multipliers": [
+            0.78,
+            1.0,
+            1.22
+          ],
+          "footfall_per_open_hour": {
+            "small": 32,
+            "medium": 48,
+            "large": 66
+          }
+        },
+        "operating_hours": {
+          "opening_hour": 8,
+          "closing_hour": 22
+        }
+      },
+      "source_dataset": null,
+      "source_column": null,
+      "extraction_method": "Explicit simulation assumptions in configs/scenario.yaml.",
+      "empirically_derived": false,
+      "limitations": "Fictional store scenario."
+    },
+    {
+      "parameter": "weather, footfall, sensor excursions and spoilage",
+      "value": {
+        "weather": {
+          "annual_mean_temp_c": 27.0,
+          "annual_temp_amplitude_c": 5.0,
+          "rain_probability_per_day": 0.12
+        },
+        "sensors": {
+          "zones": {
+            "dairy_chiller": {
+              "normal_temp_c": 3.5,
+              "temp_limit_c": 5.0,
+              "humidity_pct": 72
+            },
+            "produce_cooler": {
+              "normal_temp_c": 7.0,
+              "temp_limit_c": 10.0,
+              "humidity_pct": 82
+            },
+            "bakery_display": {
+              "normal_temp_c": 22.0,
+              "temp_limit_c": 28.0,
+              "humidity_pct": 56
+            },
+            "ambient_backroom": {
+              "normal_temp_c": 25.0,
+              "temp_limit_c": 30.0,
+              "humidity_pct": 60
+            }
+          },
+          "excursion_start_probability_per_hour": 0.002,
+          "extended_excursion_probability_per_hour": 0.00025,
+          "short_excursion_hours": [
+            2,
+            4
+          ],
+          "extended_excursion_hours": [
+            5,
+            9
+          ],
+          "excursion_delta_temp_c": [
+            4.0,
+            7.0
+          ],
+          "quarantine_exposure_degree_hours": 20.0,
+          "quarantine_hold_hours": 6
+        },
+        "spoilage": {
+          "base_daily_probability": 0.025,
+          "maximum_daily_probability": 0.15,
+          "exposure_scale_degree_hours": 60.0,
+          "disposal_cost_fraction_of_unit_cost": 0.04
+        }
+      },
+      "source_dataset": null,
+      "source_column": null,
+      "extraction_method": "Explicit stochastic demonstration assumptions in configs/scenario.yaml.",
+      "empirically_derived": false,
+      "limitations": "No validated cold-chain or food-science claim."
+    },
+    {
+      "parameter": "Kaufland, Mendeley, Grocery Inventory, FAO and M5",
+      "value": "not used to fit simulator outcome parameters",
+      "source_dataset": "Phase 1 local references",
+      "source_column": null,
+      "extraction_method": "Excluded from synthetic calibration: IDs and grains do not align, units or provenance are limited, or access is blocked.",
+      "empirically_derived": false,
+      "limitations": "M5 remains blocked; FAO is aggregated; Kaufland lacks stock and verified acquisition cost; Mendeley has no timestamped sensor series or verified units."
+    }
+  ]
+}

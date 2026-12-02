@@ -1,0 +1,248 @@
+{
+  "status": "complete",
+  "simulation_runs": 20,
+  "scenario_count": 5,
+  "seed_count": 2,
+  "days": 14,
+  "date_start": "2026-04-01",
+  "store_ids": [
+    "S001"
+  ],
+  "sku_ids": [
+    "DAI001",
+    "BAK001",
+    "FRU001",
+    "VEG001"
+  ],
+  "paired_comparison_rows": 10,
+  "figure_count": 14,
+  "comparison_files": {
+    "paired_by_seed": "C:\\Users\\HP LAPTOP\\Desktop\\Honors_Project_3rd_Sem\\Grocery-Waste-Optimizer\\reports\\unit4\\final\\comparison\\paired_by_seed.csv",
+    "scenario_statistics": "C:\\Users\\HP LAPTOP\\Desktop\\Honors_Project_3rd_Sem\\Grocery-Waste-Optimizer\\reports\\unit4\\final\\comparison\\scenario_statistics.csv",
+    "category_by_seed": "C:\\Users\\HP LAPTOP\\Desktop\\Honors_Project_3rd_Sem\\Grocery-Waste-Optimizer\\reports\\unit4\\final\\comparison\\category_by_seed.csv",
+    "sku_by_seed": "C:\\Users\\HP LAPTOP\\Desktop\\Honors_Project_3rd_Sem\\Grocery-Waste-Optimizer\\reports\\unit4\\final\\comparison\\sku_by_seed.csv"
+  },
+  "storage_status": {
+    "status": "written_and_verified",
+    "path": "C:\\Users\\HP LAPTOP\\Desktop\\Honors_Project_3rd_Sem\\Grocery-Waste-Optimizer\\outputs\\storage\\unit4\\grocery_simulation.h5",
+    "file_size_bytes": 6635540,
+    "schema_version": "unit4-v1",
+    "groups": [
+      "inventory/lots",
+      "inventory/daily",
+      "sensors/readings",
+      "simulation/{scenario}/seed_{seed}/{baseline,optimized}",
+      "products/master",
+      "stores/master",
+      "metadata/provenance_json"
+    ],
+    "checks": [
+      {
+        "dataset": "lots",
+        "roundtrip_ok": true,
+        "shape": [
+          1118
+        ],
+        "dtype": "[('scenario', 'S21'), ('seed', '<i8'), ('policy', 'S9'), ('store_id', 'S4'), ('sku_id', 'S6'), ('lot_id', 'S20'), ('received_at', '<i8'), ('expiry_at', '<i8'), ('initial_qty', '<i8'), ('physical_qty', '<i8'), ('saleable_qty', '<i8'), ('quarantined_qty', '<i8'), ('unit_cost_inr', '<f8'), ('disposal_cost_per_unit_inr', '<f8'), ('batch_shelf_life_days', '<i8'), ('temperature_exposure_degree_hours', '<f8'), ('sold_units', '<i8'), ('wasted_units', '<i8'), ('conservation_difference', '<i8')]",
+        "chunks": [
+          256
+        ],
+        "compression": "gzip",
+        "sample_read_rows": 3
+      },
+      {
+        "dataset": "daily",
+        "roundtrip_ok": true,
+        "shape": [
+          1120
+        ],
+        "dtype": "[('scenario', 'S21'), ('scenario_label', 'S48'), ('seed', '<i8'), ('policy', 'S9'), ('store_id', 'S4'), ('sku_id', 'S6'), ('category', 'S10'), ('date', 'S10'), ('received_units', '<i8'), ('latent_demand_units', '<i8'), ('sold_units', '<i8'), ('lost_demand_units', '<i8'), ('revenue_inr', '<f8'), ('acquisition_cost_inr', '<f8'), ('cogs_sold_inr', '<f8'), ('wasted_acquisition_cost_inr', '<f8'), ('disposal_expense_inr', '<f8'), ('closing_inventory_value_inr', '<f8'), ('net_contribution_inr', '<f8'), ('closing_physical_units', '<i8'), ('closing_saleable_units', '<i8'), ('closing_quarantined_units', '<i8'), ('stockout_hours', '<i8'), ('expired_units', '<i8'), ('temperature_related_waste_units', '<i8'), ('other_spoilage_units', '<i8'), ('quarantine_disposal_units', '<i8'), ('physical_waste_units', '<i8'), ('average_remaining_shelf_life_hours', '<f8'), ('markdown_fraction', '<f8'), ('selling_price_inr', '<f8'), ('decision_status', 'S66')]",
+        "chunks": [
+          256
+        ],
+        "compression": "gzip",
+        "sample_read_rows": 3
+      },
+      {
+        "dataset": "sensor readings",
+        "roundtrip_ok": true,
+        "shape": [
+          13440
+        ],
+        "dtype": "[('event_id', 'S16'), ('event_ts', '<i8'), ('store_id', 'S4'), ('storage_zone', 'S16'), ('temp_c', '<f8'), ('sensor_id', 'S8'), ('humidity_pct', '<f8'), ('event_type', 'S18'), ('origin', 'S9'), ('scenario', 'S21'), ('seed', '<i8')]",
+        "chunks": [
+          256
+        ],
+        "compression": "gzip",
+        "sample_read_rows": 3
+      }
+    ]
+  },
+  "simulation_benchmark_agreement": {
+    "numpy_matches_python": true,
+    "numba_serial_matches_python": true,
+    "numba_parallel_matches_python": true
+  },
+  "integrity_after": {
+    "phase": "Phase 6 Unit IV",
+    "checked_at": "2026-12-02T15:29:42.390946+00:00",
+    "phase1_phase2_manifest_verification": {
+      "verified_rows": {
+        "reports/dataset_manifest.csv": 9,
+        "reports/synthetic_dataset_manifest.csv": 16
+      },
+      "failures": [],
+      "all_verified": true
+    },
+    "unit1_phase2_source_checksums_match_before_phase6": true,
+    "unit2_model_artifact_count": 26,
+    "unit2_model_artifacts_unchanged_from_unit3": true,
+    "unit2_model_artifact_sha256": {
+      "outputs/models/unit2/lot_sales/lot_ols/model_metadata.json": "5bece18f1f97766c0bc5c9e3e514e64333c7d55aa4d890ec1d54a906f74cd0f5",
+      "outputs/models/unit2/lot_sales/lot_ols/patsy_design_schema.json": "8a8185190ce64d7baaf7c629fd103cb242a1535f4e9d9c51e13edf1ea2b1cce4",
+      "outputs/models/unit2/lot_sales/lot_ols/patsy_training_reference.parquet": "386bd5c73367c4866f7b8aef1c903cecf0cb750e239b6681625a916dde3861ed",
+      "outputs/models/unit2/lot_sales/lot_ols/statsmodels_result.pickle": "e8c980fc78c205b0163cdbec58c27b09181b500cb47e5887d06f248320cea9bb",
+      "outputs/models/unit2/model_registry.json": "b2f4dfaf188e92c8119e836ad9fb06b4493eeb04b4668ed36d4cfdf367505eec",
+      "outputs/models/unit2/real_demand/real_hist_gradient.joblib": "189b02f768383c5609b4db560640dc859c4d5f54816ced89b35afd8823ff9772",
+      "outputs/models/unit2/real_demand/real_hist_gradient.metadata.json": "d9de72f4d76a143b95d1e262e7c926c0a7da316599494bedc45470615a43af73",
+      "outputs/models/unit2/real_demand/real_ols/model_metadata.json": "ba2bca6f68b928c3fb87799bf3a22cbb07f0b7b659653a242ee7fe9b148f863b",
+      "outputs/models/unit2/real_demand/real_ols/patsy_design_schema.json": "257e2f2e2b94ba293390e39c9a231483a982c55bd33499456e2f4c4b230ee897",
+      "outputs/models/unit2/real_demand/real_ols/patsy_training_reference.parquet": "6d2efbf834c830b3009605d0adf3114bb252588609b77743fb8d0a88c6da6fa0",
+      "outputs/models/unit2/real_demand/real_ols/statsmodels_result.pickle": "295adb620298ba188717c7c0545fdf846e6721cf39197672b85a4f21816d3169",
+      "outputs/models/unit2/real_demand/real_ridge.joblib": "10d7cc16c33afc1b9635f0a7ae612efe7db5ae488c68c2476c7a4784d9531eb6",
+      "outputs/models/unit2/real_demand/real_ridge.metadata.json": "2db804bb5fc86c08ff41a85c31c62f83a39d4c819d9ef28aa7b3b9cbb3f317ea",
+      "outputs/models/unit2/synthetic_demand/best_model.json": "963eb641033af174a9c6e19a192d49aecdeca55461fd8811e17cfc694b54fa8f",
+      "outputs/models/unit2/synthetic_demand/synthetic_hist_gradient.joblib": "c992d7072a7273c769b112f612163cc86f8e3ff91f1b75ef44955911cbe70453",
+      "outputs/models/unit2/synthetic_demand/synthetic_hist_gradient.metadata.json": "ff64deb9a0f3376a99488b0efc5cb52fc8fe49a21c9c563fddd48d90ec9f6ca6",
+      "outputs/models/unit2/synthetic_demand/synthetic_ols/model_metadata.json": "54a77fe70c1e41c37d8f2556d4c4c51d880396dbab8fbdd0db56d7f3e891cbf1",
+      "outputs/models/unit2/synthetic_demand/synthetic_ols/patsy_design_schema.json": "358c44305aad460af47cee32a965c151c5eff6262d96513594a2087d813e6b8f",
+      "outputs/models/unit2/synthetic_demand/synthetic_ols/patsy_training_reference.parquet": "66220a2afc6fde58a6d0557301e02c1554bfc7ffc98d0b4e25028672a925641d",
+      "outputs/models/unit2/synthetic_demand/synthetic_ols/statsmodels_result.pickle": "5d6479af34c73d73dd23c623dafc2aa14fddcd85501794b3eba047bf530654eb",
+      "outputs/models/unit2/synthetic_demand/synthetic_poisson_glm/model_metadata.json": "bcc92f81c969f0c2a0cdec27f5a3460589b6b05aebf1ff738cc9d6281eb54e5a",
+      "outputs/models/unit2/synthetic_demand/synthetic_poisson_glm/patsy_design_schema.json": "358c44305aad460af47cee32a965c151c5eff6262d96513594a2087d813e6b8f",
+      "outputs/models/unit2/synthetic_demand/synthetic_poisson_glm/patsy_training_reference.parquet": "66220a2afc6fde58a6d0557301e02c1554bfc7ffc98d0b4e25028672a925641d",
+      "outputs/models/unit2/synthetic_demand/synthetic_poisson_glm/statsmodels_result.pickle": "ab9cb4c9e8263bdab5458001da122edd1670e7cc994f9aa40d7c01a026b30030",
+      "outputs/models/unit2/synthetic_demand/synthetic_ridge.joblib": "a35fec89f0f920d30b7b620d7be8631b3a392bbb3c62dfb87a4cd855abf25582",
+      "outputs/models/unit2/synthetic_demand/synthetic_ridge.metadata.json": "c50b0f4021238031ce769e1b4b3604e981425cc201b3be74356eb3382e41aae7"
+    },
+    "previous_unit3_integrity_status": true,
+    "all_verified": true,
+    "failures": []
+  },
+  "policy_totals": {
+    "baseline": {
+      "received_units": 10835,
+      "sold_units": 10422,
+      "latent_demand_units": 11321,
+      "lost_demand_units": 899,
+      "physical_waste_units": 167,
+      "revenue_inr": 199890.2,
+      "net_contribution_inr": 57632.72,
+      "stockout_hours": 451,
+      "conservation_ok": true
+    },
+    "optimized": {
+      "received_units": 10577,
+      "sold_units": 10107,
+      "latent_demand_units": 10758,
+      "lost_demand_units": 651,
+      "physical_waste_units": 178,
+      "revenue_inr": 201255.3,
+      "net_contribution_inr": 62995.78,
+      "stockout_hours": 338,
+      "conservation_ok": true
+    }
+  },
+  "optimizer_audit": {
+    "pricing_decisions": 560,
+    "supported_recommendations": 276,
+    "fallback_decisions": 284,
+    "blocked_recommendations": 284,
+    "fallback_rate": 0.5071428571428571,
+    "average_decision_seconds": 1.1577303048239886,
+    "total_optimizer_seconds": 648.3289707014337
+  },
+  "paired_mean_differences": {
+    "waste_reduction_percent": -14.158439798683702,
+    "waste_reduction_percent_median": -7.994579945799458,
+    "waste_reduction_percent_sd": 16.693550478380555,
+    "revenue_inr": 136.50999999999968,
+    "net_contribution_inr": 536.3059999999999,
+    "lost_demand_units": -24.8,
+    "stockout_frequency_rate": -0.01441326530612241
+  },
+  "storage_artifacts": {
+    "hdf5_bytes": 6635540,
+    "hdf5_status": "written_and_verified",
+    "structured_lot_shape": [
+      1118
+    ],
+    "structured_lot_bytes": 82732,
+    "memmap_shape": [
+      1118
+    ],
+    "memmap_bytes": 82732,
+    "storage_benchmarks": [
+      {
+        "format": "CSV",
+        "status": "ok",
+        "shape": [
+          1120,
+          24
+        ],
+        "file_size_bytes": 97023,
+        "write_median_seconds": 0.007876500021666288,
+        "full_read_median_seconds": 0.0024129000958055258,
+        "partial_read_median_seconds": 0.0014545999001711607,
+        "partial_rows_or_values": 128,
+        "integrity_ok": true,
+        "memory_measurement": "not measured: platform-independent peak RSS was not available"
+      },
+      {
+        "format": "Parquet (snappy)",
+        "status": "ok",
+        "shape": [
+          1120,
+          24
+        ],
+        "file_size_bytes": 33985,
+        "write_median_seconds": 0.003974999999627471,
+        "full_read_median_seconds": 0.0027097000274807215,
+        "partial_read_median_seconds": 0.0018984999042004347,
+        "partial_rows_or_values": 128,
+        "integrity_ok": true,
+        "memory_measurement": "not measured: platform-independent peak RSS was not available"
+      },
+      {
+        "format": "NumPy memmap (uncompressed)",
+        "status": "ok",
+        "shape": [
+          1120,
+          24
+        ],
+        "file_size_bytes": 215040,
+        "write_median_seconds": 0.0013665000442415476,
+        "full_read_median_seconds": 0.0007633999921381474,
+        "partial_read_median_seconds": 0.0006615999154746532,
+        "partial_rows_or_values": 128,
+        "integrity_ok": true,
+        "memory_measurement": "not measured: platform-independent peak RSS was not available"
+      },
+      {
+        "format": "HDF5 (gzip level 1)",
+        "status": "ok",
+        "shape": [
+          1120,
+          24
+        ],
+        "file_size_bytes": 53104,
+        "write_median_seconds": 0.0031184998806566,
+        "full_read_median_seconds": 0.001527699874714017,
+        "partial_read_median_seconds": 0.001060799928382039,
+        "partial_rows_or_values": 128,
+        "integrity_ok": true,
+        "memory_measurement": "not measured: platform-independent peak RSS was not available"
+      }
+    ]
+  }
+}

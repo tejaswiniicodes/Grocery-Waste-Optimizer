@@ -1,0 +1,62 @@
+{
+  "synthetic_poisson_glm": {
+    "converged": true,
+    "nobs_train": 79380,
+    "deviance_train": 84896.42597736219,
+    "pearson_chi2_train": 80957.06510920894,
+    "pearson_chi2_over_df_resid": 1.0203428797651832,
+    "material_overdispersion_flag_gt_1_5": false,
+    "mean_validation_poisson_deviance": 1.0812322416347224
+  },
+  "synthetic_ols": {
+    "r_squared_train": 0.32626842690172897,
+    "adjusted_r_squared_train": 0.3259627372173014,
+    "validation_residual_mean": 0.030343612436783882,
+    "validation_residual_std": 1.0151208714996498,
+    "validation_residual_skewness": 1.3392525131568072,
+    "validation_residual_kurtosis": 4.598399362882141,
+    "breusch_pagan_validation_residuals": {
+      "lm_statistic": 1984.3197431397466,
+      "lm_p_value": 0.0,
+      "f_statistic": 1128.7137479284138,
+      "f_p_value": 0.0
+    },
+    "qq_plot_correlation": 0.9624228686187862,
+    "negative_raw_validation_predictions": 497,
+    "inference_note": "HC3 covariance is reported; repeated entity/time rows and simulated labels limit classical p-value interpretation."
+  },
+  "real_ols": {
+    "r_squared_train": 0.4034177491382711,
+    "adjusted_r_squared_train": 0.4025227036378438,
+    "validation_residual_mean": -0.0018067663839135921,
+    "validation_residual_std": 0.10361967251931652,
+    "validation_residual_skewness": 4.215480180047625,
+    "validation_residual_kurtosis": 48.95370138005042,
+    "breusch_pagan_validation_residuals": {
+      "lm_statistic": 1825.9285657003231,
+      "lm_p_value": 0.0,
+      "f_statistic": 1006.6358075483041,
+      "f_p_value": 0.0
+    },
+    "qq_plot_correlation": 0.8469655180724546,
+    "negative_raw_validation_predictions": 3068,
+    "inference_note": "HC3 covariance is reported; repeated entity/time rows and simulated labels limit classical p-value interpretation."
+  },
+  "lot_ols": {
+    "r_squared_train": 0.4425483175162741,
+    "adjusted_r_squared_train": 0.4416811102319047,
+    "validation_residual_mean": 0.433955868459014,
+    "validation_residual_std": 4.9559509353478175,
+    "validation_residual_skewness": 0.46991859389803325,
+    "validation_residual_kurtosis": 5.017652109817343,
+    "breusch_pagan_validation_residuals": {
+      "lm_statistic": 732.7278318881133,
+      "lm_p_value": 7.765562815094117e-160,
+      "f_statistic": 588.3618605474371,
+      "f_p_value": 2.549135005347641e-200
+    },
+    "qq_plot_correlation": 0.967260946860293,
+    "negative_raw_validation_predictions": 6,
+    "inference_note": "HC3 covariance is reported; repeated entity/time rows and simulated labels limit classical p-value interpretation."
+  }
+}

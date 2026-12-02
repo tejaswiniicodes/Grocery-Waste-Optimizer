@@ -1,0 +1,157 @@
+{
+  "freshretailnet": {
+    "status": "success",
+    "seed": 42,
+    "selected_stores": {
+      "25": [
+        0,
+        4,
+        45,
+        65,
+        69,
+        112,
+        196,
+        210,
+        254,
+        258,
+        269,
+        272,
+        309,
+        393,
+        530,
+        573,
+        579,
+        599,
+        731,
+        864
+      ],
+      "115": [
+        4,
+        70,
+        76,
+        79,
+        114,
+        115,
+        140,
+        144,
+        240,
+        411,
+        419,
+        424,
+        486,
+        500,
+        567,
+        715,
+        774,
+        775,
+        783,
+        796
+      ],
+      "656": [
+        4,
+        45,
+        112,
+        221,
+        272,
+        309,
+        317,
+        381,
+        458,
+        461,
+        503,
+        512,
+        521,
+        522,
+        531,
+        535,
+        589,
+        599,
+        731,
+        864
+      ],
+      "762": [
+        44,
+        92,
+        112,
+        125,
+        157,
+        188,
+        209,
+        210,
+        294,
+        302,
+        316,
+        333,
+        340,
+        377,
+        403,
+        580,
+        607,
+        834,
+        836,
+        860
+      ]
+    },
+    "samples": {
+      "train": {
+        "path": "data/samples/freshretailnet_train_sample.parquet",
+        "rows": 7200
+      },
+      "eval": {
+        "path": "data/samples/freshretailnet_eval_sample.parquet",
+        "rows": 560
+      }
+    },
+    "ids_file": "data/samples/freshretailnet_selected_ids.json"
+  },
+  "other_files": [
+    {
+      "dataset_id": "grocery_inventory",
+      "source_file": "data/raw/grocery_inventory/Grocery_Inventory_and_Sales_Dataset.csv",
+      "sample_file": "data/samples/grocery_inventory/Grocery_Inventory_and_Sales_Dataset_sample.csv",
+      "rows": 500,
+      "seed": 42,
+      "strategy": "seeded reservoir sample"
+    },
+    {
+      "dataset_id": "foodkeeper",
+      "source_file": "data/raw/foodkeeper/FoodKeeper-Data.xls",
+      "sample_file": "data/samples/foodkeeper/FoodKeeper-Data_sample.csv",
+      "rows": 500,
+      "seed": 42,
+      "strategy": "seeded row sample from the primary workbook sheet"
+    },
+    {
+      "dataset_id": "cold_chain",
+      "source_file": "data/raw/cold_chain/extracted/Data for Temperature profiling of open- and closed-doored produce cases in retail grocery stores/retail data FC.xlsx",
+      "sample_file": "data/samples/cold_chain/retail data FC_sample.csv",
+      "rows": 224,
+      "seed": 42,
+      "strategy": "seeded row sample from the primary workbook sheet"
+    },
+    {
+      "dataset_id": "kaufland",
+      "source_file": "data/raw/kaufland/datathon_masterdata.csv",
+      "sample_file": "data/samples/kaufland/datathon_masterdata_sample.csv",
+      "rows": 102,
+      "seed": 42,
+      "strategy": "seeded reservoir sample"
+    },
+    {
+      "dataset_id": "kaufland",
+      "source_file": "data/raw/kaufland/datathon_sales.csv",
+      "sample_file": "data/samples/kaufland/datathon_sales_sample.csv",
+      "rows": 500,
+      "seed": 42,
+      "strategy": "seeded reservoir sample"
+    },
+    {
+      "dataset_id": "fao_food_waste",
+      "source_file": "data/raw/fao_food_waste/FAO_FLW_database_export_1965-2026_all_groups_2026-12-01.csv",
+      "sample_file": "data/samples/fao_food_waste/FAO_FLW_database_export_1965-2026_all_groups_2026-12-01_sample.csv",
+      "rows": 500,
+      "seed": 42,
+      "strategy": "seeded reservoir sample"
+    }
+  ]
+}

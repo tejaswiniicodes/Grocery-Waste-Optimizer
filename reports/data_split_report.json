@@ -1,0 +1,45 @@
+{
+  "units": "simulation days from simulation_start_date; chronological, no random split",
+  "boundaries": [
+    {
+      "split": "train",
+      "start_ts": "2026-01-01T00:00:00+05:30",
+      "end_ts_exclusive": "2026-03-05T00:00:00+05:30",
+      "days": 63
+    },
+    {
+      "split": "validation",
+      "start_ts": "2026-03-05T00:00:00+05:30",
+      "end_ts_exclusive": "2026-03-18T00:00:00+05:30",
+      "days": 13
+    },
+    {
+      "split": "test",
+      "start_ts": "2026-03-18T00:00:00+05:30",
+      "end_ts_exclusive": "2026-04-01T00:00:00+05:30",
+      "days": 14
+    }
+  ],
+  "feature_target_horizon_hours": 24,
+  "excluded_lot_feature_rows": {
+    "split_boundary_or_end": 495,
+    "no_split": 0
+  },
+  "lot_feature_rows_by_split": {
+    "train": 10302,
+    "test": 2141,
+    "validation": 1937
+  },
+  "inference_lot_feature_rows_by_split": {
+    "train": 10469,
+    "test": 2311,
+    "validation": 2095
+  },
+  "demand_feature_rows_by_split": {
+    "train": 136080,
+    "test": 30240,
+    "validation": 28080
+  },
+  "boundary_rule": "A labeled row is retained only when its full 24-hour (lot) or 1-hour (demand) target window ends within its assigned split. Earlier history is permitted as it was known at decision time.",
+  "spanning_lots": "A lot keeps its physical state across split boundaries. Each decision row receives the split containing its decision timestamp; target windows crossing a boundary are omitted from labeled lot features."
+}

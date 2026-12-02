@@ -1,0 +1,75 @@
+{
+  "model_id": "synthetic_poisson_glm",
+  "model_version": "unit2-v1.0",
+  "track": "synthetic_demand",
+  "model_type": "statsmodels Poisson GLM",
+  "training_dataset": "data/processed/unit2/training_data",
+  "training_date_range": [
+    "2026-01-01 08:00:00+05:30",
+    "2026-03-04 21:00:00+05:30"
+  ],
+  "feature_schema": {
+    "numeric": [
+      "markdown_fraction",
+      "remaining_hours_min",
+      "hour",
+      "day_of_week",
+      "lag_sales_1h",
+      "lag_sales_24h",
+      "rolling_mean_sales_7d",
+      "stock_qty",
+      "quarantined_qty",
+      "lag_footfall_1h",
+      "lag_footfall_24h",
+      "lagged_ambient_temp_c",
+      "lagged_rain_mm",
+      "remaining_hours_model"
+    ],
+    "categorical": [
+      "category",
+      "store_id",
+      "sku_id"
+    ]
+  },
+  "target_definition": "demand_target: synthetic latent integer store/SKU/hour demand",
+  "prediction_horizon": "1 hour",
+  "preprocessing": "training median imputation and training-mode replacement for unseen categorical values; Patsy design reconstructed from saved train reference",
+  "formula": "demand_target ~ markdown_fraction * remaining_hours_model + C(category) + C(day_of_week) + C(hour) + C(store_id) + lag_sales_1h + lag_sales_24h + rolling_mean_sales_7d + stock_qty + quarantined_qty + lag_footfall_1h + lag_footfall_24h + lagged_ambient_temp_c + lagged_rain_mm",
+  "validation_metrics": {
+    "track": "synthetic_demand",
+    "split": "validation",
+    "model": "synthetic_poisson_glm",
+    "rows": 16380,
+    "mae_raw": 0.7567829805727683,
+    "rmse_raw": 1.0126384619620856,
+    "wape_raw_percent": 79.83580357945479,
+    "r2_raw": 0.3458376162834522,
+    "mae_operational_clipped": 0.7567829805727683,
+    "rmse_operational_clipped": 1.0126384619620856,
+    "wape_operational_clipped_percent": 79.83580357945479,
+    "r2_operational_clipped": 0.3458376162834522,
+    "negative_raw_predictions": 0,
+    "mean_poisson_deviance_clipped": 1.0812322416347224
+  },
+  "known_limitations": [
+    "Synthetic simulator labels; not measured store demand.",
+    "Poisson mean-variance assumption may be violated by overdispersion.",
+    "Markdown associations are not causal elasticity."
+  ],
+  "artifact": "C:\\Users\\HP LAPTOP\\Desktop\\Honors_Project_3rd_Sem\\Grocery-Waste-Optimizer\\outputs\\models\\unit2\\synthetic_demand\\synthetic_poisson_glm\\statsmodels_result.pickle",
+  "patsy_training_reference": "C:\\Users\\HP LAPTOP\\Desktop\\Honors_Project_3rd_Sem\\Grocery-Waste-Optimizer\\outputs\\models\\unit2\\synthetic_demand\\synthetic_poisson_glm\\patsy_training_reference.parquet",
+  "patsy_design_schema": "C:\\Users\\HP LAPTOP\\Desktop\\Honors_Project_3rd_Sem\\Grocery-Waste-Optimizer\\outputs\\models\\unit2\\synthetic_demand\\synthetic_poisson_glm\\patsy_design_schema.json",
+  "design_reconstructed_from_training_reference": true,
+  "verified_reloaded_predictions": 250,
+  "max_absolute_reload_difference": 0.0,
+  "libraries": {
+    "python": "3.12.14",
+    "numpy": "2.2.6",
+    "pandas": "2.3.0",
+    "patsy": "1.0.3",
+    "scipy": "1.18.1",
+    "statsmodels": "0.15.0",
+    "scikit_learn": "1.9.1",
+    "joblib": "1.6.0"
+  }
+}

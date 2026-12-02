@@ -1,0 +1,27 @@
+# Unit III planning settings. All values are demonstration assumptions.
+currency: INR
+allowed_markdowns: [0.00, 0.10, 0.20, 0.25, 0.30, 0.40, 0.50]
+opening_hour: 8
+closing_hour: 22 # exclusive
+max_planning_days: 14
+max_multi_lot_states: 100000
+minimum_selling_price_inr: null # no below-cost floor by default; acquisition is sunk
+
+# The Phase 2 base daily spoilage probability is only a synthetic planning prior.
+spoilage_probability_per_open_day: 0.025
+waste_penalty_per_unit_inr: 0.0
+terminal_inventory_value_fraction_of_unit_cost: 0.25
+
+# Scenario sensitivity multipliers, not confidence intervals or calibrated bounds.
+demand_sensitivity_low_multiplier: 0.80
+demand_sensitivity_high_multiplier: 1.20
+
+benchmark:
+  random_seed: 42
+  batch_sizes: [1, 256, 4096]
+  repeats: 7
+  warmup_calls: 20
+
+memory:
+  repeats: 20
+  access_iterations: 100

@@ -1,0 +1,85 @@
+{
+  "dataset_id": "foodkeeper",
+  "checks": [
+    {
+      "dataset_id": "foodkeeper",
+      "dataset_name": "USDA FSIS FoodKeeper Data",
+      "local_file_path": "data/raw/foodkeeper/FoodKeeper-Data.xls",
+      "check": "reference_shelf_life_scope",
+      "result": "not_computed",
+      "count": null,
+      "severity": "info",
+      "details": "General storage guidance only; not batch expiry dates or guaranteed food-safety thresholds"
+    },
+    {
+      "dataset_id": "foodkeeper",
+      "dataset_name": "USDA FSIS FoodKeeper Data",
+      "local_file_path": "data/raw/foodkeeper/FoodKeeper-Data.xls",
+      "check": "missing_foodkeeper_product_id",
+      "result": "pass",
+      "count": 0,
+      "severity": "high",
+      "details": "Product sheet ID column"
+    },
+    {
+      "dataset_id": "foodkeeper",
+      "dataset_name": "USDA FSIS FoodKeeper Data",
+      "local_file_path": "data/raw/foodkeeper/FoodKeeper-Data.xls",
+      "check": "duplicate_foodkeeper_product_id",
+      "result": "pass",
+      "count": 0,
+      "severity": "medium",
+      "details": "Product sheet IDs checked at product grain"
+    },
+    {
+      "dataset_id": "foodkeeper",
+      "dataset_name": "USDA FSIS FoodKeeper Data",
+      "local_file_path": "data/raw/foodkeeper/FoodKeeper-Data.xls",
+      "check": "missing_foodkeeper_product_name",
+      "result": "pass",
+      "count": 0,
+      "severity": "high",
+      "details": "Product sheet Name column"
+    },
+    {
+      "dataset_id": "foodkeeper",
+      "dataset_name": "USDA FSIS FoodKeeper Data",
+      "local_file_path": "data/raw/foodkeeper/FoodKeeper-Data.xls",
+      "check": "unmatched_foodkeeper_category_id",
+      "result": "pass",
+      "count": 0,
+      "severity": "medium",
+      "details": "Compared Product.Category_ID with Category.ID"
+    },
+    {
+      "dataset_id": "foodkeeper",
+      "dataset_name": "USDA FSIS FoodKeeper Data",
+      "local_file_path": "data/raw/foodkeeper/FoodKeeper-Data.xls",
+      "check": "negative_storage_durations",
+      "result": "pass",
+      "count": 0,
+      "severity": "medium",
+      "details": "Checked numeric minimum/maximum duration columns across pantry, refrigerated, frozen, and after-opening guidance"
+    },
+    {
+      "dataset_id": "foodkeeper",
+      "dataset_name": "USDA FSIS FoodKeeper Data",
+      "local_file_path": "data/raw/foodkeeper/FoodKeeper-Data.xls",
+      "check": "storage_duration_coverage",
+      "result": "pass",
+      "count": 2439,
+      "severity": "info",
+      "details": "Non-empty numeric duration cells across 18 duration fields; sparse guidance varies by product"
+    },
+    {
+      "dataset_id": "foodkeeper",
+      "dataset_name": "USDA FSIS FoodKeeper Data",
+      "local_file_path": "data/raw/foodkeeper/FoodKeeper-Data.xls",
+      "check": "sha256_present",
+      "result": "pass",
+      "count": 0,
+      "severity": "info",
+      "details": "SHA-256 calculated from local bytes"
+    }
+  ]
+}

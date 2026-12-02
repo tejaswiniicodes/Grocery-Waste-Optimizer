@@ -1,0 +1,18 @@
+{
+  "unit1_source_checksums_match_before_after_prepare": true,
+  "freshretailnet_eval_sample_checksum_before_after_evaluate": true,
+  "freshretailnet_eval_sample_rows_read_after_selection": 560,
+  "freshretailnet_eval_hourly_rows": 13440,
+  "freshretailnet_eval_fully_available_rows_scored": 10156,
+  "freshretailnet_eval_stockout_rows_excluded": 3284,
+  "freshretailnet_eval_stockout_coverage_percent": 24.43452380952381,
+  "phase1_manifest_path": "reports/dataset_manifest.csv",
+  "phase2_manifest_path": "reports/synthetic_dataset_manifest.csv",
+  "phase1_phase2_manifest_verification": "see reports/unit2/phase1_phase2_manifest_verification.json",
+  "selection_finalized_before_eval_sample_read": true,
+  "phase1_phase2_manifest_verified_rows": {
+    "reports/dataset_manifest.csv": 9,
+    "reports/synthetic_dataset_manifest.csv": 16
+  },
+  "phase1_phase2_manifest_failures": []
+}

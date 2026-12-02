@@ -1,0 +1,30 @@
+{
+  "epochs": 8,
+  "batch_size": 256,
+  "seed": 2407,
+  "device": "cpu",
+  "architecture": {
+    "shared_hidden_sizes": [
+      64,
+      32
+    ],
+    "activation": "ReLU",
+    "demand_head": "Linear(32,1)+Softplus",
+    "spoilage_head": "Linear(32,1), raw logits"
+  },
+  "losses": {
+    "demand": "SmoothL1Loss",
+    "spoilage": "exposure-weighted BCEWithLogitsLoss",
+    "demand_weight": 1.0,
+    "spoilage_weight": 1.0
+  },
+  "dataset": {
+    "rows": 7830,
+    "partition_rows": {
+      "train": 5580,
+      "validation": 1080,
+      "test": 1170
+    },
+    "sha256": "6e32bd01d3ed93427fef8d4b33eecb03b0d216e325071e80c990a535a5ac3dcc"
+  }
+}

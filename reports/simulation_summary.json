@@ -1,0 +1,489 @@
+{
+  "project": "Project 24 Phase 2 synthetic grocery scenario",
+  "provenance": "All generated rows are simulated and labeled origin=synthetic.",
+  "simulation": {
+    "seed": 42,
+    "days": 90,
+    "start_date": "2026-01-01",
+    "timezone": "Asia/Kolkata",
+    "currency": "INR",
+    "stores": 3,
+    "products": 30
+  },
+  "configuration": {
+    "random_seed": 42,
+    "number_of_stores": 3,
+    "number_of_products": 30,
+    "simulation_days": 90,
+    "simulation_start_date": "2026-01-01",
+    "currency": "INR",
+    "timezone": "Asia/Kolkata",
+    "product_categories": [
+      "Dairy",
+      "Bakery",
+      "Fruits",
+      "Vegetables"
+    ],
+    "product_distribution": {
+      "Dairy": 8,
+      "Bakery": 6,
+      "Fruits": 8,
+      "Vegetables": 8
+    },
+    "operating_hours": {
+      "opening_hour": 8,
+      "closing_hour": 22
+    },
+    "store_assumptions": {
+      "city": "Navanagar (fictional)",
+      "sizes": [
+        "small",
+        "medium",
+        "large"
+      ],
+      "demand_multipliers": [
+        0.78,
+        1.0,
+        1.22
+      ],
+      "footfall_per_open_hour": {
+        "small": 32,
+        "medium": 48,
+        "large": 66
+      }
+    },
+    "catalog_assumptions": {
+      "unit_cost_fraction_by_category": {
+        "Dairy": 0.68,
+        "Bakery": 0.62,
+        "Fruits": 0.58,
+        "Vegetables": 0.55
+      },
+      "demand_scale": 1.0,
+      "default_price_elasticity": 1.25,
+      "category_elasticity_adjustment": {
+        "Dairy": 0.0,
+        "Bakery": 0.08,
+        "Fruits": -0.05,
+        "Vegetables": -0.08
+      }
+    },
+    "demand_assumptions": {
+      "hourly_profile_source_open_hours": [
+        8,
+        22
+      ],
+      "weekend_multiplier": 1.12,
+      "synthetic_holiday_multiplier": 1.18,
+      "synthetic_holiday_dates": [
+        "2026-01-18",
+        "2026-02-15",
+        "2026-03-15"
+      ],
+      "annual_seasonality_amplitude": 0.08,
+      "footfall_elasticity": 0.35,
+      "footfall_effect_bounds": [
+        0.65,
+        1.45
+      ],
+      "temperature_sensitivity_per_c": 0.005,
+      "rain_sensitivity_per_mm": 0.015
+    },
+    "replenishment_assumptions": {
+      "review_hour": 5,
+      "target_coverage_days": 1.35,
+      "order_quantity_jitter": [
+        0.82,
+        1.18
+      ],
+      "batch_shelf_life_jitter_days": [
+        -1,
+        1
+      ]
+    },
+    "markdown_assumptions": {
+      "randomized_eligible_probability": 0.12,
+      "eligible_markdowns": [
+        0.1,
+        0.2,
+        0.25
+      ]
+    },
+    "sensor_assumptions": {
+      "zones": {
+        "dairy_chiller": {
+          "normal_temp_c": 3.5,
+          "temp_limit_c": 5.0,
+          "humidity_pct": 72
+        },
+        "produce_cooler": {
+          "normal_temp_c": 7.0,
+          "temp_limit_c": 10.0,
+          "humidity_pct": 82
+        },
+        "bakery_display": {
+          "normal_temp_c": 22.0,
+          "temp_limit_c": 28.0,
+          "humidity_pct": 56
+        },
+        "ambient_backroom": {
+          "normal_temp_c": 25.0,
+          "temp_limit_c": 30.0,
+          "humidity_pct": 60
+        }
+      },
+      "excursion_start_probability_per_hour": 0.002,
+      "extended_excursion_probability_per_hour": 0.00025,
+      "short_excursion_hours": [
+        2,
+        4
+      ],
+      "extended_excursion_hours": [
+        5,
+        9
+      ],
+      "excursion_delta_temp_c": [
+        4.0,
+        7.0
+      ],
+      "quarantine_exposure_degree_hours": 20.0,
+      "quarantine_hold_hours": 6
+    },
+    "spoilage_assumptions": {
+      "base_daily_probability": 0.025,
+      "maximum_daily_probability": 0.15,
+      "exposure_scale_degree_hours": 60.0,
+      "disposal_cost_fraction_of_unit_cost": 0.04
+    },
+    "weather_assumptions": {
+      "annual_mean_temp_c": 27.0,
+      "annual_temp_amplitude_c": 5.0,
+      "rain_probability_per_day": 0.12
+    },
+    "split_days": {
+      "train": 63,
+      "validation": 13,
+      "test": 14
+    },
+    "inventory_policy": "FEFO",
+    "allowed_markdowns": [
+      0.0,
+      0.1,
+      0.2,
+      0.25,
+      0.3,
+      0.4,
+      0.5
+    ],
+    "sensors_per_store": 4,
+    "sensor_interval_minutes": 60,
+    "footfall_interval_minutes": 60
+  },
+  "row_counts": {
+    "products.csv": 30,
+    "stores.csv": 3,
+    "lots.csv": 8029,
+    "weather.csv": 270,
+    "footfall.csv": 6480,
+    "markdown_history.csv": 8100,
+    "demand_truth.parquet": 194400,
+    "pos.csv": 55426,
+    "sales_allocations.csv": 57621,
+    "waste_events.csv": 621,
+    "lot_events.parquet": 66357,
+    "features.parquet": 14380,
+    "features_inference.parquet": 14875,
+    "demand_features.parquet": 194400,
+    "demand_inference_features.parquet": 194400,
+    "sensors.jsonl": 25920
+  },
+  "dataset_size_bytes": 23902032,
+  "inventory": {
+    "conservation": {
+      "initial_inventory_units": 0,
+      "receipts_units": 97163,
+      "sales_units": 95527,
+      "physical_waste_and_disposal_units": 1227,
+      "closing_physical_inventory_units": 409,
+      "difference_units": 0,
+      "passes": true,
+      "quarantines_do_not_reduce_physical_stock": true
+    },
+    "current_saleable_units": 409,
+    "current_quarantined_units": 0,
+    "lot_count": 8029,
+    "quarantine_events": 86,
+    "quarantined_units_ever": 665,
+    "waste_units_by_type": {
+      "expired": 4,
+      "other_spoilage": 556,
+      "temperature_related": 667
+    },
+    "waste_total_units": 1227
+  },
+  "sales": {
+    "pos_lines": 55426,
+    "units_sold": 95527,
+    "revenue_inr": 3318879.75
+  },
+  "demand": {
+    "rows": 194400,
+    "nonzero_rows": 58463,
+    "mean_units_per_store_sku_hour": 0.5207767489711934,
+    "median_units": 0.0,
+    "p95_units": 3.0,
+    "maximum_units": 16,
+    "stockout_intervals_with_lost_demand": 3526,
+    "stockout_frequency_open_intervals": 0.03109347442680776,
+    "latent_demand_units": 101239,
+    "lost_demand_units": 5712,
+    "latent_target_distribution": {
+      "rows": 194400,
+      "nonzero_rows": 58463,
+      "sum": 101239,
+      "mean": 0.5207767489711934,
+      "median": 0.0,
+      "p95": 3.0,
+      "maximum": 16
+    }
+  },
+  "markdown": {
+    "decision_rows": 8100,
+    "distinct_levels": [
+      0.0,
+      0.1,
+      0.2,
+      0.25,
+      0.3,
+      0.4,
+      0.5
+    ]
+  },
+  "spoilage_targets": {
+    "lot_feature_rows": 14380,
+    "demand_target_distribution": {
+      "rows": 14380,
+      "nonzero_rows": 13268,
+      "sum": 92309,
+      "mean": 6.419262865090404,
+      "median": 5.0,
+      "p95": 18.0,
+      "maximum": 61
+    },
+    "spoilage_target_distribution": {
+      "rows": 14380,
+      "nonzero_rows": 516,
+      "sum": 541,
+      "mean": 0.03762169680111266,
+      "median": 0.0,
+      "p95": 0.0,
+      "maximum": 2
+    },
+    "expired_target_distribution": {
+      "rows": 14380,
+      "nonzero_rows": 4,
+      "sum": 4,
+      "mean": 0.0002781641168289291,
+      "median": 0.0,
+      "p95": 0.0,
+      "maximum": 1
+    },
+    "quarantine_disposal_target_distribution": {
+      "rows": 14380,
+      "nonzero_rows": 76,
+      "sum": 595,
+      "mean": 0.041376912378303196,
+      "median": 0.0,
+      "p95": 0.0,
+      "maximum": 27
+    }
+  },
+  "splits": {
+    "units": "simulation days from simulation_start_date; chronological, no random split",
+    "boundaries": [
+      {
+        "split": "train",
+        "start_ts": "2026-01-01T00:00:00+05:30",
+        "end_ts_exclusive": "2026-03-05T00:00:00+05:30",
+        "days": 63
+      },
+      {
+        "split": "validation",
+        "start_ts": "2026-03-05T00:00:00+05:30",
+        "end_ts_exclusive": "2026-03-18T00:00:00+05:30",
+        "days": 13
+      },
+      {
+        "split": "test",
+        "start_ts": "2026-03-18T00:00:00+05:30",
+        "end_ts_exclusive": "2026-04-01T00:00:00+05:30",
+        "days": 14
+      }
+    ],
+    "feature_target_horizon_hours": 24,
+    "excluded_lot_feature_rows": {
+      "split_boundary_or_end": 495,
+      "no_split": 0
+    },
+    "lot_feature_rows_by_split": {
+      "train": 10302,
+      "test": 2141,
+      "validation": 1937
+    },
+    "inference_lot_feature_rows_by_split": {
+      "train": 10469,
+      "test": 2311,
+      "validation": 2095
+    },
+    "demand_feature_rows_by_split": {
+      "train": 136080,
+      "test": 30240,
+      "validation": 28080
+    },
+    "boundary_rule": "A labeled row is retained only when its full 24-hour (lot) or 1-hour (demand) target window ends within its assigned split. Earlier history is permitted as it was known at decision time.",
+    "spanning_lots": "A lot keeps its physical state across split boundaries. Each decision row receives the split containing its decision timestamp; target windows crossing a boundary are omitted from labeled lot features."
+  },
+  "data_files": [
+    {
+      "path": "data/raw/synthetic/products.csv",
+      "row_count": 30,
+      "file_size_bytes": 4438,
+      "sha256": "737d1017015688778186c227b49e243daad9c3c4189bc58df6ea041b457728c1",
+      "provenance": "synthetic",
+      "grain": "products.csv"
+    },
+    {
+      "path": "data/raw/synthetic/stores.csv",
+      "row_count": 3,
+      "file_size_bytes": 326,
+      "sha256": "00919cff2b70edc2716f73a8e2654cf03ed046d02e2ed35d2774d8c921464284",
+      "provenance": "synthetic",
+      "grain": "stores.csv"
+    },
+    {
+      "path": "data/raw/synthetic/lots.csv",
+      "row_count": 8029,
+      "file_size_bytes": 923157,
+      "sha256": "83da094cb01c86de7acdc53fd9e8b4f4738a886772fe86c4d285819073fd7b8d",
+      "provenance": "synthetic",
+      "grain": "lots.csv"
+    },
+    {
+      "path": "data/raw/synthetic/weather.csv",
+      "row_count": 270,
+      "file_size_bytes": 11668,
+      "sha256": "848a86da92208fc69210ffbd585cf97b65e6104a7b5bb11ec7abb613d6a37ec4",
+      "provenance": "synthetic",
+      "grain": "weather.csv"
+    },
+    {
+      "path": "data/raw/synthetic/footfall.csv",
+      "row_count": 6480,
+      "file_size_bytes": 289034,
+      "sha256": "205fc53cf39b016f0b744614d722ad73a266e4baffec0d23106a60ff5146263f",
+      "provenance": "synthetic",
+      "grain": "footfall.csv"
+    },
+    {
+      "path": "data/raw/synthetic/markdown_history.csv",
+      "row_count": 8100,
+      "file_size_bytes": 680767,
+      "sha256": "b7f9b55a0899920df482f1984e42b51de287bd0d0f7e546bc89486de984cc3b2",
+      "provenance": "synthetic",
+      "grain": "markdown_history.csv"
+    },
+    {
+      "path": "data/raw/synthetic/pos.csv",
+      "row_count": 55426,
+      "file_size_bytes": 5828962,
+      "sha256": "47033d6f776d1d2467009f7ec22bebbce3db7653509125a6035822e50b1a113d",
+      "provenance": "synthetic",
+      "grain": "pos.csv"
+    },
+    {
+      "path": "data/raw/synthetic/sales_allocations.csv",
+      "row_count": 57621,
+      "file_size_bytes": 4321666,
+      "sha256": "342cffb17152a6b0f9f5a506d9cf1eef1e843764ef005b6dd76fe34b523fe04e",
+      "provenance": "synthetic",
+      "grain": "sales_allocations.csv"
+    },
+    {
+      "path": "data/raw/synthetic/waste_events.csv",
+      "row_count": 621,
+      "file_size_bytes": 65242,
+      "sha256": "181b65383690004f5bf79e26522e31c8029e5ff18308533081ba87b241e0af17",
+      "provenance": "synthetic",
+      "grain": "waste_events.csv"
+    },
+    {
+      "path": "data/raw/synthetic/demand_truth.parquet",
+      "row_count": 194400,
+      "file_size_bytes": 1326548,
+      "sha256": "47a9da1b601b28aeb42dce7931908a730220f5442003959c650d68d40fed0532",
+      "provenance": "synthetic",
+      "grain": "demand_truth.parquet"
+    },
+    {
+      "path": "data/raw/synthetic/sensors.jsonl",
+      "row_count": 25920,
+      "file_size_bytes": 6211673,
+      "sha256": "5ae27b827c6555d2f4bf3273fb1608a437863e7711f3704aa6a0df7482dfc771",
+      "provenance": "synthetic",
+      "grain": "one store-zone-hour reading"
+    },
+    {
+      "path": "data/processed/lot_events.parquet",
+      "row_count": 66357,
+      "file_size_bytes": 1731506,
+      "sha256": "6fc5fa0bb50a6f79b00a58f63d443a694b17cb648679e0bd2f100b84eebd480d",
+      "provenance": "synthetic",
+      "grain": "lot_events.parquet"
+    },
+    {
+      "path": "data/processed/features.parquet",
+      "row_count": 14380,
+      "file_size_bytes": 256241,
+      "sha256": "4392f8698c083603edcb0b761bf8bc2b70337796ca2457fc0ffb1492d4bec99a",
+      "provenance": "synthetic",
+      "grain": "features.parquet"
+    },
+    {
+      "path": "data/processed/features_inference.parquet",
+      "row_count": 14875,
+      "file_size_bytes": 247291,
+      "sha256": "d093c6bd311047898e399bc31a9b423ccacae1cd2c92d7951405a60ffa20dca4",
+      "provenance": "synthetic",
+      "grain": "features_inference.parquet"
+    },
+    {
+      "path": "data/processed/demand_features.parquet",
+      "row_count": 194400,
+      "file_size_bytes": 1067979,
+      "sha256": "ebbd9075366b3322c12387a9c02cb7f1b95a6396eba8cf2145a7724de2cf3763",
+      "provenance": "synthetic",
+      "grain": "demand_features.parquet"
+    },
+    {
+      "path": "data/processed/demand_inference_features.parquet",
+      "row_count": 194400,
+      "file_size_bytes": 935534,
+      "sha256": "401c7df724b9b4b5a9fcf8fc9c99bd895f28720670685aa84ef0270fc261abd8",
+      "provenance": "synthetic",
+      "grain": "demand_inference_features.parquet"
+    }
+  ],
+  "known_limitations": [
+    "Synthetic stores, weather, footfall, prices, inventory, sensor events and outcomes are not field measurements.",
+    "FreshRetailNet contributes only a relative, training-only hourly profile; its normalized amounts are not converted to grocery units.",
+    "FoodKeeper values are general consumer storage recommendations, not lot expiry or food-safety labels.",
+    "Temperature excursion and spoilage rules are demonstration assumptions, not validated food-science thresholds.",
+    "FreshRetailNet evaluation data, M5, FAO and unrelated source IDs are not used to generate the scenario."
+  ],
+  "final_inventory": {
+    "physical_units": 409,
+    "saleable_units": 409,
+    "quarantined_units": 0,
+    "lot_count": 8029
+  }
+}

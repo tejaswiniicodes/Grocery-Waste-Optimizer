@@ -1,0 +1,102 @@
+# Proposed future simulation settings from the project plan; not measurements.
+random_seed: 42
+number_of_stores: 3
+number_of_products: 30
+simulation_days: 90
+simulation_start_date: "2026-01-01"
+currency: INR
+timezone: Asia/Kolkata
+
+product_categories:
+  - Dairy
+  - Bakery
+  - Fruits
+  - Vegetables
+
+product_distribution:
+  Dairy: 8
+  Bakery: 6
+  Fruits: 8
+  Vegetables: 8
+
+operating_hours:
+  opening_hour: 8
+  closing_hour: 22  # exclusive; 14 open hours
+
+store_assumptions:
+  city: Navanagar (fictional)
+  sizes: [small, medium, large]
+  demand_multipliers: [0.78, 1.00, 1.22]
+  footfall_per_open_hour: {small: 32, medium: 48, large: 66}
+
+catalog_assumptions:
+  unit_cost_fraction_by_category: {Dairy: 0.68, Bakery: 0.62, Fruits: 0.58, Vegetables: 0.55}
+  demand_scale: 1.0
+  default_price_elasticity: 1.25
+  category_elasticity_adjustment: {Dairy: 0.00, Bakery: 0.08, Fruits: -0.05, Vegetables: -0.08}
+
+demand_assumptions:
+  hourly_profile_source_open_hours: [8, 22]
+  weekend_multiplier: 1.12
+  synthetic_holiday_multiplier: 1.18
+  synthetic_holiday_dates: ["2026-01-18", "2026-02-15", "2026-03-15"]
+  annual_seasonality_amplitude: 0.08
+  footfall_elasticity: 0.35
+  footfall_effect_bounds: [0.65, 1.45]
+  temperature_sensitivity_per_c: 0.005
+  rain_sensitivity_per_mm: 0.015
+
+replenishment_assumptions:
+  review_hour: 5
+  target_coverage_days: 1.35
+  order_quantity_jitter: [0.82, 1.18]
+  batch_shelf_life_jitter_days: [-1, 1]
+
+markdown_assumptions:
+  randomized_eligible_probability: 0.12
+  eligible_markdowns: [0.10, 0.20, 0.25]
+
+sensor_assumptions:
+  zones:
+    dairy_chiller: {normal_temp_c: 3.5, temp_limit_c: 5.0, humidity_pct: 72}
+    produce_cooler: {normal_temp_c: 7.0, temp_limit_c: 10.0, humidity_pct: 82}
+    bakery_display: {normal_temp_c: 22.0, temp_limit_c: 28.0, humidity_pct: 56}
+    ambient_backroom: {normal_temp_c: 25.0, temp_limit_c: 30.0, humidity_pct: 60}
+  excursion_start_probability_per_hour: 0.0020
+  extended_excursion_probability_per_hour: 0.00025
+  short_excursion_hours: [2, 4]
+  extended_excursion_hours: [5, 9]
+  excursion_delta_temp_c: [4.0, 7.0]
+  quarantine_exposure_degree_hours: 20.0
+  quarantine_hold_hours: 6
+
+spoilage_assumptions:
+  base_daily_probability: 0.025
+  maximum_daily_probability: 0.15
+  exposure_scale_degree_hours: 60.0
+  disposal_cost_fraction_of_unit_cost: 0.04
+
+weather_assumptions:
+  annual_mean_temp_c: 27.0
+  annual_temp_amplitude_c: 5.0
+  rain_probability_per_day: 0.12
+
+split_days:
+  train: 63
+  validation: 13
+  test: 14
+
+inventory_policy: FEFO
+
+allowed_markdowns:
+  - 0.00
+  - 0.10
+  - 0.20
+  - 0.25
+  - 0.30
+  - 0.40
+  - 0.50
+
+sensors_per_store: 4
+sensor_interval_minutes: 60
+footfall_interval_minutes: 60

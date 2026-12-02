@@ -1,0 +1,20 @@
+{
+  "count": 14,
+  "figures": [
+    "C:\\Users\\HP LAPTOP\\Desktop\\Honors_Project_3rd_Sem\\Grocery-Waste-Optimizer\\outputs\\figures\\unit4\\development\\01_total_waste.png",
+    "C:\\Users\\HP LAPTOP\\Desktop\\Honors_Project_3rd_Sem\\Grocery-Waste-Optimizer\\outputs\\figures\\unit4\\development\\02_waste_breakdown.png",
+    "C:\\Users\\HP LAPTOP\\Desktop\\Honors_Project_3rd_Sem\\Grocery-Waste-Optimizer\\outputs\\figures\\unit4\\development\\03_revenue.png",
+    "C:\\Users\\HP LAPTOP\\Desktop\\Honors_Project_3rd_Sem\\Grocery-Waste-Optimizer\\outputs\\figures\\unit4\\development\\04_net_contribution.png",
+    "C:\\Users\\HP LAPTOP\\Desktop\\Honors_Project_3rd_Sem\\Grocery-Waste-Optimizer\\outputs\\figures\\unit4\\development\\05_inventory_trajectory.png",
+    "C:\\Users\\HP LAPTOP\\Desktop\\Honors_Project_3rd_Sem\\Grocery-Waste-Optimizer\\outputs\\figures\\unit4\\development\\06_shelf_life_distribution.png",
+    "C:\\Users\\HP LAPTOP\\Desktop\\Honors_Project_3rd_Sem\\Grocery-Waste-Optimizer\\outputs\\figures\\unit4\\development\\07_shelf_life_vs_margin.png",
+    "C:\\Users\\HP LAPTOP\\Desktop\\Honors_Project_3rd_Sem\\Grocery-Waste-Optimizer\\outputs\\figures\\unit4\\development\\08_markdown_distribution.png",
+    "C:\\Users\\HP LAPTOP\\Desktop\\Honors_Project_3rd_Sem\\Grocery-Waste-Optimizer\\outputs\\figures\\unit4\\development\\09_stockout_frequency.png",
+    "C:\\Users\\HP LAPTOP\\Desktop\\Honors_Project_3rd_Sem\\Grocery-Waste-Optimizer\\outputs\\figures\\unit4\\development\\10_waste_reduction.png",
+    "C:\\Users\\HP LAPTOP\\Desktop\\Honors_Project_3rd_Sem\\Grocery-Waste-Optimizer\\outputs\\figures\\unit4\\development\\11_profit_difference.png",
+    "C:\\Users\\HP LAPTOP\\Desktop\\Honors_Project_3rd_Sem\\Grocery-Waste-Optimizer\\outputs\\figures\\unit4\\development\\12_simulation_runtime.png",
+    "C:\\Users\\HP LAPTOP\\Desktop\\Honors_Project_3rd_Sem\\Grocery-Waste-Optimizer\\outputs\\figures\\unit4\\development\\13_storage_comparison.png",
+    "C:\\Users\\HP LAPTOP\\Desktop\\Honors_Project_3rd_Sem\\Grocery-Waste-Optimizer\\outputs\\figures\\unit4\\development\\14_serial_parallel_performance.png"
+  ],
+  "scope": "synthetic simulation and controlled numeric benchmark"
+}

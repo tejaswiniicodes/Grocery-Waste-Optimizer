@@ -1,0 +1,104 @@
+{
+  "status": "verified_import",
+  "archive_name": "unit5_results.zip",
+  "archive_sha256": "bdd12abb1ba4f6d68e7a431f4d1c1e71cdcedf24864a3d20015adbd159bdce31",
+  "manifest_artifacts_verified": 17,
+  "dataset_rows": 7830,
+  "dataset_columns": 88,
+  "dataset_sha256": "6e32bd01d3ed93427fef8d4b33eecb03b0d216e325071e80c990a535a5ac3dcc",
+  "dataset_csv_sha256": "6a93845c07fc04e44704318a5274e14f4c9a563c65379b76c8661655ca4886d8",
+  "csv_parquet_value_equivalence": "passed all columns, rows, nulls and order",
+  "splits": {
+    "train": 5580,
+    "validation": 1080,
+    "test": 1170
+  },
+  "runtime": "ChatGPT sandbox Linux CPU (not Google Colab)",
+  "training_environment": {
+    "runtime": "ChatGPT sandbox Linux CPU (not Google Colab)",
+    "python": "3.13.5",
+    "device": "cpu",
+    "torch": "2.10.0+cpu",
+    "threads": 2,
+    "dependencies": {
+      "numpy": "2.3.5",
+      "pandas": "2.2.3",
+      "scikit-learn": "1.8.0",
+      "joblib": "1.5.3",
+      "matplotlib": "3.10.8"
+    },
+    "parquet_engine_available": false,
+    "dataset_read": "user-exported CSV; original bundled Parquet checksum independently verified, exact CSV-to-Parquet equality not verified here",
+    "prediction_output": "CSV; original evaluator unchanged except runtime output serialization adapter"
+  },
+  "preprocessor_saved_versions": {
+    "scikit_learn": "1.8.0",
+    "joblib": "1.5.3"
+  },
+  "preprocessor_local_versions": {
+    "scikit_learn": "1.9.1",
+    "joblib": "1.6.0"
+  },
+  "preprocessor_compatibility": {
+    "load": "passed",
+    "transform": "passed",
+    "test_shape": [
+      1170,
+      55
+    ],
+    "warnings": [
+      "Trying to unpickle estimator SimpleImputer from version 1.8.0 when using version 1.9.1. This might lead to breaking code or invalid results. Use at your own risk. For more info please refer to:\nhttps://scikit-learn.org/stable/model_persistence.html#security-maintainability-limitations",
+      "Trying to unpickle estimator StandardScaler from version 1.8.0 when using version 1.9.1. This might lead to breaking code or invalid results. Use at your own risk. For more info please refer to:\nhttps://scikit-learn.org/stable/model_persistence.html#security-maintainability-limitations",
+      "Trying to unpickle estimator Pipeline from version 1.8.0 when using version 1.9.1. This might lead to breaking code or invalid results. Use at your own risk. For more info please refer to:\nhttps://scikit-learn.org/stable/model_persistence.html#security-maintainability-limitations",
+      "Trying to unpickle estimator SimpleImputer from version 1.8.0 when using version 1.9.1. This might lead to breaking code or invalid results. Use at your own risk. For more info please refer to:\nhttps://scikit-learn.org/stable/model_persistence.html#security-maintainability-limitations",
+      "Trying to unpickle estimator OneHotEncoder from version 1.8.0 when using version 1.9.1. This might lead to breaking code or invalid results. Use at your own risk. For more info please refer to:\nhttps://scikit-learn.org/stable/model_persistence.html#security-maintainability-limitations",
+      "Trying to unpickle estimator Pipeline from version 1.8.0 when using version 1.9.1. This might lead to breaking code or invalid results. Use at your own risk. For more info please refer to:\nhttps://scikit-learn.org/stable/model_persistence.html#security-maintainability-limitations",
+      "Trying to unpickle estimator MissingIndicator from version 1.8.0 when using version 1.9.1. This might lead to breaking code or invalid results. Use at your own risk. For more info please refer to:\nhttps://scikit-learn.org/stable/model_persistence.html#security-maintainability-limitations",
+      "Trying to unpickle estimator SimpleImputer from version 1.8.0 when using version 1.9.1. This might lead to breaking code or invalid results. Use at your own risk. For more info please refer to:\nhttps://scikit-learn.org/stable/model_persistence.html#security-maintainability-limitations",
+      "Trying to unpickle estimator StandardScaler from version 1.8.0 when using version 1.9.1. This might lead to breaking code or invalid results. Use at your own risk. For more info please refer to:\nhttps://scikit-learn.org/stable/model_persistence.html#security-maintainability-limitations",
+      "Trying to unpickle estimator Pipeline from version 1.8.0 when using version 1.9.1. This might lead to breaking code or invalid results. Use at your own risk. For more info please refer to:\nhttps://scikit-learn.org/stable/model_persistence.html#security-maintainability-limitations",
+      "Trying to unpickle estimator SimpleImputer from version 1.8.0 when using version 1.9.1. This might lead to breaking code or invalid results. Use at your own risk. For more info please refer to:\nhttps://scikit-learn.org/stable/model_persistence.html#security-maintainability-limitations",
+      "Trying to unpickle estimator OneHotEncoder from version 1.8.0 when using version 1.9.1. This might lead to breaking code or invalid results. Use at your own risk. For more info please refer to:\nhttps://scikit-learn.org/stable/model_persistence.html#security-maintainability-limitations",
+      "Trying to unpickle estimator Pipeline from version 1.8.0 when using version 1.9.1. This might lead to breaking code or invalid results. Use at your own risk. For more info please refer to:\nhttps://scikit-learn.org/stable/model_persistence.html#security-maintainability-limitations",
+      "Trying to unpickle estimator ColumnTransformer from version 1.8.0 when using version 1.9.1. This might lead to breaking code or invalid results. Use at your own risk. For more info please refer to:\nhttps://scikit-learn.org/stable/model_persistence.html#security-maintainability-limitations"
+    ]
+  },
+  "external_model_reload_and_inference": "passed for 1,170 test rows per checksummed recovery_verification.json",
+  "local_torch_reload": "not attempted; Windows Application Control blocks torch_python.dll (WinError 4551)",
+  "test_predictions_parquet": {
+    "rows": 1170,
+    "timezone": "Asia/Kolkata",
+    "path": "data/processed/unit5/test_predictions.parquet",
+    "roundtrip_all_values": "passed",
+    "csv_sha256": "6489db9414e2eb1e6c601417409c81a8378ea8368b08576df27b14163d17fbbf",
+    "parquet_sha256": "98d86315d3ed291110bcf7cd9b848c08c5082d7b0e0563fb4191b8a5c404a5f1"
+  },
+  "imported_paths": [
+    "outputs\\models\\unit5\\demand_spoilage_model.pt",
+    "outputs\\models\\unit5\\feature_names.json",
+    "outputs\\models\\unit5\\feature_preprocessor.joblib",
+    "outputs\\models\\unit5\\model_config.json",
+    "outputs\\figures\\unit5\\actual_vs_predicted_demand.png",
+    "outputs\\figures\\unit5\\spoilage_confusion_matrix.png",
+    "outputs\\figures\\unit5\\spoilage_precision_recall.png",
+    "outputs\\figures\\unit5\\training_validation_loss.png",
+    "reports\\unit5\\execution_environment.json",
+    "reports\\unit5\\neural_metrics.json",
+    "reports\\unit5\\recovery_execution.log",
+    "reports\\unit5\\recovery_verification.json",
+    "reports\\unit5\\training_history.csv",
+    "reports\\unit5\\training_result.json",
+    "data\\processed\\unit5\\test_predictions.csv",
+    "recovery\\README.md",
+    "recovery\\run_training_recovery.py",
+    "reports/unit5/external_cpu/README.md",
+    "reports/unit5/external_cpu/run_training_recovery.py",
+    "data/processed/unit5/test_predictions.parquet"
+  ],
+  "external_focused_tests": {
+    "original_output_shape_test": "passed",
+    "corrected_focused_neural_tests": "2 passed in external Linux CPU runtime using the CSV serialization adapter",
+    "full_project_suite": "not run"
+  },
+  "local_full_suite_run": false
+}

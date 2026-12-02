@@ -1,0 +1,103 @@
+{
+  "status": "complete",
+  "runtime": "ChatGPT sandbox Linux CPU (not Google Colab)",
+  "dataset_sha256": "6e32bd01d3ed93427fef8d4b33eecb03b0d216e325071e80c990a535a5ac3dcc",
+  "dataset_csv_sha256": "6a93845c07fc04e44704318a5274e14f4c9a563c65379b76c8661655ca4886d8",
+  "dataset_rows": 7830,
+  "partition_rows": {
+    "train": 5580,
+    "validation": 1080,
+    "test": 1170
+  },
+  "training": {
+    "status": "complete",
+    "model_path": "outputs/models/unit5/demand_spoilage_model.pt",
+    "preprocessor_path": "outputs/models/unit5/feature_preprocessor.joblib",
+    "config_path": "outputs/models/unit5/model_config.json",
+    "feature_count_after_preprocessing": 55,
+    "rows": {
+      "train": 5580,
+      "validation": 1080,
+      "test": 1170
+    },
+    "spoilage_unit_counts_train": {
+      "positive_units": 395,
+      "negative_units": 90048
+    },
+    "epochs_completed": 8,
+    "best_epoch": 7,
+    "best_validation_combined_loss": 0.4108256267176734
+  },
+  "model_reload": "passed",
+  "reload_inference_rows": 1170,
+  "reload_outputs": {
+    "demand_shape": [
+      1170,
+      1
+    ],
+    "spoilage_probability_shape": [
+      1170,
+      1
+    ],
+    "demand_min": 0.27920880913734436,
+    "demand_max": 6.10325288772583,
+    "spoilage_probability_min": 0.0030544099863618612,
+    "spoilage_probability_max": 0.22902661561965942
+  },
+  "held_out_test_metrics": {
+    "demand": {
+      "mae": 2.9824604904549754,
+      "rmse": 3.8972584375620047,
+      "r2": 0.8193987779723487
+    },
+    "spoilage_event": {
+      "threshold": 0.9299999999999999,
+      "positive_count": 69,
+      "negative_count": 1101,
+      "precision": 0.11731843575418995,
+      "recall": 0.30434782608695654,
+      "f1": 0.1693548387096774,
+      "confusion_matrix_tn_fp_fn_tp": [
+        [
+          943,
+          158
+        ],
+        [
+          48,
+          21
+        ]
+      ],
+      "average_precision": 0.0968560442523547,
+      "roc_auc": 0.6696020745304007
+    },
+    "spoilage_per_unit": {
+      "threshold": 0.19999999999999996,
+      "positive_unit_count": 77,
+      "negative_unit_count": 19071,
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0,
+      "confusion_matrix_tn_fp_fn_tp": [
+        [
+          18961,
+          110
+        ],
+        [
+          77,
+          0
+        ]
+      ],
+      "average_precision": 0.0051513105660071605,
+      "roc_auc": 0.5810287190655288
+    }
+  },
+  "threshold_selection": "maximize validation F1 over thresholds 0.05..0.95; test not used",
+  "elapsed_training_and_evaluation_seconds": 1.7831800449999946,
+  "data_audit_checks": "split counts, chronology, unique keys, origin, targets, class counts and exposures matched bundled audit; CSV numerical equivalence to parquet not directly tested",
+  "focused_neural_tests": {
+    "original_output_shape_test": "passed",
+    "original_training_reload_test": "failed due to stale metrics key model_test; CSV-only serialization adapter used in runtime",
+    "corrected_test_run": "2 passed; test assertion updated to event_level_model_test, no model logic change; CSV-only serialization adapter used",
+    "full_project_suite": "not run"
+  }
+}

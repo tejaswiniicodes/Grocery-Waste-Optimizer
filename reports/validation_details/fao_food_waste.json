@@ -1,0 +1,65 @@
+{
+  "dataset_id": "fao_food_waste",
+  "checks": [
+    {
+      "dataset_id": "fao_food_waste",
+      "dataset_name": "FAO Food Loss and Waste Database",
+      "local_file_path": "data/raw/fao_food_waste/FAO_FLW_database_export_1965-2026_all_groups_2026-12-01.csv",
+      "check": "negative_measurements:loss_percentage",
+      "result": "pass",
+      "count": 0,
+      "severity": "medium",
+      "details": "Negative aggregate loss/waste measurements are flagged; raw records are not changed"
+    },
+    {
+      "dataset_id": "fao_food_waste",
+      "dataset_name": "FAO Food Loss and Waste Database",
+      "local_file_path": "data/raw/fao_food_waste/FAO_FLW_database_export_1965-2026_all_groups_2026-12-01.csv",
+      "check": "negative_measurements:loss_percentage_original",
+      "result": "pass",
+      "count": 0,
+      "severity": "medium",
+      "details": "Negative aggregate loss/waste measurements are flagged; raw records are not changed"
+    },
+    {
+      "dataset_id": "fao_food_waste",
+      "dataset_name": "FAO Food Loss and Waste Database",
+      "local_file_path": "data/raw/fao_food_waste/FAO_FLW_database_export_1965-2026_all_groups_2026-12-01.csv",
+      "check": "negative_measurements:loss_quantity",
+      "result": "pass",
+      "count": 0,
+      "severity": "medium",
+      "details": "Negative aggregate loss/waste measurements are flagged; raw records are not changed"
+    },
+    {
+      "dataset_id": "fao_food_waste",
+      "dataset_name": "FAO Food Loss and Waste Database",
+      "local_file_path": "data/raw/fao_food_waste/FAO_FLW_database_export_1965-2026_all_groups_2026-12-01.csv",
+      "check": "measurement_unit_column_available",
+      "result": "not_computed",
+      "count": null,
+      "severity": "info",
+      "details": "No explicit measurement-unit column; source study metadata and loss_quantity definitions must be consulted"
+    },
+    {
+      "dataset_id": "fao_food_waste",
+      "dataset_name": "FAO Food Loss and Waste Database",
+      "local_file_path": "data/raw/fao_food_waste/FAO_FLW_database_export_1965-2026_all_groups_2026-12-01.csv",
+      "check": "aggregation_not_transactional",
+      "result": "not_computed",
+      "count": null,
+      "severity": "info",
+      "details": "FAO observations are aggregated study records, not lot-level retail waste transactions"
+    },
+    {
+      "dataset_id": "fao_food_waste",
+      "dataset_name": "FAO Food Loss and Waste Database",
+      "local_file_path": "data/raw/fao_food_waste/FAO_FLW_database_export_1965-2026_all_groups_2026-12-01.csv",
+      "check": "sha256_present",
+      "result": "pass",
+      "count": 0,
+      "severity": "info",
+      "details": "SHA-256 calculated from local bytes"
+    }
+  ]
+}

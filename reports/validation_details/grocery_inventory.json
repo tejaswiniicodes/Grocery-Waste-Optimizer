@@ -1,0 +1,145 @@
+{
+  "dataset_id": "grocery_inventory",
+  "checks": [
+    {
+      "dataset_id": "grocery_inventory",
+      "dataset_name": "Grocery Inventory and Sales Dataset",
+      "local_file_path": "data/raw/grocery_inventory/Grocery_Inventory_and_Sales_Dataset.csv",
+      "check": "negative_numeric_values:Stock_Quantity",
+      "result": "pass",
+      "count": 0,
+      "severity": "high",
+      "details": "Potential negative inventory/sales quantity"
+    },
+    {
+      "dataset_id": "grocery_inventory",
+      "dataset_name": "Grocery Inventory and Sales Dataset",
+      "local_file_path": "data/raw/grocery_inventory/Grocery_Inventory_and_Sales_Dataset.csv",
+      "check": "negative_numeric_values:Reorder_Quantity",
+      "result": "pass",
+      "count": 0,
+      "severity": "high",
+      "details": "Potential negative inventory/sales quantity"
+    },
+    {
+      "dataset_id": "grocery_inventory",
+      "dataset_name": "Grocery Inventory and Sales Dataset",
+      "local_file_path": "data/raw/grocery_inventory/Grocery_Inventory_and_Sales_Dataset.csv",
+      "check": "negative_numeric_values:Sales_Volume",
+      "result": "pass",
+      "count": 0,
+      "severity": "high",
+      "details": "Potential negative inventory/sales quantity"
+    },
+    {
+      "dataset_id": "grocery_inventory",
+      "dataset_name": "Grocery Inventory and Sales Dataset",
+      "local_file_path": "data/raw/grocery_inventory/Grocery_Inventory_and_Sales_Dataset.csv",
+      "check": "missing_product_identifier",
+      "result": "pass",
+      "count": 0,
+      "severity": "high",
+      "details": "Identifier column: Product_ID"
+    },
+    {
+      "dataset_id": "grocery_inventory",
+      "dataset_name": "Grocery Inventory and Sales Dataset",
+      "local_file_path": "data/raw/grocery_inventory/Grocery_Inventory_and_Sales_Dataset.csv",
+      "check": "duplicate_item_date_keys",
+      "result": "pass",
+      "count": 0,
+      "severity": "medium",
+      "details": "Repeated item IDs are expected across dates; checked composite key ['Product_ID', 'Date_Received']"
+    },
+    {
+      "dataset_id": "grocery_inventory",
+      "dataset_name": "Grocery Inventory and Sales Dataset",
+      "local_file_path": "data/raw/grocery_inventory/Grocery_Inventory_and_Sales_Dataset.csv",
+      "check": "invalid_dates:Date_Received",
+      "result": "pass",
+      "count": 0,
+      "severity": "medium",
+      "details": "Invalid non-empty date values are reported; source values remain unchanged"
+    },
+    {
+      "dataset_id": "grocery_inventory",
+      "dataset_name": "Grocery Inventory and Sales Dataset",
+      "local_file_path": "data/raw/grocery_inventory/Grocery_Inventory_and_Sales_Dataset.csv",
+      "check": "missing_dates:Date_Received",
+      "result": "pass",
+      "count": 0,
+      "severity": "medium",
+      "details": "Missing dates are reported; source values remain unchanged"
+    },
+    {
+      "dataset_id": "grocery_inventory",
+      "dataset_name": "Grocery Inventory and Sales Dataset",
+      "local_file_path": "data/raw/grocery_inventory/Grocery_Inventory_and_Sales_Dataset.csv",
+      "check": "invalid_dates:Last_Order_Date",
+      "result": "pass",
+      "count": 0,
+      "severity": "medium",
+      "details": "Invalid non-empty date values are reported; source values remain unchanged"
+    },
+    {
+      "dataset_id": "grocery_inventory",
+      "dataset_name": "Grocery Inventory and Sales Dataset",
+      "local_file_path": "data/raw/grocery_inventory/Grocery_Inventory_and_Sales_Dataset.csv",
+      "check": "missing_dates:Last_Order_Date",
+      "result": "pass",
+      "count": 0,
+      "severity": "medium",
+      "details": "Missing dates are reported; source values remain unchanged"
+    },
+    {
+      "dataset_id": "grocery_inventory",
+      "dataset_name": "Grocery Inventory and Sales Dataset",
+      "local_file_path": "data/raw/grocery_inventory/Grocery_Inventory_and_Sales_Dataset.csv",
+      "check": "invalid_dates:Expiration_Date",
+      "result": "pass",
+      "count": 0,
+      "severity": "medium",
+      "details": "Invalid non-empty date values are reported; source values remain unchanged"
+    },
+    {
+      "dataset_id": "grocery_inventory",
+      "dataset_name": "Grocery Inventory and Sales Dataset",
+      "local_file_path": "data/raw/grocery_inventory/Grocery_Inventory_and_Sales_Dataset.csv",
+      "check": "missing_dates:Expiration_Date",
+      "result": "pass",
+      "count": 0,
+      "severity": "medium",
+      "details": "Missing dates are reported; source values remain unchanged"
+    },
+    {
+      "dataset_id": "grocery_inventory",
+      "dataset_name": "Grocery Inventory and Sales Dataset",
+      "local_file_path": "data/raw/grocery_inventory/Grocery_Inventory_and_Sales_Dataset.csv",
+      "check": "expiry_before_receipt",
+      "result": "issue",
+      "count": 496,
+      "severity": "high",
+      "details": "Compared Expiration_Date with Date_Received; invalid date rows are not modified"
+    },
+    {
+      "dataset_id": "grocery_inventory",
+      "dataset_name": "Grocery Inventory and Sales Dataset",
+      "local_file_path": "data/raw/grocery_inventory/Grocery_Inventory_and_Sales_Dataset.csv",
+      "check": "invalid_unit_price",
+      "result": "pass",
+      "count": 0,
+      "severity": "medium",
+      "details": "Checked Unit_Price for missing/nonpositive values"
+    },
+    {
+      "dataset_id": "grocery_inventory",
+      "dataset_name": "Grocery Inventory and Sales Dataset",
+      "local_file_path": "data/raw/grocery_inventory/Grocery_Inventory_and_Sales_Dataset.csv",
+      "check": "sha256_present",
+      "result": "pass",
+      "count": 0,
+      "severity": "info",
+      "details": "SHA-256 calculated from local bytes"
+    }
+  ]
+}
