@@ -118,7 +118,7 @@ colab/                   Unit V CPU notebook and training bundle
 
 ## Data attribution and limitations
 
-Dataset sources, access notes, and license information are documented in [docs/DATASET_SOURCES.md](docs/DATASET_SOURCES.md). Sources include FreshRetailNet-50K (CC BY 4.0), USDA FoodKeeper (CC0), and a Mendeley cold-chain dataset (CC BY 4.0), alongside Kaggle, Kaufland Datathon, and FAO reference data. The latter sources have dataset-specific access or redistribution caveats; check the source notes before reuse. No project-wide software license is included.
+Dataset sources, access notes, and license information are documented in [docs/DATASET_SOURCES.md](docs/DATASET_SOURCES.md). Sources include FreshRetailNet-50K (CC BY 4.0), USDA FoodKeeper (CC0), and a Mendeley cold-chain dataset (CC BY 4.0), alongside Kaggle, Kaufland Datathon, and FAO reference data. The latter sources have dataset-specific access or redistribution caveats; check the source notes before reuse. The generated grocery-inventory, Kaufland, and FAO sample directories are excluded from the current Git tree until redistribution permissions are confirmed; regenerate local samples with `python scripts/inspect_data.py --samples` after the source data are available. No project-wide software license is included.
 
 FreshRetailNet values are globally normalized, not units or INR; stockout observations are censored. FoodKeeper offers general storage guidance, not lot expiry or safety guarantees. The Kaggle inventory reference includes invalid expiration/receipt ordering; Kaufland data include negative sold quantities; the FAO export aggregates literature sources with varying reuse terms. Raw records are preserved and issues are reported rather than silently corrected.
 

@@ -6,6 +6,10 @@ The five syllabus units have implementation and execution evidence in this repos
 
 The project is published at [tejaswiniicodes/Grocery-Waste-Optimizer](https://github.com/tejaswiniicodes/Grocery-Waste-Optimizer). Before this documentation polish, public main was verified at submission commit 27e061e8228f5c883fac4deebd5aab3c2258a4d6.
 
+## Dataset sample redistribution
+
+The generated samples in `data/samples/fao_food_waste/`, `data/samples/grocery_inventory/`, and `data/samples/kaufland/` are excluded from the current Git tree while their redistribution permissions remain unconfirmed. They are preserved in this local checkout. When the corresponding source files are available under `data/raw/`, regenerate samples with `python scripts/inspect_data.py --samples`; this also refreshes `reports/sample_generation.json`, so retain a copy if the historical generation record must remain unchanged. Untracking these files does not remove copies from previously published Git history. No history rewrite or force-push was performed.
+
 ## Unit V training evidence
 
 The external run used PyTorch 2.10.0 CPU with the existing implementation and joint dataset: 7,830 rows with chronological splits of 5,580 train, 1,080 validation, and 1,170 test. Eight epochs completed; validation selected epoch 7. Model reload and inference succeeded for all 1,170 held-out rows.

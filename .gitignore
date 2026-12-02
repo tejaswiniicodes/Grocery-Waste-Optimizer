@@ -22,7 +22,6 @@ build/
 dist/*
 !dist/grocery_waste_optimizer-0.1.0-py3-none-any.whl
 *.whl
-!dist/grocery_waste_optimizer-0.1.0-py3-none-any.whl
 
 # Credentials and private keys
 .env
@@ -50,7 +49,9 @@ data/interim/**
 !data/interim/**/.gitkeep
 # Do not redistribute processed files derived from the third-party real dataset.
 data/samples/freshretailnet_*
-data/samples/fao_food_waste_*
+data/samples/fao_food_waste/
+data/samples/grocery_inventory/
+data/samples/kaufland/
 data/processed/unit2/training_data/real_freshretailnet_*.parquet
 data/processed/unit2/predictions/real_*.parquet
 data/processed/unit2/predictions/freshretailnet_*.parquet

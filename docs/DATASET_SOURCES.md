@@ -2,6 +2,10 @@
 
 Raw datasets are excluded from Git. Licensing and reuse terms must be checked again before sharing project outputs or redistributing source files.
 
+## Sample files and repository distribution
+
+Generated samples for Grocery Inventory, Kaufland Datathon, and the FAO Food Loss and Waste database are intentionally excluded from the current Git tree until redistribution permissions are confirmed. When the corresponding local source files are available under `data/raw/`, regenerate samples with `python scripts/inspect_data.py --samples`. This command also refreshes `reports/sample_generation.json`; preserve a copy of that report if the historical run record must remain unchanged. These samples are retained in existing local checkouts. Removing them from the current tree does not erase copies from previously published Git history; no history rewrite is performed.
+
 | ID | Dataset | Official source and acquisition route | License / access | Local status and use limits |
 |---|---|---|---|---|
 | 1 | FreshRetailNet-50K | [Hugging Face dataset](https://huggingface.co/datasets/Dingdong-Inc/FreshRetailNet-50K), official train/eval Parquet files; [baseline repository](https://github.com/Dingdong-Inc/frn-50k-baseline); [research paper](https://arxiv.org/abs/2505.16319) | CC BY 4.0; attribute Dingdong-Inc and cite the paper | Acquired. Primary real-world daily demand benchmark. sale_amount and hours_sale are globally normalized; discount is a price ratio (1.0 full price, 0.9 = 10% off). Stockout indicators describe censored availability. No lot, expiry, spoilage, acquisition-cost, or footfall labels. |
