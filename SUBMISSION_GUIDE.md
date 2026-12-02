@@ -1,25 +1,53 @@
 # Submission and execution guide
 
-## Current status
+## Project status
 
-- Units I–IV and Unit V Spark/RDD/DataFrame/Catalyst plus wheel verification have recorded local evidence.
-- Unit IV's recorded synthetic comparison increased waste from 167 to 178 units (+6.59%) and improved net contribution by INR 5,363.06. This is not a real-store outcome.
-- Unit V external CPU training/evaluation completed and its artifacts were checksum-verified and imported. PyTorch 2.10.0, 8 epochs, best validation epoch 7; demand test MAE/RMSE/R² 2.9825/3.8973/0.8194; event-spoilage F1 0.1694. Per-unit spoilage F1 is 0. Windows Application Control still blocks local PyTorch DLL/model reload (WinError 4551). See `reports/unit5/local_import_verification.json`.
-- Historical full-suite result: 90 passed, 2 skipped, 0 failed. The full suite was not rerun after external training recovery.
+The five syllabus units have implementation and execution evidence in this repository. Unit V external CPU training and held-out evaluation completed in a Linux CPU environment; returned artifacts were checksum-verified and imported. The original Windows limitation remains: Application Control blocks local loading of torch_python.dll (WinError 4551).
 
-## Unit V Colab recovery
+The project is published at [tejaswiniicodes/Grocery-Waste-Optimizer](https://github.com/tejaswiniicodes/Grocery-Waste-Optimizer). Before this documentation polish, public main was verified at submission commit 27e061e8228f5c883fac4deebd5aab3c2258a4d6.
 
-1. Open `colab/unit5_training.ipynb` in Google Colab.
-2. Run the notebook cells in order and upload `colab/unit5_training_bundle.zip` when prompted.
-3. Download the generated `unit5_results.zip` from the final notebook cell.
-4. From the repository root, import and validate the returned archive:
+## Unit V training evidence
 
-   ```powershell
-   .\.venv\Scripts\python.exe scripts/import_unit5_results.py C:\path\to\unit5_results.zip
-   ```
+The external run used PyTorch 2.10.0 CPU with the existing implementation and joint dataset: 7,830 rows with chronological splits of 5,580 train, 1,080 validation, and 1,170 test. Eight epochs completed; validation selected epoch 7. Model reload and inference succeeded for all 1,170 held-out rows.
 
-5. Review the imported report and artifacts under `reports/unit5/`, `outputs/models/unit5/`, `outputs/predictions/unit5/`, and `outputs/figures/unit5/`. The importer rejects invalid or incomplete results; update project status only after successful import.
+| Test metric | Result |
+|---|---:|
+| Demand MAE | 2.98246049 |
+| Demand RMSE | 3.89725844 |
+| Demand R2 | 0.81939878 |
+| Spoilage event precision | 0.11731844 |
+| Spoilage event recall | 0.30434783 |
+| Spoilage event F1 | 0.16935484 |
+| Spoilage event ROC-AUC | 0.66960207 |
+| Spoilage event average precision | 0.09685604 |
+| Per-unit spoilage F1 | 0 |
 
-## Git status
+Per-unit F1 is a material limitation and should be reported with event-level results. Outputs are synthetic scenarios; risk scores are not validated food-safety probabilities.
 
-The local repository is initialized on `main`. The local repository is on `main` with the submission commit. The intended public repository is `tejaswiniicodes/Grocery-Waste-Optimizer`; push is pending because the local GitHub CLI reports an invalid token for that account. The full staged-file audit is in this submission record; the project worktree is clean after the commit.
+## Imported artifacts
+
+- Model weights, feature preprocessor, feature names, and model configuration: outputs/models/unit5/
+- Genuine metrics and training history: reports/unit5/neural_metrics.json and reports/unit5/training_history.csv
+- Held-out predictions: data/processed/unit5/test_predictions.csv and data/processed/unit5/test_predictions.parquet
+- Training and evaluation figures: outputs/figures/unit5/
+- Checksums, environment, reload/inference verification, and import record: reports/unit5/
+
+The returned archive's 17 declared artifact checksums were verified. Imported predictions preserve timezone-aware decision timestamps. The preprocessor was fitted with scikit-learn 1.8.0 and joblib 1.5.3. Local versions are scikit-learn 1.9.1 and joblib 1.6.0; compatibility was checked without changing dependencies. Training was performed in the external Linux CPU environment, not Google Colab.
+
+## Reproduction
+
+The runnable CPU notebook and source/data bundle are under colab/. To reproduce in an authorized CPU notebook environment:
+
+1. Upload colab/unit5_training_bundle.zip to colab/unit5_training.ipynb.
+2. Run notebook cells in order. It checks dependencies, dataset checksum and split counts, runs the existing training implementation, selects using validation data, evaluates test data, verifies reload/inference, and creates unit5_results.zip.
+3. Download the archive and follow the recovery instructions to verify its manifest before importing.
+
+The local Unit V runner is python scripts/run_unit5.py --stage all. Spark and packaging stages succeeded on Windows; PyTorch loading remains blocked by Application Control. Do not interpret external training as a local Windows execution.
+
+## Other measured results
+
+- Unit IV synthetic comparison: waste increased from 167 to 178 units (+6.59%); net contribution increased from INR 57,632.72 to INR 62,995.78 (+INR 5,363.06). This is an unfavorable waste outcome despite the contribution gain.
+- Unit II synthetic validation: MAE 0.7386 and RMSE 0.9887 latent hourly demand units. FreshRetailNet validation MAE/RMSE were 0.0589/0.1036 normalized sale units.
+- Historical full regression execution: 90 passed, 2 skipped, 0 failed. This was the previous full-suite run; the full suite was not rerun after external training recovery.
+
+See README.md for project overview, figures, unit map, setup, and limitations. See docs/SYLLABUS_MAPPING.md for course evidence.
